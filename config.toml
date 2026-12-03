@@ -11,7 +11,7 @@ timezone = "Europe/Athens"
 lang     = "en"
 # Your GitHub Pages address, used in the RSS feed, e.g.
 # base_url = "https://YOUR-USERNAME.github.io/science-aggregator/"
-base_url = ""
+base_url = "https://panagiotix.github.io/science-aggregator/"
 
 [news]
 # Only keep stories published in the last N hours (the job runs once a day).
