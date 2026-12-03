@@ -59,7 +59,7 @@ def _metrics_html(it: dict) -> str:
     if m.get("news_mentions"):
         out.append(_badge(f'in the news ×{m["news_mentions"]}', "hot"))
     if m.get("researcher_shares"):
-        out.append(_badge(f'shared by Greek researchers ×{m["researcher_shares"]}', "hot"))
+        out.append(_badge(f'shared by accounts you follow ×{m["researcher_shares"]}', "hot"))
     return " ".join(out)
 
 
@@ -135,6 +135,15 @@ def _card(it: dict, tz) -> str:
     else:
         title_html = f'<a href="{escape(it["url"])}">{escape(it["title"])}</a>'
 
+    ref = {
+        "id": it["id"], "kind": kind, "url": it["url"], "source": it["source"],
+        "title": it["title"] if kind != "social" else (it.get("summary") or "")[:200],
+        "published": it.get("published") or it.get("_day") or "",
+        "doi": (it.get("dois") or [""])[0] or (it.get("doi_info") or {}).get("doi", ""),
+        "venue": p.get("venue") or (it.get("doi_info") or {}).get("venue", ""),
+        "authors": [a for a in it.get("authors", []) if a != "et al."][:6],
+        "summary": (it.get("summary") or "")[:300], "lang": it.get("lang") or "",
+    }
     search_blob = " ".join([it["title"], it.get("summary", ""), it["source"],
                             " ".join(it.get("authors", [])),
                             " ".join(p.get("greek_institutions", []))]).lower()
@@ -142,7 +151,9 @@ def _card(it: dict, tz) -> str:
 <article class="card {kind}" data-kind="{kind}" data-source="{escape(it['source'])}"
   data-lang="{escape(it.get('lang') or '')}" data-day="{escape(it.get('_day') or '')}"
   data-date="{escape(it.get('published') or '')}" data-buzz="{m.get('buzz', 0)}"
-  data-text="{escape(search_blob)}">
+  data-text="{escape(search_blob)}" data-id="{it['id']}"
+  data-ref="{escape(json.dumps(ref, ensure_ascii=False))}">
+  <button class="bm" title="Save for later" aria-label="Save for later">☆</button>
   <span class="newmark">new</span><h3>{title_html}</h3>
   <p class="meta">{' · '.join(meta)}</p>
   {f'<p class="summary">{escape(summary)}</p>' if summary else ''}
@@ -208,8 +219,43 @@ border-radius:3px;padding:0 5px;margin-left:6px}.card.isnew .newmark{display:inl
 .how{font-size:13px;color:var(--muted);margin:6px 0 10px}.how summary{cursor:pointer}
 #more{display:block;margin:18px auto;padding:8px 18px;border:1px solid var(--line);
 background:#fff;border-radius:20px;font:inherit;cursor:pointer}
+.card{position:relative}.card h3{padding-right:26px}
+.bm{position:absolute;top:8px;right:8px;border:0;background:none;font-size:22px;line-height:1;
+cursor:pointer;color:#b9b4a8;padding:2px}.bm:hover{color:var(--warn)}
+.bm.on{color:#e0a100}.card .newmark{margin-right:22px}
+nav a.saved b{background:#e0a100;color:#fff;border-radius:9px;padding:0 6px;font-size:12px;
+margin-left:4px}
+.saved-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 18px}
+.saved-tools button,.saved-tools label{border:1px solid var(--line);background:#fff;
+padding:6px 12px;border-radius:6px;font:inherit;cursor:pointer}
+.saved-tools input[type=search]{flex:1;min-width:200px;padding:7px 10px;
+border:1px solid var(--line);border-radius:6px;font:inherit}
+.sv{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:0 0 10px}
+.sv h3{font-family:Georgia,serif;font-size:17px;margin:0 0 4px}.sv h3 a{color:var(--ink)}
+.sv textarea{width:100%;min-height:38px;margin-top:6px;border:1px solid var(--line);
+border-radius:6px;padding:6px 8px;font:inherit;font-size:14px;resize:vertical}
+.sv .row{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.sv .rm{border:0;background:none;color:var(--muted);cursor:pointer;font:inherit;font-size:13px}
+.sv .rm:hover{color:var(--hot)}.note-hint{color:var(--muted);font-size:13px}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:30px}
 @media (max-width:600px){header h1{font-size:22px}.grid{grid-template-columns:1fr}}
+"""
+
+BM_JS = """
+const BM={k:'bookmarks',get(){try{return JSON.parse(localStorage.getItem(this.k)||'{}')}
+ catch(e){return {}}},set(o){try{localStorage.setItem(this.k,JSON.stringify(o));return true}
+ catch(e){alert('Could not save: this browser blocks local storage.');return false}},
+ count(){return Object.keys(this.get()).length}};
+function bmBadge(){const n=BM.count();document.querySelectorAll('nav a.saved b')
+ .forEach(b=>{b.textContent=n;b.style.display=n?'':'none'});}
+document.querySelectorAll('.card .bm').forEach(btn=>{const c=btn.closest('.card');
+ const id=c.dataset.id;const paint=()=>{const on=!!BM.get()[id];btn.classList.toggle('on',on);
+  btn.textContent=on?'★':'☆';btn.title=on?'Saved – click to remove':'Save for later';};paint();
+ btn.onclick=e=>{e.preventDefault();const all=BM.get();
+  if(all[id])delete all[id];else{const r=JSON.parse(c.dataset.ref);r.saved=new Date().toISOString();
+   r.note='';all[id]=r;}
+  if(BM.set(all)){paint();bmBadge();}};});
+bmBadge();
 """
 
 JS = """
@@ -255,11 +301,80 @@ def _page(cfg, title, body, depth=0, script=True, latest="") -> str:
 <header><h1>{escape(site.get('title', 'Science Digest'))}</h1>
 <p class="sub">{escape(site.get('subtitle', ''))}</p>
 <nav><a href="{up}index.html">Latest</a><a href="{up}archive.html">Archive</a>
+<a href="{up}saved.html" class="saved">★ Saved<b style="display:none"></b></a>
 <a href="{up}stats.html">Statistics</a><a href="{up}feed.xml">RSS</a></nav></header>
 <main>{body}</main>
 <footer>Updated automatically every day · data in <code>data/</code> ·
 metadata and links only; read the full stories at their sources.</footer>
-{f'<script>{JS}</script>' if script else ''}</body></html>"""
+<script>{BM_JS}</script>{f'<script>{JS}</script>' if script is True else
+                          (f'<script>{script}</script>' if script else '')}</body></html>"""
+
+
+SAVED_BODY = """<h2 style="margin-top:8px">Saved for later</h2>
+<p class="note-hint">Click ☆ on any item to keep it here, with a note if you like.
+Saved items stay even after they leave the main page. They are stored in <b>this
+browser</b> only: use “Backup” and “Restore” to move them to another device, and keep a
+backup if you clear your browser data.</p>
+<div class="saved-tools"><input id="sq" type="search" placeholder="Filter saved items…">
+<button id="x-ris" title="For Zotero, Mendeley, EndNote">Export RIS (Zotero)</button>
+<button id="x-csv">Export CSV</button><button id="x-md">Copy as list</button>
+<button id="x-json">Backup</button>
+<label>Restore<input id="imp" type="file" accept=".json" hidden></label>
+<span class="count" id="scnt"></span></div><div id="slist"></div>"""
+
+SAVED_JS = r"""
+const $=id=>document.getElementById(id);
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function items(){return Object.entries(BM.get()).map(([id,r])=>({id,...r}))
+ .sort((a,b)=>(b.saved||'').localeCompare(a.saved||''));}
+function render(){const t=($('sq').value||'').toLowerCase();const all=items();
+ const list=all.filter(r=>!t||[r.title,r.source,r.note,r.summary,(r.authors||[]).join(' ')]
+  .join(' ').toLowerCase().includes(t));
+ $('scnt').textContent=all.length+' saved';
+ $('slist').innerHTML=list.length?list.map(r=>`<div class="sv" data-id="${esc(r.id)}">
+  <div class="row"><h3><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></h3>
+  <button class="rm">Remove</button></div>
+  <p class="meta"><span class="src">${esc(r.source)}</span>${r.venue?' · '+esc(r.venue):''}
+  · ${esc((r.published||'').slice(0,10))}${r.doi?` · <a href="https://doi.org/${esc(r.doi)}">doi:${esc(r.doi)}</a>`:''}
+  · saved ${esc((r.saved||'').slice(0,10))}</p>
+  ${r.authors&&r.authors.length?`<p class="small">${esc(r.authors.join(', '))}</p>`:''}
+  ${r.summary?`<p class="summary">${esc(r.summary)}</p>`:''}
+  <textarea placeholder="Note (angle, people to call, deadline…)">${esc(r.note)}</textarea></div>`).join('')
+  :'<p class="note-hint">Nothing saved yet.</p>';
+ document.querySelectorAll('.sv').forEach(el=>{const id=el.dataset.id;
+  el.querySelector('.rm').onclick=()=>{if(!confirm('Remove this item from Saved?'))return;
+   const a=BM.get();delete a[id];BM.set(a);render();bmBadge();};
+  el.querySelector('textarea').oninput=e=>{const a=BM.get();if(a[id]){a[id].note=e.target.value;BM.set(a);}};});}
+function dl(name,text,type){const b=new Blob([text],{type});const a=document.createElement('a');
+ a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
+const today=()=>new Date().toISOString().slice(0,10);
+$('x-ris').onclick=()=>{dl('saved-'+today()+'.ris',items().map(r=>{
+ const L=[r.kind==='paper'?'TY  - JOUR':(r.kind==='social'?'TY  - ELEC':'TY  - NEWS'),'TI  - '+r.title];
+ (r.authors||[]).forEach(a=>L.push('AU  - '+a.replace(/^@/,'')));
+ if(r.venue||r.source)L.push((r.kind==='paper'?'JO  - ':'T2  - ')+(r.venue||r.source));
+ if(r.published)L.push('DA  - '+r.published.slice(0,10).replace(/-/g,'/'),'PY  - '+r.published.slice(0,4));
+ if(r.doi)L.push('DO  - '+r.doi);L.push('UR  - '+r.url);
+ if(r.summary)L.push('AB  - '+r.summary);if(r.note)L.push('N1  - '+r.note);
+ if(r.lang)L.push('LA  - '+r.lang);L.push('ER  - ');return L.join('\r\n');}).join('\r\n\r\n'),
+ 'application/x-research-info-systems');};
+$('x-csv').onclick=()=>{const q=v=>'"'+String(v||'').replace(/"/g,'""')+'"';
+ const h=['saved','published','kind','source','title','url','doi','venue','authors','note','summary'];
+ dl('saved-'+today()+'.csv','\ufeff'+[h.join(',')].concat(items().map(r=>[r.saved,r.published,r.kind,
+  r.source,r.title,r.url,r.doi,r.venue,(r.authors||[]).join('; '),r.note,r.summary].map(q).join(',')))
+  .join('\r\n'),'text/csv');};
+$('x-md').onclick=()=>{const txt=items().map(r=>`- ${r.title} — ${r.source}${r.published?', '+r.published.slice(0,10):''}`
+ +`${r.doi?' — doi:'+r.doi:''}\n  ${r.url}${r.note?'\n  Note: '+r.note:''}`).join('\n');
+ (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(
+  ()=>alert('Copied '+items().length+' items to the clipboard.'),
+  ()=>dl('saved-'+today()+'.md',txt,'text/markdown'));};
+$('x-json').onclick=()=>dl('saved-backup-'+today()+'.json',JSON.stringify(BM.get(),null,1),'application/json');
+$('imp').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{
+ let inc;try{inc=JSON.parse(t)}catch(_){alert('This is not a backup file.');return}
+ if(!inc||typeof inc!=='object'||Array.isArray(inc)){alert('This is not a backup file.');return}
+ const a=BM.get();let n=0;for(const[id,r]of Object.entries(inc)){if(r&&r.url&&r.title&&!a[id]){a[id]=r;n++;}}
+ BM.set(a);render();bmBadge();alert(n+' item(s) restored (existing ones kept).');});e.target.value='';};
+$('sq').oninput=render;render();
+"""
 
 
 def _controls(items, periods: bool) -> str:
@@ -482,6 +597,7 @@ def build_site(cfg: dict, store, out: Path) -> None:
         cfg, "Archive", "<h2 style='margin-top:8px'>Archive</h2><table><tr><th>Day</th>"
         f"<th>News</th><th>Greek papers</th><th>Bluesky</th></tr>{rows}</table>",
         script=False), "utf-8")
+    (out / "saved.html").write_text(_page(cfg, "Saved", SAVED_BODY, script=SAVED_JS), "utf-8")
     (out / "stats.html").write_text(_page(cfg, "Statistics", _stats_body(days[:30]),
                                           script=False), "utf-8")
     (out / "feed.xml").write_text(_rss(cfg, days), "utf-8")

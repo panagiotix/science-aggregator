@@ -126,6 +126,17 @@ indicator, not a measurement.
 Circulation is re-checked for three days after a story appears, since sharing grows
 over time. Link counts only cover the *same* URL; shares via other addresses are missed.
 
+## Saving items for later
+
+Click ☆ on any item to save it; the **★ Saved** page lists everything you saved, with a
+note field (angle, people to call, deadline…). Saved items keep their full reference, so
+they stay after the item leaves the main page. From that page you can export to **RIS**
+(Zotero, Mendeley, EndNote), **CSV** (Excel) or copy a plain list.
+
+Saved items are stored in your browser, not on GitHub: they are private, but they are
+per device. Use **Backup** (downloads a small file) and **Restore** on another device to
+move them, and keep a backup before clearing your browser data.
+
 ## Reading it occasionally
 
 The main page keeps the last 4 weeks and opens on the last 2 weeks. The period menu
