@@ -43,6 +43,8 @@ def _badge(text, cls=""):
 def _metrics_html(it: dict) -> str:
     m = it.get("metrics") or {}
     out = []
+    if m.get("outlets", 1) > 1:
+        out.append(_badge(f'covered by {m["outlets"]} outlets', "hot"))
     if m.get("hn_points") or m.get("hn_comments"):
         link = m.get("hn_url", "#")
         out.append(f'<a class="metric" href="{escape(link)}" title="Hacker News">'
@@ -119,6 +121,13 @@ def _card(it: dict, tz) -> str:
         extra += '<p class="tags">' + " ".join(
             f"<span>{escape(t)}</span>" for t in it["tags"][:5]) + "</p>"
 
+    if it.get("also"):
+        extra += ('<details class="also"><summary>Also covered by '
+                  + escape(", ".join(sorted({a["source"] for a in it["also"]})))
+                  + "</summary><ul>" + "".join(
+                      f'<li><a href="{escape(a["url"])}">{escape(a["title"])}</a> — '
+                      f'{escape(a["source"])}</li>' for a in it["also"]) + "</ul></details>")
+
     summary = it.get("summary") or ""
     if kind == "social":
         title_html = f'<a href="{escape(it["url"])}">{escape(summary[:280])}</a>'
@@ -131,10 +140,10 @@ def _card(it: dict, tz) -> str:
                             " ".join(p.get("greek_institutions", []))]).lower()
     return f"""
 <article class="card {kind}" data-kind="{kind}" data-source="{escape(it['source'])}"
-  data-lang="{escape(it.get('lang') or '')}"
+  data-lang="{escape(it.get('lang') or '')}" data-day="{escape(it.get('_day') or '')}"
   data-date="{escape(it.get('published') or '')}" data-buzz="{m.get('buzz', 0)}"
   data-text="{escape(search_blob)}">
-  <h3>{title_html}</h3>
+  <span class="newmark">new</span><h3>{title_html}</h3>
   <p class="meta">{' · '.join(meta)}</p>
   {f'<p class="summary">{escape(summary)}</p>' if summary else ''}
   {extra}
@@ -188,37 +197,64 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 .bar{background:var(--accent);height:10px;border-radius:2px;display:inline-block}
 .errors{background:#fff6e5;border:1px solid #f0d9a8;padding:8px 14px;border-radius:6px;
 font-size:13px}.errors summary{cursor:pointer}
+.also{font-size:13px;margin:6px 0}.also summary{cursor:pointer;color:var(--hot)}
+.also ul{margin:4px 0 0 18px;padding:0}
+.newmark{display:none;float:right;font-size:11px;background:var(--hot);color:#fff;
+border-radius:3px;padding:0 5px;margin-left:6px}.card.isnew .newmark{display:inline-block}
+.top{background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 16px}
+.top ol{margin:8px 0;padding-left:22px}.top li{margin:10px 0}
+.top li a.t{font-family:Georgia,serif;font-size:16px;color:var(--ink);text-decoration:none}
+.top li a.t:hover{color:var(--accent)}.top .why{color:var(--muted);font-size:13px}
+.how{font-size:13px;color:var(--muted);margin:6px 0 10px}.how summary{cursor:pointer}
+#more{display:block;margin:18px auto;padding:8px 18px;border:1px solid var(--line);
+background:#fff;border-radius:20px;font:inherit;cursor:pointer}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:30px}
 @media (max-width:600px){header h1{font-size:22px}.grid{grid-template-columns:1fr}}
 """
 
 JS = """
-const cards=[...document.querySelectorAll('#grid .card')];const q=document.getElementById('q');
-const src=document.getElementById('src');const lang=document.getElementById('lang');const sort=document.getElementById('sort');
-const grid=document.getElementById('grid');const cnt=document.getElementById('cnt');let kind='all';
+const $=id=>document.getElementById(id);
+const cards=[...document.querySelectorAll('#grid .card')];const grid=$('grid');
+const LATEST=document.body.dataset.latest||'';let kind='all',limit=150;
+let lastVisit='';try{lastVisit=localStorage.getItem('lastVisit')||'';
+ if(LATEST)localStorage.setItem('lastVisit',LATEST);}catch(e){}
+if(lastVisit&&$('period')&&LATEST>lastVisit){const o=document.createElement('option');
+ o.value='new';o.textContent='New since my last visit ('+lastVisit+')';$('period').prepend(o);}
+const dayMs=86400000,latestT=LATEST?Date.parse(LATEST):0;
+cards.forEach(c=>{if(lastVisit&&c.dataset.day>lastVisit)c.classList.add('isnew');});
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));
- b.classList.add('on');kind=b.dataset.k;apply();});
-function apply(){const t=(q.value||'').toLowerCase();const s=src.value;let n=0;
- const sorted=[...cards].sort((a,b)=>sort.value==='buzz'?(+b.dataset.buzz)-(+a.dataset.buzz)
-  :(b.dataset.date||'').localeCompare(a.dataset.date||''));
+ b.classList.add('on');kind=b.dataset.k;limit=150;apply();});
+function inPeriod(c){const p=$('period')?$('period').value:'all';if(p==='all')return true;
+ if(p==='new')return c.classList.contains('isnew');
+ const age=(latestT-Date.parse(c.dataset.day||LATEST))/dayMs;return age<+p;}
+function apply(){const t=($('q').value||'').toLowerCase(),s=$('src').value,l=$('lang').value;
+ const by=$('sort').value;let n=0,shown=0;
+ const sorted=[...cards].sort((a,b)=>by==='buzz'?(+b.dataset.buzz)-(+a.dataset.buzz)
+  :((b.dataset.date||b.dataset.day)||'').localeCompare((a.dataset.date||a.dataset.day)||''));
  sorted.forEach(c=>{grid.appendChild(c);const ok=(kind==='all'||c.dataset.kind===kind)&&
-  (!s||c.dataset.source===s)&&(!lang.value||c.dataset.lang===lang.value)&&(!t||c.dataset.text.includes(t));c.style.display=ok?'':'none';
-  if(ok)n++;});cnt.textContent=n+' items';}
-[q,src,sort,lang].forEach(e=>e&&e.addEventListener('input',apply));apply();
+  (!s||c.dataset.source===s)&&(!l||c.dataset.lang===l)&&inPeriod(c)&&
+  (!t||c.dataset.text.includes(t));if(ok)n++;const vis=ok&&shown<limit;if(vis)shown++;
+  c.style.display=vis?'':'none';});
+ $('cnt').textContent=n+' items';$('more').style.display=n>shown?'':'none';
+ $('more').textContent='Show more ('+(n-shown)+' left)';}
+$('more').onclick=()=>{limit+=150;apply();};
+['q','src','lang','sort','period'].forEach(id=>$(id)&&$(id).addEventListener('input',()=>{limit=150;apply();}));
+apply();
 """
 
 
-def _page(cfg, title, body, depth=0, script=True) -> str:
+def _page(cfg, title, body, depth=0, script=True, latest="") -> str:
     site = cfg.get("site", {})
     up = "../" * depth
     return f"""<!doctype html><html lang="{escape(site.get('lang', 'en'))}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)}</title><style>{CSS}</style>
-<link rel="alternate" type="application/rss+xml" href="{up}feed.xml" title="RSS"></head><body>
+<link rel="alternate" type="application/rss+xml" href="{up}feed.xml" title="RSS"></head>
+<body data-latest="{escape(latest)}">
 <header><h1>{escape(site.get('title', 'Science Digest'))}</h1>
 <p class="sub">{escape(site.get('subtitle', ''))}</p>
-<nav><a href="{up}index.html">Today</a><a href="{up}archive.html">Archive</a>
+<nav><a href="{up}index.html">Latest</a><a href="{up}archive.html">Archive</a>
 <a href="{up}stats.html">Statistics</a><a href="{up}feed.xml">RSS</a></nav></header>
 <main>{body}</main>
 <footer>Updated automatically every day · data in <code>data/</code> ·
@@ -226,37 +262,83 @@ metadata and links only; read the full stories at their sources.</footer>
 {f'<script>{JS}</script>' if script else ''}</body></html>"""
 
 
-def _day_body(cfg, day: dict, tz, top_week: list[dict], depth: int) -> str:
-    items = day["items"]
-    c = Counter(i["kind"] for i in items)
+def _controls(items, periods: bool) -> str:
     sources = sorted({i["source"] for i in items}, key=str.lower)
     langs = sorted({i.get("lang") for i in items if i.get("lang")})
-    up = "../" * depth
-    nice = datetime.fromisoformat(day["date"]).strftime("%A %d %B %Y")
-    body = [f'<h2 style="margin-top:8px">{nice}</h2>',
-            f'<p class="count">{c.get("news", 0)} news · {c.get("paper", 0)} Greek-affiliated '
-            f'papers · {c.get("social", 0)} Bluesky posts · '
-            f'<a href="{up}data/{day["date"]}.csv">CSV</a> · '
-            f'<a href="{up}data/{day["date"]}.json">JSON</a></p>']
-    if day.get("errors"):
-        body.append('<details class="errors"><summary>⚠ ' + str(len(day["errors"]))
-                    + ' source(s) had problems on the last run</summary><ul>'
-                    + "".join(f"<li>{escape(e)}</li>" for e in day["errors"]) + "</ul></details>")
-    if top_week:
-        body.append("<h2>Most circulated this week</h2><div class='grid'>"
-                    + "".join(_card(i, tz) for i in top_week) + "</div><h2>Today’s items</h2>")
-    body.append(f"""<div class="controls"><span class="tabs">
+    period = ("""<select id="period"><option value="1">Latest run</option>
+<option value="3">Last 3 days</option><option value="7">Last week</option>
+<option value="14" selected>Last 2 weeks</option><option value="21">Last 3 weeks</option>
+<option value="28">Last 4 weeks</option>
+</select>""" if periods else "")
+    return f"""<div class="controls"><span class="tabs">
 <button class="on" data-k="all">All</button><button data-k="news">News</button>
 <button data-k="paper">Greek research</button><button data-k="social">Bluesky</button></span>
 <input id="q" type="search" placeholder="Filter: word, author, institution…">
-<select id="src"><option value="">All sources</option>
+{period}<select id="src"><option value="">All sources</option>
 {''.join(f'<option>{escape(s)}</option>' for s in sources)}</select>
 <select id="lang"><option value="">All languages</option>
 {''.join(f'<option value="{escape(l)}">{escape(l.upper())}</option>' for l in langs)}</select>
 <select id="sort"><option value="date">Newest first</option>
-<option value="buzz">Most circulated</option></select><span class="count" id="cnt"></span></div>
-<div class="grid" id="grid">{''.join(_card(i, tz) for i in items)}</div>""")
-    return "\n".join(body)
+<option value="buzz">Most covered / shared</option></select>
+<span class="count" id="cnt"></span></div>"""
+
+
+def _errors_html(errors) -> str:
+    if not errors:
+        return ""
+    return ('<details class="errors"><summary>⚠ ' + str(len(errors))
+            + ' source(s) had problems on the last run</summary><ul>'
+            + "".join(f"<li>{escape(e)}</li>" for e in errors) + "</ul></details>")
+
+
+def _why(it) -> str:
+    m = it.get("metrics") or {}
+    parts = []
+    if m.get("outlets", 1) > 1:
+        names = sorted({it["source"]} | {a["source"] for a in it.get("also", [])})
+        parts.append(f'covered by {m["outlets"]} outlets ({", ".join(names[:5])})')
+    if m.get("bsky_posts"):
+        parts.append(f'🦋 {m["bsky_posts"]} Bluesky posts')
+    if m.get("hn_points"):
+        parts.append(f'HN ▲{m["hn_points"]}')
+    if m.get("news_mentions"):
+        parts.append(f'cited in {m["news_mentions"]} news stories')
+    if m.get("researcher_shares"):
+        parts.append(f'shared by {m["researcher_shares"]} followed researchers')
+    return " · ".join(parts)
+
+
+def _top_html(top: list[dict], bluesky_on: bool) -> str:
+    if not top:
+        return ""
+    rows = "".join(
+        f'<li><a class="t" href="{escape(i["url"])}">{escape(i["title"])}</a><br>'
+        f'<span class="why">{escape(i["source"])} · {escape(_why(i))}</span></li>' for i in top)
+    note = ("" if bluesky_on else
+            " <b>Bluesky sharing is not counted yet:</b> add the BSKY_HANDLE and "
+            "BSKY_APP_PASSWORD secrets to include it.")
+    return f"""<h2>Most covered and shared — last 7 days</h2>
+<details class="how"><summary>How is this ranked?</summary>
+Each story gets points for: the number of your outlets that covered the same story
+(matched by shared DOI or by closely matching headline and opening words), Bluesky posts
+linking to any version of it, Hacker News discussion, Greek papers cited in news, and
+shares by the Bluesky researchers you follow. Big numbers are damped (logarithms) so
+one signal cannot dominate. Treat it as an indicator, not a measurement.{note}</details>
+<div class="top"><ol>{rows}</ol></div>"""
+
+
+def _listing_body(cfg, heading: str, items: list[dict], tz, depth: int, errors=None,
+                  downloads: str = "", top: str = "", periods: bool = False) -> str:
+    c = Counter(i["kind"] for i in items)
+    body = [f'<h2 style="margin-top:8px">{escape(heading)}</h2>',
+            f'<p class="count">{c.get("news", 0)} news · {c.get("paper", 0)} Greek-affiliated '
+            f'papers · {c.get("social", 0)} Bluesky posts{downloads}</p>',
+            _errors_html(errors), top,
+            ("<h2>All items</h2>" if top else ""),
+            _controls(items, periods),
+            f'<div class="grid" id="grid">{"".join(_card(i, tz) for i in items)}</div>'
+            '<button id="more">Show more</button>']
+    return "\n".join(b for b in body if b)
 
 
 def _stats_body(days: list[dict]) -> str:
@@ -344,21 +426,51 @@ def build_site(cfg: dict, store, out: Path) -> None:
                                               script=False), "utf-8")
         return
 
-    week = [i for d in days[:7] for i in d["items"] if i["kind"] in ("news", "paper")]
-    top_week = sorted([i for i in week if (i.get("metrics") or {}).get("buzz", 0) > 0],
-                      key=lambda i: i["metrics"]["buzz"], reverse=True)[:6]
+    for d in days:
+        for it in d["items"]:
+            it["_day"] = d["date"]
 
-    for i, day in enumerate(days):
+    show_days = int(cfg.get("site", {}).get("show_days", 28))
+    window = [i for d in days[:show_days] for i in d["items"]]
+    latest = days[0]["date"]
+
+    # Most covered/shared: one entry per story, last 7 days, only with real signals.
+    seen_story, top = set(), []
+    week = [i for d in days[:7] for i in d["items"] if i["kind"] in ("news", "paper")]
+    for it in sorted(week, key=lambda i: (i.get("metrics") or {}).get("buzz", 0), reverse=True):
+        if not _why(it):
+            continue
+        key = it.get("story") or it["id"]
+        tkey = " ".join(it["title"].lower().split())
+        if key in seen_story or tkey in seen_story:
+            continue
+        seen_story.update({key, tkey})
+        top.append(it)
+        if len(top) == 10:
+            break
+    bluesky_on = bool(days[0].get("run", {}).get("bluesky_search"))
+
+    for day in days:
+        nice = datetime.fromisoformat(day["date"]).strftime("%A %d %B %Y")
+        dl = (f' · <a href="../data/{day["date"]}.csv">CSV</a>'
+              f' · <a href="../data/{day["date"]}.json">JSON</a>')
         (out / "days" / f"{day['date']}.html").write_text(
-            _page(cfg, f"Science digest – {day['date']}", _day_body(cfg, day, tz, [], 1), 1),
-            "utf-8")
+            _page(cfg, f"Science digest – {day['date']}",
+                  _listing_body(cfg, nice, day["items"], tz, 1, downloads=dl), 1,
+                  latest=day["date"]), "utf-8")
         (out / "data" / f"{day['date']}.json").write_text(
             json.dumps(day, ensure_ascii=False), "utf-8")
         _csv(out / "data" / f"{day['date']}.csv", day)
 
+    first = days[min(show_days, len(days)) - 1]["date"]
+    heading = f"Last {min(show_days, len(days))} days ({first} → {latest})"
     (out / "index.html").write_text(
         _page(cfg, cfg.get("site", {}).get("title", "Science digest"),
-              _day_body(cfg, days[0], tz, top_week, 0)), "utf-8")
+              _listing_body(cfg, heading, window, tz, 0, errors=days[0].get("errors"),
+                            downloads=f' · last updated {latest} · '
+                                      f'<a href="data/{latest}.csv">today’s CSV</a>',
+                            top=_top_html(top, bluesky_on), periods=True),
+              latest=latest), "utf-8")
 
     rows = "".join(
         f'<tr><td><a href="days/{d["date"]}.html">{d["date"]}</a></td>'

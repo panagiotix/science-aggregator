@@ -13,7 +13,7 @@ import tomllib
 from datetime import datetime
 from pathlib import Path
 
-from . import feeds, papers, render, social, sources_admin
+from . import cluster, feeds, papers, render, social, sources_admin
 from .store import Store
 from .util import iso, now_utc
 
@@ -108,7 +108,7 @@ def enrich(cfg: dict, store: Store, bsky: social.Bluesky) -> None:
     """Cross-reference items and refresh circulation metrics for recent days."""
     mcfg = cfg.get("metrics", {})
     refresh_days = int(mcfg.get("refresh_days", 3))
-    max_checks = int(mcfg.get("max_checks_per_run", 150))
+    max_checks = int(mcfg.get("max_checks_per_run", 400))
     days = store.recent_days(max(refresh_days, 14))
     all_items = [i for d in days for i in d["items"]]
 
@@ -127,6 +127,20 @@ def enrich(cfg: dict, store: Store, bsky: social.Bluesky) -> None:
             m["news_mentions"] = len(doi_refs.get(it["dois"][0], []))
         if it["kind"] == "news":
             m["researcher_shares"] = len(url_refs.get(it["url"], []))
+
+    # 1b) Same story covered by several outlets (no login or API needed).
+    for cid, members in cluster.cluster(all_items).items():
+        outlets = sorted({m["source"] for m in members})
+        for it in members:
+            it["story"] = cid
+            it["metrics"]["outlets"] = len(outlets)
+            seen_src = {it["source"]}
+            it["also"] = []
+            for o in members:
+                if o["source"] not in seen_src:
+                    seen_src.add(o["source"])
+                    it["also"].append({"source": o["source"], "title": o["title"],
+                                       "url": o["url"]})
 
     # 2) DOIs cited in news stories: look up journal + whether authors are Greek.
     lookups = 0
@@ -155,9 +169,19 @@ def enrich(cfg: dict, store: Store, bsky: social.Bluesky) -> None:
                 print(f"  metrics failed for {url}: {e}")
             checks += 1
             time.sleep(float(mcfg.get("pause_seconds", 0.3)))
+    # 4) Scores. A story's score adds up the shares of every outlet's version of it.
+    stories: dict[str, dict] = {}
+    for it in all_items:
+        if it.get("story"):
+            agg = stories.setdefault(it["story"], {})
+            for k in ("hn_points", "hn_comments", "bsky_posts", "bsky_likes", "bsky_reposts",
+                      "researcher_shares"):
+                agg[k] = agg.get(k, 0) + (it["metrics"].get(k) or 0)
+            agg["outlets"] = it["metrics"].get("outlets", 1)
+    for it in all_items:
+        m = it["metrics"]
+        m["buzz"] = round(social.buzz_score(stories.get(it.get("story"), m)), 1)
     for d in days:
-        for it in d["items"]:
-            it["metrics"]["buzz"] = round(social.buzz_score(it["metrics"]), 1)
         store.save_day(d)
     print(f"Metrics refreshed for {checks} items")
 

@@ -112,11 +112,27 @@ one partner among hundreds) and an optional topic `search`/`query` are in the
 | shared by Greek researchers ×N | the Bluesky accounts you follow linked to this story |
 | HN ▲points · 💬comments | Hacker News discussion of the exact link |
 | 🦋 N posts | Bluesky posts linking to the exact URL in the last 7 days (needs the Bluesky secrets) |
-| Most circulated | ranked by a simple weighted sum of the above |
+| covered by N outlets / Also covered by… | the same story appears in N of your sources (same DOI, or closely matching headline and opening words, published within 4 days) |
+| Most covered and shared | ranking of the last 7 days, one line per story (see below) |
+
+**How "Most covered and shared" is ranked.** Points for each extra outlet covering the
+story (the strongest signal that needs no login), Bluesky posts linking to any version of
+it (needs the Bluesky secrets; scientists are very active there), Greek papers cited in
+news, shares by the researchers you follow, and Hacker News (weak for science, so it
+counts little). Large numbers are damped with logarithms so one signal cannot dominate.
+Stories in different languages are not matched to each other. Treat the ranking as an
+indicator, not a measurement.
 
 Circulation is re-checked for three days after a story appears, since sharing grows
-over time. Counts only cover links to the *same* URL; shares via other addresses are
-missed, so treat them as indicators, not totals.
+over time. Link counts only cover the *same* URL; shares via other addresses are missed.
+
+## Reading it occasionally
+
+The main page keeps the last 4 weeks and opens on the last 2 weeks. The period menu
+offers latest run, 3 days, and 1, 2, 3 or 4 weeks. When you come back
+after some days, the page marks items added since your last visit with a red **new**
+label and offers a "New since my last visit" period. This is remembered by your browser,
+so it works per device.
 
 ---
 

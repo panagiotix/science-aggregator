@@ -166,8 +166,17 @@ def hn_mentions(url: str) -> dict | None:
 
 
 def buzz_score(m: dict) -> float:
-    """One number for sorting by circulation. Weights are deliberately simple."""
-    return (m.get("hn_points", 0) + 2 * m.get("hn_comments", 0)
-            + 3 * m.get("bsky_posts", 0) + m.get("bsky_likes", 0) + 2 * m.get("bsky_reposts", 0)
-            + m.get("likes", 0) + 2 * m.get("reposts", 0)
-            + 5 * m.get("news_mentions", 0))
+    """One number for ranking how widely something circulates.
+
+    Logarithms stop a single huge signal (e.g. 900 Hacker News points) from
+    swamping everything else; each extra outlet covering a story counts a lot,
+    because it is the most reliable signal available without paid services.
+    """
+    from math import log2
+    return (15 * max(m.get("outlets", 1) - 1, 0)
+            + 8 * log2(1 + m.get("bsky_posts", 0))
+            + 3 * log2(1 + m.get("bsky_likes", 0) + m.get("bsky_reposts", 0))
+            + 2 * log2(1 + m.get("hn_points", 0) + m.get("hn_comments", 0))  # tech audience: weak signal
+            + 10 * m.get("news_mentions", 0)
+            + 6 * m.get("researcher_shares", 0)
+            + 3 * log2(1 + m.get("likes", 0) + 2 * m.get("reposts", 0)))

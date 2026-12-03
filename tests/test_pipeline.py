@@ -220,7 +220,7 @@ class Pipeline(unittest.TestCase):
         html = (site / "index.html").read_text("utf-8")
         self.assertIn("Greek first author", html)
         self.assertIn("HN ▲120", html)
-        self.assertIn("Most circulated this week", html)
+        self.assertIn("Most covered and shared", html)
         self.assertTrue((site / "feed.xml").exists())
         self.assertTrue((site / "data" / f"{TODAY}.csv").exists())
         self.assertTrue((site / "stats.html").exists())
