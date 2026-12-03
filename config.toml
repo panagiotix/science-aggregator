@@ -197,13 +197,36 @@ max_authors   = 50
 [bluesky]
 lookback_hours = 36
 accounts = [
-  # "someone.bsky.social",
+  "charlesbehr.bsky.social",
+  "ajspi.bsky.social",
+  "sylvestrehuet.bsky.social",
+  "ignassej.bsky.social",
+  "alexandradelbot.bsky.social",
+  "nnaguet.bsky.social",
+  "audreygarric.bsky.social",
+  "stephanehorel.bsky.social",
+  "mathigerard.bsky.social",
+  "thomasbaietto.bsky.social",
+  "veroniquemorin.bsky.social",
+  "iansample.bsky.social",
+  "bbcvic.bsky.social",
+  "pallabg.bsky.social",
+  "t0mclark3.bsky.social",
+  "whippletom.bsky.social",
+  "rhysblakely.bsky.social",
+  "ben-spencer.bsky.social",
+  "rogerhighfield.bsky.social",
+  "jjaron.bsky.social",
+  "tinymaddie.bsky.social",
+  "tomhowarth.bsky.social",
+  "chrisbaraniuk.com",
+  "andrewgregory.com",
+  "robinbisson.bsky.social",
 ]
 # Keep only posts containing one of these words (leave empty to keep all posts).
 keywords = []
-searches = [
+searches = []
   # "έρευνα", "πανεπιστήμιο", "Greek researchers",
-]
 search_lang = ""        # e.g. "el" to keep only Greek-language posts
 
 # ---------------------------------------------------------------------------
