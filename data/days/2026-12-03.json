@@ -24,10 +24,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:17+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:37:51+00:00",
+    "buzz": 8.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "138168b0b3e091b8",
+   "also": []
   },
   {
    "id": "336ba9196d954175",
@@ -52,10 +58,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:18+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:37:52+00:00",
+    "buzz": 8.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "336ba9196d954175",
+   "also": []
   },
   {
    "id": "8be283625a3df455",
@@ -80,10 +92,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:18+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:37:53+00:00",
+    "buzz": 8.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "8be283625a3df455",
+   "also": []
   },
   {
    "id": "a2831182bd032814",
@@ -108,10 +126,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:19+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:37:54+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "a2831182bd032814",
+   "also": []
   },
   {
    "id": "10b537dbb4bc3386",
@@ -136,10 +160,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:19+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:37:55+00:00",
+    "buzz": 8.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "10b537dbb4bc3386",
+   "also": []
   },
   {
    "id": "8e30996c8ed5d40c",
@@ -164,10 +194,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:20+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:37:55+00:00",
+    "buzz": 8.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "8e30996c8ed5d40c",
+   "also": []
   },
   {
    "id": "7bbf906c98a0fcf5",
@@ -192,10 +228,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:21+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:37:56+00:00",
+    "buzz": 8.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "7bbf906c98a0fcf5",
+   "also": []
   },
   {
    "id": "f0290f2ceef44737",
@@ -220,10 +262,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:21+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:37:57+00:00",
+    "buzz": 8.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "f0290f2ceef44737",
+   "also": []
   },
   {
    "id": "777b047bf7439115",
@@ -248,10 +296,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:22+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:37:58+00:00",
+    "buzz": 15.7,
+    "outlets": 1,
+    "bsky_posts": 2,
+    "bsky_likes": 1,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "777b047bf7439115",
+   "also": []
   },
   {
    "id": "b30a92b305a550bc",
@@ -276,10 +330,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:22+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:37:59+00:00",
+    "buzz": 17.4,
+    "outlets": 1,
+    "bsky_posts": 2,
+    "bsky_likes": 1,
+    "bsky_reposts": 1
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "b30a92b305a550bc",
+   "also": []
   },
   {
    "id": "ac56c74b4674596d",
@@ -304,10 +364,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:23+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:00+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "ac56c74b4674596d",
+   "also": []
   },
   {
    "id": "9b1146669ae9b58e",
@@ -333,10 +399,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:24+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:01+00:00",
+    "buzz": 8.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "9b1146669ae9b58e",
+   "also": []
   },
   {
    "id": "4449aef64bb2cea0",
@@ -363,10 +435,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:24+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:02+00:00",
+    "buzz": 26.0,
+    "outlets": 1,
+    "bsky_posts": 3,
+    "bsky_likes": 8,
+    "bsky_reposts": 1
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "4449aef64bb2cea0",
+   "also": []
   },
   {
    "id": "fe580cc9ddd12f91",
@@ -394,10 +472,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:25+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:03+00:00",
+    "buzz": 16.0,
+    "outlets": 1,
+    "bsky_posts": 3,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "fe580cc9ddd12f91",
+   "also": []
   },
   {
    "id": "ed71dcf9f455791f",
@@ -427,10 +511,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:26+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:04+00:00",
+    "buzz": 16.0,
+    "outlets": 1,
+    "bsky_posts": 3,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "ed71dcf9f455791f",
+   "also": []
   },
   {
    "id": "4244d33ddef8a3c4",
@@ -456,10 +546,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:27+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:04+00:00",
+    "buzz": 28.5,
+    "outlets": 1,
+    "bsky_posts": 4,
+    "bsky_likes": 6,
+    "bsky_reposts": 3
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "4244d33ddef8a3c4",
+   "also": []
   },
   {
    "id": "705165acec4b9d84",
@@ -486,10 +582,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:28+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:06+00:00",
+    "buzz": 56.1,
+    "outlets": 1,
+    "bsky_posts": 16,
+    "bsky_likes": 177,
+    "bsky_reposts": 45
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "705165acec4b9d84",
+   "also": []
   },
   {
    "id": "898f36df1e40dcc6",
@@ -515,10 +617,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:29+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:07+00:00",
+    "buzz": 34.4,
+    "outlets": 1,
+    "bsky_posts": 12,
+    "bsky_likes": 2,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "898f36df1e40dcc6",
+   "also": []
   },
   {
    "id": "d50a383325a00fc3",
@@ -544,10 +652,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:30+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:07+00:00",
+    "buzz": 35.3,
+    "outlets": 1,
+    "bsky_posts": 8,
+    "bsky_likes": 7,
+    "bsky_reposts": 2
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "d50a383325a00fc3",
+   "also": []
   },
   {
    "id": "f03d1f67b7e98051",
@@ -573,10 +687,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:30+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:08+00:00",
+    "buzz": 23.8,
+    "outlets": 1,
+    "bsky_posts": 2,
+    "bsky_likes": 11,
+    "bsky_reposts": 1
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "f03d1f67b7e98051",
+   "also": []
   },
   {
    "id": "029ff43674668b0e",
@@ -601,10 +721,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:31+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:09+00:00",
+    "buzz": 37.6,
+    "outlets": 1,
+    "bsky_posts": 6,
+    "bsky_likes": 20,
+    "bsky_reposts": 12
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "029ff43674668b0e",
+   "also": []
   },
   {
    "id": "acb6dfa5415204e5",
@@ -630,10 +756,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:31+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:10+00:00",
+    "buzz": 30.2,
+    "outlets": 1,
+    "bsky_posts": 6,
+    "bsky_likes": 3,
+    "bsky_reposts": 2
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "acb6dfa5415204e5",
+   "also": []
   },
   {
    "id": "db052e1ad20cfd0a",
@@ -661,10 +793,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:32+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:10+00:00",
+    "buzz": 19.0,
+    "outlets": 1,
+    "bsky_posts": 3,
+    "bsky_likes": 1,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "db052e1ad20cfd0a",
+   "also": []
   },
   {
    "id": "7c88c95d5132feed",
@@ -692,10 +830,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:33+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:11+00:00",
+    "buzz": 25.4,
+    "outlets": 1,
+    "bsky_posts": 5,
+    "bsky_likes": 2,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "7c88c95d5132feed",
+   "also": []
   },
   {
    "id": "02d522fee988ace4",
@@ -721,10 +865,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:33+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:12+00:00",
+    "buzz": 39.3,
+    "outlets": 1,
+    "bsky_posts": 8,
+    "bsky_likes": 16,
+    "bsky_reposts": 8
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "02d522fee988ace4",
+   "also": []
   },
   {
    "id": "55c9f4f42607c679",
@@ -751,10 +901,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:34+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:13+00:00",
+    "buzz": 8.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "55c9f4f42607c679",
+   "also": []
   },
   {
    "id": "bdf43dccf078d838",
@@ -784,10 +940,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:34+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:14+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "bdf43dccf078d838",
+   "also": []
   },
   {
    "id": "0c9afb471a34d160",
@@ -813,10 +975,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:35+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:15+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "0c9afb471a34d160",
+   "also": []
   },
   {
    "id": "83f00df1bc78aeb6",
@@ -850,8 +1018,12 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:35+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:15+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "first_seen": "2026-12-03",
    "doi_info": {
@@ -860,7 +1032,9 @@
     "venue": "Astrobiology",
     "date": "2026-11-17",
     "greek": false
-   }
+   },
+   "story": "83f00df1bc78aeb6",
+   "also": []
   },
   {
    "id": "f384d04a208bb5d5",
@@ -890,10 +1064,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:36+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:16+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "f384d04a208bb5d5",
+   "also": []
   },
   {
    "id": "e10bc58fc108e80b",
@@ -921,10 +1101,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:37+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:17+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "e10bc58fc108e80b",
+   "also": []
   },
   {
    "id": "59f7bcce8d46ac1e",
@@ -950,10 +1136,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:37+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:18+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "59f7bcce8d46ac1e",
+   "also": []
   },
   {
    "id": "f53e83f51e7f2eb9",
@@ -984,10 +1176,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:38+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:19+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "f53e83f51e7f2eb9",
+   "also": []
   },
   {
    "id": "2fd7aafe78cabf48",
@@ -1013,10 +1211,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:38+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:19+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "2fd7aafe78cabf48",
+   "also": []
   },
   {
    "id": "e9f4cdb46ccb7289",
@@ -1046,10 +1250,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:39+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:21+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "e9f4cdb46ccb7289",
+   "also": []
   },
   {
    "id": "a98697901f0c6fb0",
@@ -1076,10 +1286,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:40+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:22+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "a98697901f0c6fb0",
+   "also": []
   },
   {
    "id": "48ac9ffaf207ff4f",
@@ -1108,11 +1324,17 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:40+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:23+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "first_seen": "2026-12-03",
-   "doi_info": {}
+   "doi_info": {},
+   "story": "48ac9ffaf207ff4f",
+   "also": []
   },
   {
    "id": "3971f87d9e3ab011",
@@ -1138,10 +1360,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:41+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:25+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "3971f87d9e3ab011",
+   "also": []
   },
   {
    "id": "9809cbb0dde18f21",
@@ -1173,10 +1401,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:42+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:25+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "9809cbb0dde18f21",
+   "also": []
   },
   {
    "id": "a0d10968bc8f1c82",
@@ -1199,10 +1433,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:42+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:26+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "a0d10968bc8f1c82",
+   "also": []
   },
   {
    "id": "673e062449df26c4",
@@ -1225,10 +1465,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:43+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:27+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "673e062449df26c4",
+   "also": []
   },
   {
    "id": "9eb83bf1e5f1b490",
@@ -1251,10 +1497,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:43+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:28+00:00",
+    "buzz": 8.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "9eb83bf1e5f1b490",
+   "also": []
   },
   {
    "id": "554e82e6cadad888",
@@ -1279,10 +1531,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:44+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:29+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "554e82e6cadad888",
+   "also": []
   },
   {
    "id": "d549be2761cf4aa4",
@@ -1307,10 +1565,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:45+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:30+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "d549be2761cf4aa4",
+   "also": []
   },
   {
    "id": "da873d6a17e77cc4",
@@ -1335,10 +1599,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:45+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:31+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "da873d6a17e77cc4",
+   "also": []
   },
   {
    "id": "a5b0fba401f4cbfa",
@@ -1363,10 +1633,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:46+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:33+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "a5b0fba401f4cbfa",
+   "also": []
   },
   {
    "id": "f42cf5f6190a1648",
@@ -1391,10 +1667,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:47+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:35+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "f42cf5f6190a1648",
+   "also": []
   },
   {
    "id": "6f6486f3d7b77b6c",
@@ -1419,10 +1701,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:48+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:36+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "6f6486f3d7b77b6c",
+   "also": []
   },
   {
    "id": "cc9f666f767adc95",
@@ -1447,10 +1735,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:48+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:37+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "cc9f666f767adc95",
+   "also": []
   },
   {
    "id": "b4434947b12343d8",
@@ -1475,10 +1769,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:49+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:37+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "b4434947b12343d8",
+   "also": []
   },
   {
    "id": "2d0fcd0d6847444b",
@@ -1503,10 +1803,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:49+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:38+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "2d0fcd0d6847444b",
+   "also": []
   },
   {
    "id": "8b3e20739a4f15cf",
@@ -1531,10 +1837,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:51+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:39+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "8b3e20739a4f15cf",
+   "also": []
   },
   {
    "id": "c66aaca5409e9eb9",
@@ -1559,10 +1871,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:51+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:40+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "c66aaca5409e9eb9",
+   "also": []
   },
   {
    "id": "1bed988cfdf82b5b",
@@ -1587,10 +1905,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:52+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:41+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "1bed988cfdf82b5b",
+   "also": []
   },
   {
    "id": "52f9f415edb77d03",
@@ -1615,10 +1939,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:52+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:42+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "52f9f415edb77d03",
+   "also": []
   },
   {
    "id": "ad35fb7a672016bf",
@@ -1643,10 +1973,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:53+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:42+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "ad35fb7a672016bf",
+   "also": []
   },
   {
    "id": "e7ef8aafd737d2c2",
@@ -1667,10 +2003,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:53+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:43+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "e7ef8aafd737d2c2",
+   "also": []
   },
   {
    "id": "53a13acfe83b232e",
@@ -1691,10 +2033,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:55+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:44+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "53a13acfe83b232e",
+   "also": []
   },
   {
    "id": "e39ca424f4081dfc",
@@ -1715,10 +2063,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:55+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:45+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "e39ca424f4081dfc",
+   "also": []
   },
   {
    "id": "85cdbb0b6b792f83",
@@ -1739,10 +2093,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:56+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:46+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "85cdbb0b6b792f83",
+   "also": []
   },
   {
    "id": "7f0b414301344045",
@@ -1763,10 +2123,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:57+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:48+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "7f0b414301344045",
+   "also": []
   },
   {
    "id": "22734fa1c0f0f225",
@@ -1787,10 +2153,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:57+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:49+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "22734fa1c0f0f225",
+   "also": []
   },
   {
    "id": "810685f02ea115c6",
@@ -1811,10 +2183,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:58+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:49+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "810685f02ea115c6",
+   "also": []
   },
   {
    "id": "a6c9dc02bb69d0fe",
@@ -1835,10 +2213,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:59+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:50+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "a6c9dc02bb69d0fe",
+   "also": []
   },
   {
    "id": "618c398b65c47180",
@@ -1859,10 +2243,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:12:59+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:51+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "618c398b65c47180",
+   "also": []
   },
   {
    "id": "76fd737484f6562a",
@@ -1883,10 +2273,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:00+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:52+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "76fd737484f6562a",
+   "also": []
   },
   {
    "id": "0b31586203daddcf",
@@ -1907,10 +2303,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:01+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:52+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "0b31586203daddcf",
+   "also": []
   },
   {
    "id": "0c34b613d17c9a19",
@@ -1931,10 +2333,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:02+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:53+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "0c34b613d17c9a19",
+   "also": []
   },
   {
    "id": "ac82f26af2356bd3",
@@ -1955,10 +2363,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:02+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:54+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "ac82f26af2356bd3",
+   "also": []
   },
   {
    "id": "5262d715096611f2",
@@ -1979,10 +2393,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:03+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:55+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "5262d715096611f2",
+   "also": []
   },
   {
    "id": "479d69ccb28a1132",
@@ -2003,10 +2423,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:03+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:55+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "479d69ccb28a1132",
+   "also": []
   },
   {
    "id": "24000e74f63c8eed",
@@ -2027,10 +2453,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:04+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:56+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "24000e74f63c8eed",
+   "also": []
   },
   {
    "id": "46f041b82a351a4d",
@@ -2051,10 +2483,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:05+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:57+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "46f041b82a351a4d",
+   "also": []
   },
   {
    "id": "df8c39c3d1262b76",
@@ -2075,10 +2513,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:06+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:58+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "df8c39c3d1262b76",
+   "also": []
   },
   {
    "id": "5b7da8ed0a238a8c",
@@ -2099,10 +2543,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:06+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:58+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "5b7da8ed0a238a8c",
+   "also": []
   },
   {
    "id": "5b6fecd28a6087bf",
@@ -2123,10 +2573,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:07+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:38:59+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "5b6fecd28a6087bf",
+   "also": []
   },
   {
    "id": "f55f868a04ab5ac1",
@@ -2150,13 +2606,19 @@
    "dois": [],
    "metrics": {
     "researcher_shares": 0,
-    "hn_points": 9,
+    "hn_points": 11,
     "hn_comments": 0,
     "hn_url": "https://news.ycombinator.com/item?id=50735457",
-    "checked": "2026-12-03T20:13:07+00:00",
-    "buzz": 9
+    "checked": "2026-12-03T20:39:00+00:00",
+    "buzz": 30.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 23,
+    "bsky_reposts": 7
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "f55f868a04ab5ac1",
+   "also": []
   },
   {
    "id": "ccf0433fcd20187c",
@@ -2188,10 +2650,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:08+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:01+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "ccf0433fcd20187c",
+   "also": []
   },
   {
    "id": "346617aa5be77182",
@@ -2222,10 +2690,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:09+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:01+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "346617aa5be77182",
+   "also": []
   },
   {
    "id": "72073e8a3c5f7e54",
@@ -2257,10 +2731,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:09+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:02+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "72073e8a3c5f7e54",
+   "also": []
   },
   {
    "id": "6ef6fa14edf797a8",
@@ -2291,10 +2771,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:10+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:03+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "6ef6fa14edf797a8",
+   "also": []
   },
   {
    "id": "ccd5a521fa4a7593",
@@ -2325,10 +2811,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:10+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:04+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "ccd5a521fa4a7593",
+   "also": []
   },
   {
    "id": "1cad26966e462d32",
@@ -2360,10 +2852,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:11+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:04+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "1cad26966e462d32",
+   "also": []
   },
   {
    "id": "8ff69a502984b763",
@@ -2394,10 +2892,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:12+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:05+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "8ff69a502984b763",
+   "also": []
   },
   {
    "id": "da426d9218876232",
@@ -2428,10 +2932,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:12+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:06+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "da426d9218876232",
+   "also": []
   },
   {
    "id": "357e5e4ee376960f",
@@ -2463,10 +2973,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:13+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:07+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "357e5e4ee376960f",
+   "also": []
   },
   {
    "id": "ad1fe6c31f640300",
@@ -2500,8 +3016,12 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:13+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:08+00:00",
+    "buzz": 8.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "first_seen": "2026-12-03",
    "doi_info": {
@@ -2510,7 +3030,9 @@
     "venue": "Science Translational Medicine",
     "date": "2026-12-2",
     "greek": true
-   }
+   },
+   "story": "ad1fe6c31f640300",
+   "also": []
   },
   {
    "id": "e7c700cc59b157f3",
@@ -2537,10 +3059,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:14+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:09+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "e7c700cc59b157f3",
+   "also": []
   },
   {
    "id": "a911ea16e313d2e8",
@@ -2565,10 +3093,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:15+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:10+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "a911ea16e313d2e8",
+   "also": []
   },
   {
    "id": "ee15c3b2462284d0",
@@ -2596,10 +3130,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:15+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:10+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "ee15c3b2462284d0",
+   "also": []
   },
   {
    "id": "5681703085b8304c",
@@ -2627,10 +3167,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:16+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:11+00:00",
+    "buzz": 11.0,
+    "outlets": 1,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 1
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "5681703085b8304c",
+   "also": []
   },
   {
    "id": "6d131e2d526369ea",
@@ -2658,10 +3204,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:16+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:12+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "6d131e2d526369ea",
+   "also": []
   },
   {
    "id": "afba74ffde2bb11f",
@@ -2689,10 +3241,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:17+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:13+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "afba74ffde2bb11f",
+   "also": []
   },
   {
    "id": "e6de0b9fecdc84a2",
@@ -2715,10 +3273,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:18+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:13+00:00",
+    "buzz": 18.7,
+    "outlets": 1,
+    "bsky_posts": 2,
+    "bsky_likes": 2,
+    "bsky_reposts": 1
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "e6de0b9fecdc84a2",
+   "also": []
   },
   {
    "id": "8dc56290fdafd5b7",
@@ -2741,10 +3305,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:19+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:14+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "8dc56290fdafd5b7",
+   "also": []
   },
   {
    "id": "bff5891b5d1139cc",
@@ -2769,10 +3339,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:19+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:15+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "bff5891b5d1139cc",
+   "also": []
   },
   {
    "id": "cc8e1ca8dbcd5863",
@@ -2797,10 +3373,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:20+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:16+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "cc8e1ca8dbcd5863",
+   "also": []
   },
   {
    "id": "7e006972f65fa3b7",
@@ -2825,10 +3407,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:21+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:16+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "7e006972f65fa3b7",
+   "also": []
   },
   {
    "id": "bad576fd55f83a94",
@@ -2853,10 +3441,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:21+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:17+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "bad576fd55f83a94",
+   "also": []
   },
   {
    "id": "584dd660fbcc900f",
@@ -2881,10 +3475,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:22+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:18+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "584dd660fbcc900f",
+   "also": []
   },
   {
    "id": "cb250633450fb7ae",
@@ -2909,10 +3509,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:23+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:19+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "cb250633450fb7ae",
+   "also": []
   },
   {
    "id": "b6aec1dcfbd75bc9",
@@ -2937,10 +3543,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:24+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:20+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "b6aec1dcfbd75bc9",
+   "also": []
   },
   {
    "id": "ae04d19201758b53",
@@ -2965,10 +3577,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:24+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:20+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "ae04d19201758b53",
+   "also": []
   },
   {
    "id": "1668aa6a745a83ee",
@@ -2993,10 +3611,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:25+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:21+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "1668aa6a745a83ee",
+   "also": []
   },
   {
    "id": "85bb89ca98fa9984",
@@ -3021,10 +3645,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:25+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:22+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "85bb89ca98fa9984",
+   "also": []
   },
   {
    "id": "d41c5aaf9fdc5dc3",
@@ -3049,10 +3679,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:26+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:22+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "d41c5aaf9fdc5dc3",
+   "also": []
   },
   {
    "id": "40fa9838d7f5c16d",
@@ -3077,10 +3713,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:26+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:23+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "40fa9838d7f5c16d",
+   "also": []
   },
   {
    "id": "aae56c89cd52b2af",
@@ -3106,10 +3748,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:27+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:24+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "aae56c89cd52b2af",
+   "also": []
   },
   {
    "id": "ecdad33ab151e6f9",
@@ -3135,10 +3783,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:28+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:25+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "ecdad33ab151e6f9",
+   "also": []
   },
   {
    "id": "ec27f9e2128cde49",
@@ -3164,10 +3818,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:28+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:26+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "ec27f9e2128cde49",
+   "also": []
   },
   {
    "id": "c39d959c5ef9bb7a",
@@ -3193,10 +3853,16 @@
     "researcher_shares": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:29+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:27+00:00",
+    "buzz": 0.0,
+    "outlets": 1,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "story": "c39d959c5ef9bb7a",
+   "also": []
   },
   {
    "id": "58a1fc314275a8a5",
@@ -3225,8 +3891,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:29+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:28+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Excellence in Pediatrics Abstracts",
@@ -3282,8 +3951,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:30+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:29+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "International Journal of Public Sector Management",
@@ -3338,8 +4010,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:30+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:30+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Entrepreneurship Research Journal",
@@ -3394,8 +4069,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:31+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:30+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Frontiers in Oncology",
@@ -3452,8 +4130,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:32+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:31+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences",
@@ -3511,8 +4192,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:32+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:33+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Ocean science",
@@ -3577,8 +4261,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:33+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:34+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Atmosphere",
@@ -3632,8 +4319,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:33+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:35+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Systems & Control Letters",
@@ -3687,8 +4377,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:34+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:36+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Laser & Photonics Review",
@@ -3748,8 +4441,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:35+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:36+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Osteoporosis International",
@@ -3809,8 +4505,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:35+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:37+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Physical Review A",
@@ -3864,8 +4563,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:36+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:38+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Culture",
@@ -3920,8 +4622,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:37+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:39+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Journal of Materials Chemistry B",
@@ -3977,8 +4682,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:38+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:39+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "European Journal for Philosophy of Science",
@@ -4029,8 +4737,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:39+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:40+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Diagnostics",
@@ -4081,8 +4792,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:40+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:41+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -4140,8 +4854,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:40+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:42+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Quality Assurance and Safety of Crops & Foods",
@@ -4196,8 +4913,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:41+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:42+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -4249,8 +4969,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:41+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:43+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Journal of Banking Regulation",
@@ -4307,8 +5030,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:42+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:44+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Fishes",
@@ -4363,8 +5089,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:43+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:45+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Current Nutrition Reports",
@@ -4416,8 +5145,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:43+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:45+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Urban Science",
@@ -4471,8 +5203,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:44+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:46+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Small Business Economics",
@@ -4534,8 +5269,11 @@
     "news_mentions": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:44+00:00",
-    "buzz": 5
+    "checked": "2026-12-03T20:39:47+00:00",
+    "buzz": 10.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Science Translational Medicine",
@@ -4592,8 +5330,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:45+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:48+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Journal of surgical education",
@@ -4658,8 +5399,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:45+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:48+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Molecular Ecology Resources",
@@ -4712,8 +5456,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:46+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:49+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
@@ -4771,8 +5518,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:47+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:51+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Administrative Sciences",
@@ -4829,8 +5579,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:48+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:52+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Laws",
@@ -4887,8 +5640,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:49+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:53+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Applied System Innovation",
@@ -4949,8 +5705,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:49+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:53+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
@@ -5007,8 +5766,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:50+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:54+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Acta Paediatrica",
@@ -5066,8 +5828,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:50+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:55+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Oral Radiology",
@@ -5128,8 +5893,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:51+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:56+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Information",
@@ -5183,8 +5951,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:52+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:56+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -5239,8 +6010,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:52+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:57+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Healthcare",
@@ -5303,8 +6077,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:53+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:39:59+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "Molecules",
@@ -5356,8 +6133,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:53+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:40:00+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "The holistic approach to environment",
@@ -5414,8 +6194,11 @@
     "news_mentions": 0,
     "hn_points": 0,
     "hn_comments": 0,
-    "checked": "2026-12-03T20:13:54+00:00",
-    "buzz": 0
+    "checked": "2026-12-03T20:40:01+00:00",
+    "buzz": 0.0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0
    },
    "paper": {
     "venue": "CNS Spectrums",
@@ -5466,7 +6249,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "The Cerebellum",
@@ -5524,7 +6307,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Discover Sustainability",
@@ -5585,7 +6368,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Healthcare",
@@ -5648,7 +6431,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Services Marketing Quarterly",
@@ -5701,7 +6484,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Systems",
@@ -5764,7 +6547,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Reports — Medical Cases Images and Videos",
@@ -5825,7 +6608,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Antimicrobial Stewardship & Healthcare Epidemiology",
@@ -5876,7 +6659,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -5933,7 +6716,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Hydrobiologia",
@@ -5991,7 +6774,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
@@ -6050,7 +6833,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -6105,7 +6888,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "International Urology and Nephrology",
@@ -6168,7 +6951,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Diagnostics",
@@ -6231,7 +7014,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Research Square",
@@ -6285,7 +7068,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of conchology",
@@ -6340,7 +7123,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Education Sciences",
@@ -6398,7 +7181,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Research Square",
@@ -6449,7 +7232,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "International Journal of Professional Development Learners and Learning",
@@ -6499,7 +7282,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Perspectives on Public Management and Governance",
@@ -6553,7 +7336,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "World",
@@ -6608,7 +7391,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Frontiers in Pharmacology",
@@ -6657,7 +7440,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Knowledge Commons Works (Michigan State University)",
@@ -6709,7 +7492,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Land",
@@ -6764,7 +7547,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Fire",
@@ -6824,7 +7607,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Frontiers in Cardiovascular Medicine",
@@ -6888,7 +7671,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Frontiers in Environmental Economics",
@@ -6948,7 +7731,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Big Earth Data",
@@ -7001,7 +7784,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Data",
@@ -7057,7 +7840,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Allergies",
@@ -7111,7 +7894,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Frontiers in Psychology",
@@ -7160,7 +7943,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "International Journal of Molecular Sciences",
@@ -7211,7 +7994,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Cambridge Prisms Energy Transitions",
@@ -7267,7 +8050,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
@@ -7323,7 +8106,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Risks",
@@ -7375,7 +8158,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Applied Spatial Analysis and Policy",
@@ -7427,7 +8210,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Remote Sensing",
@@ -7479,7 +8262,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "The Pakistan Development Review",
@@ -7536,7 +8319,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Proceedings of the Royal Society B Biological Sciences",
@@ -7593,7 +8376,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Diagnostics",
@@ -7655,7 +8438,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Real Estate",
@@ -7714,7 +8497,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "International Journal of Obesity",
@@ -7780,7 +8563,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Accounting and Auditing",
@@ -7843,7 +8626,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Plants",
@@ -7899,7 +8682,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Mineral Processing and Extractive Metallurgy Transactions of the Institutions of Mining and Metallurgy",
@@ -7953,7 +8736,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "WSEAS TRANSACTIONS ON APPLIED AND THEORETICAL MECHANICS",
@@ -8006,7 +8789,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Frontiers in Plant Science",
@@ -8063,7 +8846,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "iScience",
@@ -8116,7 +8899,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Ocean science",
@@ -8168,7 +8951,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Social Sciences & Humanities Open",
@@ -8227,7 +9010,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Physics and Chemistry of the Earth Parts A/B/C",
@@ -8280,7 +9063,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "The European Physical Journal C",
@@ -8336,7 +9119,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of Fluid Mechanics",
@@ -8388,7 +9171,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Physical review. D/Physical review. D.",
@@ -8443,7 +9226,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Current Issues in Molecular Biology",
@@ -8497,7 +9280,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Food Microbiology",
@@ -8546,7 +9329,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Maritime",
@@ -8603,7 +9386,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "PLOS Climate",
@@ -8661,7 +9444,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of Instrumentation",
@@ -8718,7 +9501,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Astronomy and Astrophysics",
@@ -8770,7 +9553,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
@@ -8829,7 +9612,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of medical economics",
@@ -8883,7 +9666,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver",
@@ -8953,7 +9736,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European urology focus",
@@ -9007,7 +9790,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Hellenic journal of cardiology : HJC = Hellenike kardiologike epitheorese",
@@ -9076,7 +9859,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Hellenic journal of cardiology : HJC = Hellenike kardiologike epitheorese",
@@ -9132,7 +9915,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Hellenic journal of cardiology : HJC = Hellenike kardiologike epitheorese",
@@ -9188,7 +9971,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Environmental pollution (Barking, Essex : 1987)",
@@ -9251,7 +10034,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Adapted physical activity quarterly : APAQ",
@@ -9301,7 +10084,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "International journal of rheumatic diseases",
@@ -9358,7 +10141,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Blood",
@@ -9413,7 +10196,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Hormones (Athens, Greece)",
@@ -9468,7 +10251,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of the American Chemical Society",
@@ -9522,7 +10305,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "HemaSphere",
@@ -9581,7 +10364,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Chemistry & biodiversity",
@@ -9641,7 +10424,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Endocrine",
@@ -9694,7 +10477,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "International journal of impotence research",
@@ -9752,7 +10535,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Tobacco control",
@@ -9811,7 +10594,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Blood pressure",
@@ -9870,7 +10653,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Biochimica et biophysica acta. Gene regulatory mechanisms",
@@ -9934,7 +10717,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "International journal of cardiology",
@@ -10004,7 +10787,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "The lancet. Gastroenterology & hepatology",
@@ -10066,7 +10849,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of robotic surgery",
@@ -10127,7 +10910,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European journal of pediatrics",
@@ -10178,7 +10961,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA",
@@ -10234,7 +11017,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Analytical and bioanalytical chemistry",
@@ -10299,7 +11082,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of robotic surgery",
@@ -10358,7 +11141,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Urologia",
@@ -10417,7 +11200,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of intensive care medicine",
@@ -10473,7 +11256,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Oxford medical case reports",
@@ -10528,7 +11311,7 @@
    "image": "",
    "dois": [],
    "metrics": {
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of musculoskeletal & neuronal interactions",
@@ -10583,7 +11366,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology",
@@ -10641,7 +11424,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of robotic surgery",
@@ -10696,7 +11479,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Chemistry & biodiversity",
@@ -10761,7 +11544,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European journal of neurology",
@@ -10813,7 +11596,7 @@
    "image": "",
    "dois": [],
    "metrics": {
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "The Canadian veterinary journal = La revue veterinaire canadienne",
@@ -10879,7 +11662,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Pediatric transplantation",
@@ -10938,7 +11721,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European journal of clinical investigation",
@@ -10997,7 +11780,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Health expectations : an international journal of public participation in health care and health policy",
@@ -11053,7 +11836,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "The Lancet. Rheumatology",
@@ -11107,7 +11890,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Early intervention in psychiatry",
@@ -11170,7 +11953,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European journal of sport science",
@@ -11230,7 +12013,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Medical physics",
@@ -11294,7 +12077,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of renal care",
@@ -11355,7 +12138,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of peptide science : an official publication of the European Peptide Society",
@@ -11412,7 +12195,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European thyroid journal",
@@ -11471,7 +12254,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Bioelectromagnetics",
@@ -11537,7 +12320,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of viral hepatitis",
@@ -11608,7 +12391,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Musculoskeletal care",
@@ -11667,7 +12450,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Pediatrics",
@@ -11727,7 +12510,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Musculoskeletal care",
@@ -11793,7 +12576,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European heart journal",
@@ -11849,7 +12632,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Leukemia",
@@ -11913,7 +12696,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Pharmacology research & perspectives",
@@ -11985,7 +12768,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Nursing & health sciences",
@@ -12051,7 +12834,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European heart journal",
@@ -12105,7 +12888,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Diabetes care",
@@ -12153,7 +12936,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "American journal of respiratory and critical care medicine",
@@ -12213,7 +12996,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "American journal of respiratory and critical care medicine",
@@ -12260,7 +13043,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Nature reviews. Cardiology",
@@ -12319,7 +13102,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European journal of heart failure",
@@ -12373,7 +13156,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of interventional cardiac electrophysiology : an international journal of arrhythmias and pacing",
@@ -12432,7 +13215,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research",
@@ -12503,7 +13286,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European journal of heart failure",
@@ -12552,7 +13335,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research",
@@ -12608,7 +13391,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Chemical reviews",
@@ -12662,7 +13445,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "RSC advances",
@@ -12716,7 +13499,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "ERJ open research",
@@ -12775,7 +13558,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of cardiovascular electrophysiology",
@@ -12840,7 +13623,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Hemoglobin",
@@ -12909,7 +13692,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European journal of heart failure",
@@ -12966,7 +13749,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Hormones (Athens, Greece)",
@@ -13035,7 +13818,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of internal medicine",
@@ -13099,7 +13882,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Nature communications",
@@ -13161,7 +13944,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Heart (British Cardiac Society)",
@@ -13215,7 +13998,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Rheumatology (Oxford, England)",
@@ -13269,7 +14052,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "BMJ health & care informatics",
@@ -13328,7 +14111,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "European heart journal. Cardiovascular pharmacotherapy",
@@ -13388,7 +14171,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Clinical and experimental dermatology",
@@ -13449,7 +14232,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Current treatment options in oncology",
@@ -13504,7 +14287,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of neurology",
@@ -13561,7 +14344,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Marine pollution bulletin",
@@ -13619,7 +14402,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Behavioural brain research",
@@ -13686,7 +14469,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of clinical epidemiology",
@@ -13749,7 +14532,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Environmental research",
@@ -13803,7 +14586,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Journal of ultrasound in medicine : official journal of the American Institute of Ultrasound in Medicine",
@@ -13865,7 +14648,7 @@
    ],
    "metrics": {
     "news_mentions": 0,
-    "buzz": 0
+    "buzz": 0.0
    },
    "paper": {
     "venue": "Bioinformatics (Oxford, England)",
@@ -13892,6 +14675,97 @@
     ]
    },
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "1844978307ecc3cd",
+   "kind": "news",
+   "title": "AI Is Supposed to be the Future of Shopping, But Basically No One Used AI Agents to Nab Deals on Black Friday, the Busiest Shopping Event of the Year",
+   "url": "https://futurism.com/artificial-intelligence/ai-agents-black-friday",
+   "source": "Futurism",
+   "source_url": "https://futurism.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-03T20:19:01+00:00",
+   "summary": "\"The agentic growth is definitely disappointing.\" The post AI Is Supposed to be the Future of Shopping, But Basically No One Used AI Agents to Nab Deals on Black Friday, the Busiest Shopping Event of the Year appeared first on Futurism .",
+   "authors": [
+    "Frank Landymore"
+   ],
+   "tags": [
+    "Artificial Intelligence"
+   ],
+   "image": "https://futurism.com/wp-content/uploads/2026/12/ai-future-shopping-black-friday.jpg?quality=85&w=2048",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-03",
+   "story": "1844978307ecc3cd",
+   "also": []
+  },
+  {
+   "id": "b38bea830a3c06a8",
+   "kind": "news",
+   "title": "Divers discover ‘amazing’ medieval chainmail on board Danish king’s shipwreck",
+   "url": "https://www.popsci.com/science/medieval-chainmail-danish-shipwreck/",
+   "source": "Popular Science",
+   "source_url": "https://www.popsci.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-03T20:30:00+00:00",
+   "summary": "King Hans luckily wasn't on board the ‘Griffin’ warship when it sank in 1495. The post Divers discover ‘amazing’ medieval chainmail on board Danish king’s shipwreck appeared first on Popular Science .",
+   "authors": [
+    "Andrew Paul"
+   ],
+   "tags": [
+    "Science",
+    "Archaeology",
+    "Technology"
+   ],
+   "image": "https://www.popsci.com/wp-content/uploads/2026/12/Danish-Shipwreck-Chainmail.jpg?quality=85",
+   "dois": [
+    "10.1080/10572414.2025.2532166"
+   ],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-03",
+   "story": "b38bea830a3c06a8",
+   "also": [],
+   "doi_info": {
+    "doi": "10.1080/10572414.2025.2532166",
+    "title": "Late Medieval Shipboard Artillery on a Northern European Carvel: Gribshunden (1495)",
+    "venue": "International Journal of Nautical Archaeology",
+    "date": "2025-7-31",
+    "greek": false
+   }
+  },
+  {
+   "id": "f7be3cffcc95fb73",
+   "kind": "news",
+   "title": "How Your Brain Filters Reality Without You Knowing",
+   "url": "https://www.popularmechanics.com/video/a74604007/astounding-pop-mech-show-ep-74/",
+   "source": "Popular Mechanics",
+   "source_url": "https://www.popularmechanics.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-03T20:29:22+00:00",
+   "summary": "The reality you're experiencing isn't the whole story.",
+   "authors": [],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-03",
+   "story": "f7be3cffcc95fb73",
+   "also": []
   }
  ],
  "errors": [
@@ -13901,8 +14775,8 @@
   "CEA – Actualités: no RSS/Atom feed found (the site may not offer one); if you know its feed address, add it as 'feed'"
  ],
  "run": {
-  "last_run": "2026-12-03T20:12:15+00:00",
-  "new_items": 296,
-  "bluesky_search": false
+  "last_run": "2026-12-03T20:37:50+00:00",
+  "new_items": 3,
+  "bluesky_search": true
  }
 }
