@@ -1,0 +1,41 @@
+name: Add a news source
+description: Add a website to the daily digest. It is tested and added automatically.
+title: "Add source: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: How the source will appear on the site
+      placeholder: "e.g. Kathimerini – Science"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Website
+      description: The homepage or section page. The RSS feed is found automatically.
+      placeholder: "https://www.example.com/science/"
+    validations:
+      required: true
+  - type: input
+    id: feed
+    attributes:
+      label: Feed address (optional)
+      description: Only if you know it, or if automatic detection failed.
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Language
+      options: [English, French, Greek, German, Spanish, Italian, Other]
+      default: 0
+  - type: input
+    id: section
+    attributes:
+      label: Section / label (optional)
+      description: "Shown next to each item, e.g. Podcast, Physics"
+  - type: input
+    id: keywords
+    attributes:
+      label: Keywords (optional)
+      description: "Comma-separated. If filled, only stories containing one of these words are kept."

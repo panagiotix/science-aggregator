@@ -1,0 +1,56 @@
+name: Daily science digest
+
+on:
+  schedule:
+    # 04:17 UTC = 06:17 Athens (winter) / 07:17 (summer)
+    - cron: "17 4 * * *"
+  workflow_dispatch:        # "Run workflow" button for a manual run
+
+permissions:
+  contents: write           # commit the daily data/ archive
+  pages: write
+  id-token: write
+
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Self-test (offline)
+        run: python -m unittest discover -s tests
+
+      - name: Collect today's items and build the site
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+        run: python -m aggregator run
+
+      - name: Save the archive in the repository
+        run: |
+          git config user.name  "digest-bot"
+          git config user.email "digest-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Digest $(date -u +%F)" || echo "Nothing new to commit"
+          git pull --rebase
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

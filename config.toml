@@ -1,0 +1,218 @@
+# ---------------------------------------------------------------------------
+#  Science aggregator – configuration
+#  Edit this file on GitHub (pencil icon) to add or remove sources.
+#  Secrets (API keys, passwords) never go here: see README → "Secrets".
+# ---------------------------------------------------------------------------
+
+[site]
+title    = "Science Digest"
+subtitle = "Daily science news, Greek-affiliated research and Greek researchers on Bluesky"
+timezone = "Europe/Athens"
+lang     = "en"
+# Your GitHub Pages address, used in the RSS feed, e.g.
+# base_url = "https://YOUR-USERNAME.github.io/science-aggregator/"
+base_url = ""
+
+[news]
+# Only keep stories published in the last N hours (the job runs once a day).
+lookback_hours = 36
+
+# ---------------------------------------------------------------------------
+#  NEWS SOURCES
+#  One [[sources]] block per site. "url" can be the homepage: the feed is found
+#  automatically (advertised feed, then usual addresses like /feed or /rss).
+#  "feed" is optional: if it stops working, auto-detection takes over.
+#  Optional per source:
+#     lang = "fr"            section = "Podcast"        max_items = 40
+#     keywords = ["climat", "climate"]   -> keep only matching stories
+#     enabled = false        -> pause a source without deleting it
+#  Easiest way to add one: GitHub → Issues → New issue → "Add a news source".
+# ---------------------------------------------------------------------------
+
+# ---- English-language magazines ----
+
+[[sources]]
+name = "Nautilus"
+url  = "https://nautil.us/"
+feed = "https://nautil.us/feed/"
+
+[[sources]]
+name = "Futurism"
+url  = "https://futurism.com/"
+feed = "https://futurism.com/feed"
+
+[[sources]]
+name = "Popular Science"
+url  = "https://www.popsci.com/"
+feed = "https://www.popsci.com/feed/"
+
+[[sources]]
+name = "Codon"
+url  = "https://www.codonmag.com/"
+
+[[sources]]
+name = "Aeon"
+url  = "https://aeon.co/"
+feed = "https://aeon.co/feed.rss"
+
+[[sources]]
+name = "Science News"
+url  = "https://www.sciencenews.org/"
+feed = "https://www.sciencenews.org/feed"
+
+[[sources]]
+name = "Science Times"
+url  = "https://www.sciencetimes.com/"
+
+[[sources]]
+name = "Popular Mechanics"
+url  = "https://www.popularmechanics.com/"
+feed = "https://www.popularmechanics.com/rss/all.xml/"
+
+[[sources]]
+name = "Knowable Magazine"
+url  = "https://knowablemagazine.org/"
+
+[[sources]]
+name = "Undark"
+url  = "https://undark.org/"
+feed = "https://undark.org/feed/"
+
+[[sources]]
+name = "Massive Science"
+url  = "https://massivesci.com/"
+
+[[sources]]
+name = "Quanta Magazine"
+url  = "https://www.quantamagazine.org/"
+feed = "https://www.quantamagazine.org/feed/"
+
+[[sources]]
+name = "Inverse"
+url  = "https://www.inverse.com/"
+
+[[sources]]
+name = "Mosaic"
+url  = "https://mosaicscience.com/"
+# Mosaic stopped publishing new stories in 2019; kept so you can switch it off here.
+
+[[sources]]
+name = "MIT News"
+url  = "https://news.mit.edu/"
+feed = "https://news.mit.edu/rss/feed"
+
+[[sources]]
+name = "MIT CSAIL"
+url  = "https://www.csail.mit.edu/"
+
+# ---- French-language ----
+
+[[sources]]
+name = "TheMetaNews"
+url  = "https://themeta.news/"
+lang = "fr"
+
+[[sources]]
+name = "Daily Science (Belgique)"
+url  = "https://dailyscience.be/"
+lang = "fr"
+
+[[sources]]
+name = "LUM – Université de Montpellier"
+url  = "https://www.umontpellier.fr/articles/lum-un-mag-grand-public-pour-luniversite-de-montpellier"
+lang = "fr"
+
+[[sources]]
+name = "Les Défis du CEA (revue)"
+url  = "https://www.cea.fr/multimedia/Pages/editions/revue-cea.aspx"
+lang = "fr"
+
+[[sources]]
+name = "CEA – Actualités"
+url  = "https://www.cea.fr/Pages/actualites.aspx"
+lang = "fr"
+
+[[sources]]
+name = "Interstices"
+url  = "https://interstices.info/"
+lang = "fr"
+
+[[sources]]
+name = "CNRS Le journal"
+url  = "https://lejournal.cnrs.fr/"
+lang = "fr"
+
+[[sources]]
+name = "Sciences et Avenir"
+url  = "https://www.sciencesetavenir.fr/"
+lang = "fr"
+
+[[sources]]
+name = "France Culture – Le Journal des sciences"
+url  = "https://www.radiofrance.fr/franceculture/podcasts/le-journal-des-sciences"
+lang = "fr"
+section = "Podcast"
+
+[[sources]]
+name = "France Culture – La Science, CQFD"
+url  = "https://www.radiofrance.fr/franceculture/podcasts/la-science-cqfd"
+lang = "fr"
+section = "Podcast"
+
+[[sources]]
+name = "France Culture – Sciences chrono"
+url  = "https://www.radiofrance.fr/franceculture/podcasts/sciences-chrono"
+lang = "fr"
+section = "Podcast"
+
+# ---- end of news sources ----
+
+# ---------------------------------------------------------------------------
+#  GREEK-AFFILIATED PAPERS
+# ---------------------------------------------------------------------------
+
+[papers.openalex]
+# All disciplines. Needs the OPENALEX_API_KEY secret (free).
+enabled       = true
+lookback_days = 3       # publication dates in the last N days (new ones only are shown)
+max_results   = 100
+max_authors   = 50      # skip huge consortia where a Greek lab is 1 of 300 partners
+types         = ["article", "preprint", "review", "letter"]
+# search = "climate"    # optional: restrict to a topic
+
+[papers.europepmc]
+# Biomedicine and life sciences, including preprints (medRxiv, bioRxiv…). No key needed.
+enabled       = true
+lookback_days = 3
+max_results   = 100
+max_authors   = 50
+# query = "cancer OR vaccine"   # optional topic filter
+
+# ---------------------------------------------------------------------------
+#  BLUESKY
+#  accounts: handles of Greek researchers to follow (no login needed).
+#  searches: keyword searches (need BSKY_HANDLE + BSKY_APP_PASSWORD secrets).
+# ---------------------------------------------------------------------------
+
+[bluesky]
+lookback_hours = 36
+accounts = [
+  # "someone.bsky.social",
+]
+# Keep only posts containing one of these words (leave empty to keep all posts).
+keywords = []
+searches = [
+  # "έρευνα", "πανεπιστήμιο", "Greek researchers",
+]
+search_lang = ""        # e.g. "el" to keep only Greek-language posts
+
+# ---------------------------------------------------------------------------
+#  CIRCULATION METRICS
+# ---------------------------------------------------------------------------
+
+[metrics]
+refresh_days       = 3     # re-check circulation for items from the last N days
+max_checks_per_run = 150
+hacker_news        = true  # Hacker News points/comments (free, no key)
+bluesky_links      = true  # Bluesky posts linking to each story (needs Bluesky login)
+pause_seconds      = 0.3

@@ -1,0 +1,49 @@
+name: Add a news source
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  add:
+    # Only the repository owner can add sources; requests from anyone else are ignored.
+    if: startsWith(github.event.issue.title, 'Add source') && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test the source and add it to config.toml
+        id: add
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          if python -m aggregator add-source --from-issue --report result.md; then
+            echo "added=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "added=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit
+        if: steps.add.outputs.added == 'true'
+        run: |
+          git config user.name  "digest-bot"
+          git config user.email "digest-bot@users.noreply.github.com"
+          git add config.toml
+          git commit -m "Add source (issue #${{ github.event.issue.number }})"
+          git pull --rebase
+          git push
+
+      - name: Reply on the issue and close it
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file result.md
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY"

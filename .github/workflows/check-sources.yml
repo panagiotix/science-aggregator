@@ -1,0 +1,17 @@
+name: Check all sources
+
+# Manual: Actions → "Check all sources" → Run workflow.
+# Lists every source with the feed it found, or the reason it failed.
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check
+        run: python -m aggregator check | tee -a "$GITHUB_STEP_SUMMARY"
