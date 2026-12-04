@@ -318,7 +318,11 @@ def _page(cfg, title, body, depth=0, script=True, latest="", head="", tail="") -
     return f"""<!doctype html><html lang="{escape(site.get('lang', 'en'))}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)}</title><style>{CSS}</style>
-<link rel="alternate" type="application/rss+xml" href="{up}feed.xml" title="RSS">{head}</head>
+<link rel="alternate" type="application/rss+xml" href="{up}feed.xml" title="RSS">
+<link rel="icon" type="image/png" sizes="32x32" href="{up}favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="{up}favicon-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="{up}icon-192.png">
+<link rel="apple-touch-icon" href="{up}apple-touch-icon.png">{head}</head>
 <body data-latest="{escape(latest)}" data-root="{up}">
 <header><h1>{escape(site.get('title', 'Science Digest'))}</h1>
 <p class="sub">{escape(site.get('subtitle', ''))}</p>
@@ -364,8 +368,8 @@ STORIES_BODY = """<h2 style="margin-top:8px">Story manager</h2>
 </details>
 <details class="gn" id="bm-help"><summary>➕ Add pages from any website to a story</summary>
 <p>Drag this button to your browser's <b>bookmarks bar</b> (show it with Ctrl+Shift+B):
- <a id="bm-link" class="bm-link" href="#" title="Drag me to the bookmarks bar">＋ Story</a></p>
-<p class="hint">Then, on any article, click “＋ Story” in the bookmarks bar: a small window lets
+ <a id="bm-link" class="bm-link" href="#" title="Drag me to the bookmarks bar">📁 Story</a></p>
+<p class="hint">Then, on any article, click “📁 Story” in the bookmarks bar: a small window lets
 you pick the story (or create one). If you select text on the page first, it is added as a
 quote. Pop-ups must be allowed for this site. It does not work on Chrome's built-in PDF viewer
 or on browser pages (settings, new tab).</p>

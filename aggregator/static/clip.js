@@ -11,7 +11,7 @@ let page = null;
 try { page = JSON.parse(decodeURIComponent(location.hash.slice(1))); } catch (e) {}
 if (!page || !/^https?:\/\//.test(page.u || '')) {
   $('clip').innerHTML = '<p class="hint">Nothing to add. Open an article in another tab and click the ' +
-    '“+ Story” bookmark in your bookmarks bar.</p>';
+    '“📁 Story” bookmark in your bookmarks bar.</p>';
   return;
 }
 // Clear the fragment so a reload or the browser history does not re-add it.
