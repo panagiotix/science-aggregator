@@ -128,7 +128,7 @@ over time. Link counts only cover the *same* URL; shares via other addresses are
 
 ## Saving items for later
 
-Click ☆ on any item to save it; the **★ Saved** page lists everything you saved, with a
+Links to other sites always open in a new tab. Click ☆ on any item to save it; the **★ Saved** page lists everything you saved, with a
 note field (angle, people to call, deadline…). Saved items keep their full reference, so
 they stay after the item leaves the main page. From that page you can export to **RIS**
 (Zotero, Mendeley, EndNote), **CSV** (Excel) or copy a plain list.
@@ -136,6 +136,21 @@ they stay after the item leaves the main page. From that page you can export to 
 Saved items are stored in your browser, not on GitHub: they are private, but they are
 per device. Use **Backup** (downloads a small file) and **Restore** on another device to
 move them, and keep a backup before clearing your browser data.
+
+## Story manager
+
+The **📁 Stories** page is a small newsroom notebook:
+
+- **General notes** at the top, for anything not tied to one story.
+- **Stories**: click 📁 on any article (or on a saved item) to start a story from it, or
+  “New story” for a blank one. Each story has a title, an **Ongoing / Done** button,
+  **Documentation** (links, items from ★ Saved, and files: PDF, images, text; drag and
+  drop works) with a **preview** beside the list, **Notes**, and a **To do** list.
+- Many news sites refuse to be shown inside another page; for those the preview stays
+  blank and “Open in new tab” is the way. PDFs, images and text files always preview.
+- Everything is saved automatically in this browser (files up to 50 MB each).
+  **Backup** downloads one file with all stories, files, general notes and saved items;
+  **Restore** loads it on another device without overwriting what is already there.
 
 ## Reading it occasionally
 

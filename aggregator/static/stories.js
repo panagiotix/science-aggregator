@@ -1,0 +1,342 @@
+/* Story manager: general notes, stories with documentation (links, articles, files with
+ * preview), notes, to-do list and Ongoing/Done status.
+ * Text lives in localStorage ("stories", "storyGeneralNotes"); uploaded files live in
+ * IndexedDB (much larger quota). Backup/Restore moves everything, files included. */
+(() => {
+'use strict';
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c =>
+  ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const now = () => new Date().toISOString();
+const day = iso => (iso || '').slice(0, 10);
+const NOTES_KEY = 'storyGeneralNotes';
+const PREVIEW_TYPES = /^(application\/pdf|image\/(png|jpe?g|gif|webp|svg\+xml)|text\/(plain|markdown|csv)|application\/json)$/;
+const MAX_FILE = 50 * 1024 * 1024;
+
+// ---------------------------------------------------------------- file storage
+const DB = {
+  db: null,
+  open() {
+    if (this.db) return Promise.resolve(this.db);
+    return new Promise((res, rej) => {
+      const r = indexedDB.open('science-digest', 1);
+      r.onupgradeneeded = () => r.result.createObjectStore('files');
+      r.onsuccess = () => { this.db = r.result; res(this.db); };
+      r.onerror = () => rej(r.error);
+    });
+  },
+  async tx(mode, fn) {
+    const db = await this.open();
+    return new Promise((res, rej) => {
+      const t = db.transaction('files', mode); const st = t.objectStore('files');
+      const req = fn(st);
+      t.oncomplete = () => res(req && req.result);
+      t.onerror = () => rej(t.error);
+    });
+  },
+  put(id, blob) { return this.tx('readwrite', st => st.put(blob, id)); },
+  get(id) { return this.tx('readonly', st => st.get(id)); },
+  del(id) { return this.tx('readwrite', st => st.delete(id)); },
+};
+
+// ---------------------------------------------------------------- state
+let current = null;      // selected story id
+let currentDoc = null;   // selected doc id
+let filter = 'ongoing';
+let objectUrl = null;
+
+const all = () => ST.get();
+function save(story) {
+  const a = all(); story.updated = now(); a[story.id] = story;
+  if (ST.set(a)) { $('saved-at').textContent = 'Saved ' + new Date().toLocaleTimeString(); }
+}
+const story = () => all()[current];
+
+// ---------------------------------------------------------------- general notes
+function initGeneralNotes() {
+  try { $('gnotes').value = localStorage.getItem(NOTES_KEY) || ''; } catch (e) {}
+  $('gnotes').addEventListener('input', e => {
+    try { localStorage.setItem(NOTES_KEY, e.target.value); } catch (err) {}
+  });
+}
+
+// ---------------------------------------------------------------- story list
+function renderList() {
+  const q = ($('sq').value || '').toLowerCase();
+  const items = Object.values(all())
+    .filter(s => filter === 'all' || s.status === filter)
+    .filter(s => !q || (s.title + ' ' + s.notes).toLowerCase().includes(q))
+    .sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
+  const counts = Object.values(all()).reduce((c, s) => (c[s.status] = (c[s.status] || 0) + 1, c), {});
+  $('cnt-ongoing').textContent = counts.ongoing || 0;
+  $('cnt-done').textContent = counts.done || 0;
+  $('cnt-all').textContent = Object.keys(all()).length;
+  $('slist').innerHTML = items.length ? items.map(s => {
+    const open = (s.todos || []).filter(t => !t.done).length;
+    return `<li class="${s.id === current ? 'sel' : ''}" data-id="${esc(s.id)}">
+      <b>${esc(s.title || 'Untitled story')}</b>
+      <span class="pill ${esc(s.status)}">${s.status === 'done' ? 'Done' : 'Ongoing'}</span>
+      <small>${(s.docs || []).length} docs · ${open} to do · ${esc(day(s.updated))}</small></li>`;
+  }).join('') : `<li class="empty">${filter === 'done' ? 'No finished stories yet.' :
+      'No stories yet. Click “New story”, or 📁 on any article.'}</li>`;
+  $('slist').querySelectorAll('li[data-id]').forEach(li =>
+    li.onclick = () => select(li.dataset.id));
+}
+
+function select(id) {
+  current = id; currentDoc = null;
+  if (location.hash.slice(1) !== id) history.replaceState(null, '', '#' + id);
+  renderList(); renderStory();
+}
+
+function newStory() {
+  const s = { id: uid('s'), title: 'New story', status: 'ongoing', created: now(),
+              updated: now(), notes: '', todos: [], docs: [] };
+  save(s); filter = 'ongoing'; setFilterButtons(); select(s.id);
+  $('stitle').focus(); $('stitle').select();
+}
+
+function setFilterButtons() {
+  document.querySelectorAll('.sfilter button').forEach(b =>
+    b.classList.toggle('on', b.dataset.f === filter));
+}
+
+// ---------------------------------------------------------------- story editor
+function renderStory() {
+  const s = story();
+  $('editor').hidden = !s; $('placeholder').hidden = !!s;
+  if (!s) return;
+  $('stitle').value = s.title;
+  $('snotes').value = s.notes || '';
+  const done = s.status === 'done';
+  $('sstatus').textContent = done ? '✓ Done' : '● Ongoing';
+  $('sstatus').className = 'status ' + (done ? 'done' : 'ongoing');
+  $('sstatus').title = done ? 'Click to mark as ongoing' : 'Click to mark as done';
+  $('screated').textContent = 'Created ' + day(s.created);
+  renderTodos(); renderDocs(); fillSavedPicker();
+}
+
+function renderTodos() {
+  const s = story(); const todos = s.todos || [];
+  $('todos').innerHTML = todos.map(t => `<li data-id="${esc(t.id)}" class="${t.done ? 'done' : ''}">
+    <label><input type="checkbox" ${t.done ? 'checked' : ''}> <span>${esc(t.text)}</span></label>
+    <button class="x" title="Delete">×</button></li>`).join('') ||
+    '<li class="empty">Nothing to do yet.</li>';
+  const left = todos.filter(t => !t.done).length;
+  $('todo-count').textContent = todos.length ? `${left} of ${todos.length} left` : '';
+  $('todos').querySelectorAll('li[data-id]').forEach(li => {
+    const id = li.dataset.id;
+    li.querySelector('input').onchange = e => {
+      const s = story(); const t = s.todos.find(x => x.id === id); t.done = e.target.checked;
+      save(s); renderTodos(); renderList();
+    };
+    li.querySelector('.x').onclick = () => {
+      const s = story(); s.todos = s.todos.filter(x => x.id !== id); save(s); renderTodos(); renderList();
+    };
+  });
+}
+
+function addTodo() {
+  const text = $('todo-in').value.trim(); if (!text) return;
+  const s = story(); (s.todos = s.todos || []).push({ id: uid('t'), text, done: false });
+  save(s); $('todo-in').value = ''; renderTodos(); renderList();
+}
+
+// ---------------------------------------------------------------- documentation
+const ICON = { article: '📰', link: '🔗', file: '📄' };
+function fmtSize(n) { return n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB'; }
+
+function renderDocs() {
+  const s = story(); const docs = s.docs || [];
+  if (currentDoc && !docs.find(d => d.id === currentDoc)) currentDoc = null;
+  if (!currentDoc && docs.length) currentDoc = docs[0].id;
+  $('docs').innerHTML = docs.map(d => `<li data-id="${esc(d.id)}" class="${d.id === currentDoc ? 'sel' : ''}">
+    <span class="ic">${ICON[d.type] || '🔗'}</span>
+    <span class="dt"><b>${esc(d.title || d.url || d.name)}</b>
+    <small>${d.type === 'file' ? esc(d.name) + ' · ' + fmtSize(d.size || 0) :
+      esc((d.url || '').replace(/^https?:\/\/(www\.)?/, '').split('/')[0])}</small></span>
+    <button class="x" title="Remove from this story">×</button></li>`).join('') ||
+    '<li class="empty">No documents yet. Add a link, a file, or an item you saved.</li>';
+  $('docs').querySelectorAll('li[data-id]').forEach(li => {
+    li.onclick = e => { if (e.target.closest('.x')) return; currentDoc = li.dataset.id; renderDocs(); };
+    li.querySelector('.x').onclick = async () => {
+      const d = story().docs.find(x => x.id === li.dataset.id);
+      if (!confirm(`Remove “${d.title || d.name}” from this story?`)) return;
+      const s = story(); s.docs = s.docs.filter(x => x.id !== d.id); save(s);
+      if (d.type === 'file') { try { await DB.del(d.id); } catch (e) {} }
+      renderDocs(); renderList();
+    };
+  });
+  renderPreview();
+}
+
+async function renderPreview() {
+  const box = $('preview');
+  if (objectUrl) { URL.revokeObjectURL(objectUrl); objectUrl = null; }
+  const d = (story().docs || []).find(x => x.id === currentDoc);
+  if (!d) { box.innerHTML = '<p class="hint">Select a document to preview it here.</p>'; return; }
+  const openBtn = url => `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a>`;
+  const frameNote = '<p class="hint">If the page stays blank or shows an error, the site does not allow previews — use “Open in new tab”.</p>';
+
+  if (d.type === 'article') {
+    const r = d.ref || {};
+    box.innerHTML = `<div class="pv-head"><h4>${esc(d.title)}</h4>${openBtn(d.url)}</div>
+      <p class="meta"><b>${esc(r.source)}</b>${r.venue ? ' · ' + esc(r.venue) : ''} · ${esc(day(r.published))}
+      ${r.doi ? ` · <a href="https://doi.org/${esc(r.doi)}">doi:${esc(r.doi)}</a>` : ''}</p>
+      ${r.authors && r.authors.length ? `<p class="small">${esc(r.authors.join(', '))}</p>` : ''}
+      ${r.summary ? `<p class="summary">${esc(r.summary)}</p>` : ''}
+      ${frameNote}<iframe src="${esc(d.url)}" referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>`;
+    return;
+  }
+  if (d.type === 'link') {
+    box.innerHTML = `<div class="pv-head"><h4>${esc(d.title || d.url)}</h4>${openBtn(d.url)}</div>
+      <p class="meta">${esc(d.url)}</p>${frameNote}
+      <iframe src="${esc(d.url)}" referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>`;
+    return;
+  }
+  // uploaded file
+  let blob;
+  try { blob = await DB.get(d.id); } catch (e) { blob = null; }
+  if (!blob) { box.innerHTML = '<p class="hint">This file is not in this browser (it may have been added on another device; use Backup/Restore).</p>'; return; }
+  objectUrl = URL.createObjectURL(blob);
+  const head = `<div class="pv-head"><h4>${esc(d.title || d.name)}</h4>
+    <a class="btn" href="${objectUrl}" download="${esc(d.name)}">Download</a></div>`;
+  const mime = d.mime || blob.type || '';
+  if (!PREVIEW_TYPES.test(mime)) {
+    box.innerHTML = head + `<p class="hint">No preview for this kind of file (${esc(mime || 'unknown')}). Download it to open it.</p>`;
+  } else if (mime.startsWith('image/')) {
+    box.innerHTML = head + `<img src="${objectUrl}" alt="">`;
+  } else if (mime === 'application/pdf') {
+    box.innerHTML = head + `<iframe src="${objectUrl}"></iframe>`;
+  } else {
+    const text = await blob.text();
+    box.innerHTML = head + '<pre></pre>';
+    box.querySelector('pre').textContent = text.slice(0, 200000);
+  }
+}
+
+function addLink() {
+  let url = $('link-url').value.trim(); if (!url) return;
+  if (!/^https?:\/\//i.test(url)) url = 'https://' + url;
+  try { new URL(url); } catch (e) { alert('That does not look like a web address.'); return; }
+  const s = story(); const d = { id: uid('d'), type: 'link', url,
+    title: $('link-title').value.trim() || url.replace(/^https?:\/\/(www\.)?/, ''), added: now() };
+  s.docs.push(d); save(s); currentDoc = d.id;
+  $('link-url').value = ''; $('link-title').value = ''; renderDocs(); renderList();
+}
+
+async function addFiles(files) {
+  const s = story();
+  for (const f of files) {
+    if (f.size > MAX_FILE) { alert(`“${f.name}” is larger than 50 MB and was not added.`); continue; }
+    const d = { id: uid('d'), type: 'file', name: f.name, title: f.name.replace(/\.[^.]+$/, ''),
+                mime: f.type, size: f.size, added: now() };
+    try { await DB.put(d.id, f); } catch (e) { alert('Could not store the file: ' + e); continue; }
+    s.docs.push(d); currentDoc = d.id;
+  }
+  save(s); renderDocs(); renderList();
+}
+
+function fillSavedPicker() {
+  const saved = BM.get(); const sel = $('from-saved');
+  const have = new Set((story().docs || []).map(d => d.url));
+  const opts = Object.entries(saved).filter(([, r]) => !have.has(r.url))
+    .sort((a, b) => (b[1].saved || '').localeCompare(a[1].saved || ''));
+  sel.innerHTML = '<option value="">＋ Add an item from ★ Saved…</option>' +
+    opts.map(([id, r]) => `<option value="${esc(id)}">${esc((r.title || '').slice(0, 90))} — ${esc(r.source)}</option>`).join('');
+  sel.disabled = !opts.length;
+}
+
+function addFromSaved(id) {
+  const r = BM.get()[id]; if (!r) return;
+  const s = story(); const d = { id: uid('d'), type: 'article', title: r.title, url: r.url,
+    ref: { id, ...r }, added: now() };
+  s.docs.push(d); save(s); currentDoc = d.id; renderDocs(); renderList(); fillSavedPicker();
+}
+
+// ---------------------------------------------------------------- backup / restore
+function b64(blob) {
+  return new Promise(res => { const r = new FileReader();
+    r.onload = () => res(String(r.result).split(',')[1] || ''); r.readAsDataURL(blob); });
+}
+async function backup() {
+  const stories = all(); const files = {};
+  for (const s of Object.values(stories)) for (const d of s.docs || []) {
+    if (d.type !== 'file') continue;
+    try { const b = await DB.get(d.id); if (b) files[d.id] = { mime: d.mime, data: await b64(b) }; } catch (e) {}
+  }
+  let general = ''; try { general = localStorage.getItem(NOTES_KEY) || ''; } catch (e) {}
+  const out = { app: 'science-digest-stories', version: 1, exported: now(), generalNotes: general,
+                stories, files, bookmarks: BM.get() };
+  const blob = new Blob([JSON.stringify(out)], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+  a.download = 'stories-backup-' + day(now()) + '.json'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+async function restore(file) {
+  let data; try { data = JSON.parse(await file.text()); } catch (e) { data = null; }
+  if (!data || data.app !== 'science-digest-stories') { alert('This is not a Story manager backup file.'); return; }
+  const mine = all(); let n = 0, f = 0;
+  for (const [id, s] of Object.entries(data.stories || {})) {
+    if (mine[id] || !s || typeof s !== 'object') continue;
+    mine[id] = s; n++;
+    for (const d of s.docs || []) {
+      const fd = (data.files || {})[d.id];
+      if (d.type === 'file' && fd) {
+        const bin = Uint8Array.from(atob(fd.data), c => c.charCodeAt(0));
+        try { await DB.put(d.id, new Blob([bin], { type: fd.mime || '' })); f++; } catch (e) {}
+      }
+    }
+  }
+  ST.set(mine);
+  const bm = BM.get(); let b = 0;
+  for (const [id, r] of Object.entries(data.bookmarks || {})) if (!bm[id] && r && r.url) { bm[id] = r; b++; }
+  BM.set(bm); bmBadge();
+  try { if (data.generalNotes && !localStorage.getItem(NOTES_KEY)) {
+    localStorage.setItem(NOTES_KEY, data.generalNotes); $('gnotes').value = data.generalNotes; } } catch (e) {}
+  renderList(); if (current) renderStory();
+  alert(`Restored ${n} stories, ${f} files and ${b} saved items (existing ones were kept).`);
+}
+
+// ---------------------------------------------------------------- wiring
+function init() {
+  initGeneralNotes();
+  $('new-story').onclick = newStory;
+  $('sq').oninput = renderList;
+  document.querySelectorAll('.sfilter button').forEach(b => b.onclick = () => {
+    filter = b.dataset.f; setFilterButtons(); renderList(); });
+  $('stitle').oninput = e => { const s = story(); s.title = e.target.value; save(s); renderList(); };
+  $('snotes').oninput = e => { const s = story(); s.notes = e.target.value; save(s); };
+  $('sstatus').onclick = () => { const s = story(); s.status = s.status === 'done' ? 'ongoing' : 'done';
+    save(s); renderStory(); renderList(); };
+  $('sdelete').onclick = async () => {
+    const s = story(); if (!confirm(`Delete the story “${s.title}”, its notes, to-dos and uploaded files? This cannot be undone.`)) return;
+    for (const d of s.docs || []) if (d.type === 'file') { try { await DB.del(d.id); } catch (e) {} }
+    const a = all(); delete a[s.id]; ST.set(a); current = null; history.replaceState(null, '', location.pathname);
+    renderList(); renderStory();
+  };
+  $('todo-add').onclick = addTodo;
+  $('todo-in').onkeydown = e => { if (e.key === 'Enter') addTodo(); };
+  $('link-add').onclick = addLink;
+  $('link-url').onkeydown = e => { if (e.key === 'Enter') addLink(); };
+  $('file-in').onchange = e => { addFiles([...e.target.files]); e.target.value = ''; };
+  $('from-saved').onchange = e => { if (e.target.value) addFromSaved(e.target.value); };
+  $('backup').onclick = backup;
+  $('restore').onchange = e => { const f = e.target.files[0]; if (f) restore(f); e.target.value = ''; };
+  const drop = $('docs-panel');
+  drop.addEventListener('dragover', e => { if (story()) { e.preventDefault(); drop.classList.add('drag'); } });
+  drop.addEventListener('dragleave', () => drop.classList.remove('drag'));
+  drop.addEventListener('drop', e => { e.preventDefault(); drop.classList.remove('drag');
+    if (story() && e.dataTransfer.files.length) addFiles([...e.dataTransfer.files]); });
+
+  const fromHash = decodeURIComponent(location.hash.slice(1));
+  if (fromHash && all()[fromHash]) { filter = all()[fromHash].status === 'done' ? 'done' : 'ongoing'; setFilterButtons(); select(fromHash); }
+  else { setFilterButtons(); renderList(); renderStory(); }
+  window.addEventListener('hashchange', () => { const id = location.hash.slice(1); if (all()[id] && id !== current) select(id); });
+  // Another tab (e.g. 📁 on the main page) may add stories: refresh the list.
+  window.addEventListener('storage', e => { if (e.key === 'stories') { renderList(); } });
+}
+init();
+})();

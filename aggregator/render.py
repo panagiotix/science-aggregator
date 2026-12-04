@@ -154,6 +154,7 @@ def _card(it: dict, tz) -> str:
   data-text="{escape(search_blob)}" data-id="{it['id']}"
   data-ref="{escape(json.dumps(ref, ensure_ascii=False))}">
   <button class="bm" title="Save for later" aria-label="Save for later">☆</button>
+  <button class="st" title="Start a story from this item" aria-label="Start a story">📁</button>
   <span class="newmark">new</span><h3>{title_html}</h3>
   <p class="meta">{' · '.join(meta)}</p>
   {f'<p class="summary">{escape(summary)}</p>' if summary else ''}
@@ -219,10 +220,12 @@ border-radius:3px;padding:0 5px;margin-left:6px}.card.isnew .newmark{display:inl
 .how{font-size:13px;color:var(--muted);margin:6px 0 10px}.how summary{cursor:pointer}
 #more{display:block;margin:18px auto;padding:8px 18px;border:1px solid var(--line);
 background:#fff;border-radius:20px;font:inherit;cursor:pointer}
-.card{position:relative}.card h3{padding-right:26px}
+.card{position:relative}.card h3{padding-right:56px}
+.st{position:absolute;top:9px;right:36px;border:0;background:none;font-size:17px;line-height:1;
+cursor:pointer;opacity:.45;padding:2px}.st:hover{opacity:1}.card .newmark{margin-right:52px}
 .bm{position:absolute;top:8px;right:8px;border:0;background:none;font-size:22px;line-height:1;
 cursor:pointer;color:#b9b4a8;padding:2px}.bm:hover{color:var(--warn)}
-.bm.on{color:#e0a100}.card .newmark{margin-right:22px}
+.bm.on{color:#e0a100}
 nav a.saved b{background:#e0a100;color:#fff;border-radius:9px;padding:0 6px;font-size:12px;
 margin-left:4px}
 .saved-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 18px}
@@ -256,12 +259,27 @@ document.querySelectorAll('.card .bm').forEach(btn=>{const c=btn.closest('.card'
    r.note='';all[id]=r;}
   if(BM.set(all)){paint();bmBadge();}};});
 bmBadge();
+// 2) Links to other sites always open in a new tab (also for content added later).
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');
+ if(a&&a.host&&a.host!==location.host){a.target='_blank';a.rel='noopener noreferrer';}},true);
+const ST={k:'stories',get(){try{return JSON.parse(localStorage.getItem(this.k)||'{}')}catch(e){return {}}},
+ set(o){try{localStorage.setItem(this.k,JSON.stringify(o));return true}
+ catch(e){alert('Could not save the story: browser storage is full or blocked.');return false}}};
+function uid(p){return p+Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
+function storyFromRef(r){const all=ST.get();const now=new Date().toISOString();
+ let s=Object.values(all).find(x=>x.articleId===r.id);
+ if(!s){s={id:uid('s'),title:(r.title||'Untitled').slice(0,180),status:'ongoing',created:now,
+  updated:now,notes:'',todos:[],articleId:r.id,docs:[{id:uid('d'),type:'article',title:r.title,
+  url:r.url,ref:r,added:now}]};all[s.id]=s;if(!ST.set(all))return;}
+ window.open((document.body.dataset.root||'')+'stories.html#'+s.id,'_blank');}
+document.querySelectorAll('.card .st').forEach(btn=>{btn.onclick=e=>{e.preventDefault();
+ storyFromRef(JSON.parse(btn.closest('.card').dataset.ref));};});
 """
 
 JS = """
 const $=id=>document.getElementById(id);
 const cards=[...document.querySelectorAll('#grid .card')];const grid=$('grid');
-const LATEST=document.body.dataset.latest||'';let kind='all',limit=150;
+const LATEST=document.body.dataset.latest||'';let kind='news',limit=150;
 let lastVisit='';try{lastVisit=localStorage.getItem('lastVisit')||'';
  if(LATEST)localStorage.setItem('lastVisit',LATEST);}catch(e){}
 if(lastVisit&&$('period')&&LATEST>lastVisit){const o=document.createElement('option');
@@ -290,25 +308,73 @@ apply();
 """
 
 
-def _page(cfg, title, body, depth=0, script=True, latest="") -> str:
+def _page(cfg, title, body, depth=0, script=True, latest="", head="", tail="") -> str:
     site = cfg.get("site", {})
     up = "../" * depth
     return f"""<!doctype html><html lang="{escape(site.get('lang', 'en'))}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)}</title><style>{CSS}</style>
-<link rel="alternate" type="application/rss+xml" href="{up}feed.xml" title="RSS"></head>
-<body data-latest="{escape(latest)}">
+<link rel="alternate" type="application/rss+xml" href="{up}feed.xml" title="RSS">{head}</head>
+<body data-latest="{escape(latest)}" data-root="{up}">
 <header><h1>{escape(site.get('title', 'Science Digest'))}</h1>
 <p class="sub">{escape(site.get('subtitle', ''))}</p>
 <nav><a href="{up}index.html">Latest</a><a href="{up}archive.html">Archive</a>
 <a href="{up}saved.html" class="saved">★ Saved<b style="display:none"></b></a>
+<a href="{up}stories.html">📁 Stories</a>
 <a href="{up}stats.html">Statistics</a><a href="{up}feed.xml">RSS</a></nav></header>
 <main>{body}</main>
 <footer>Updated automatically every day · data in <code>data/</code> ·
 metadata and links only; read the full stories at their sources.</footer>
 <script>{BM_JS}</script>{f'<script>{JS}</script>' if script is True else
-                          (f'<script>{script}</script>' if script else '')}</body></html>"""
+                          (f'<script>{script}</script>' if script else '')}{tail}</body></html>"""
 
+
+STORIES_BODY = """<h2 style="margin-top:8px">Story manager</h2>
+<details class="gn" open><summary>📝 General notes</summary>
+<textarea id="gnotes" placeholder="Ideas, contacts, pitches for the editor… (saved automatically)"></textarea>
+</details>
+<div class="sm">
+ <aside class="side">
+  <button class="btn-main" id="new-story">＋ New story</button>
+  <input id="sq" type="search" placeholder="Search stories…">
+  <div class="sfilter"><button data-f="ongoing">Ongoing <b id="cnt-ongoing">0</b></button>
+   <button data-f="done">Done <b id="cnt-done">0</b></button>
+   <button data-f="all">All <b id="cnt-all">0</b></button></div>
+  <ul id="slist"></ul>
+  <div class="side-foot"><button id="backup" title="Download all stories, files, notes and saved items">Backup</button>
+   <label title="Load a backup file">Restore<input id="restore" type="file" accept=".json" hidden></label></div>
+  <p class="hint">Stored in this browser only. Use Backup/Restore to move to another device.</p>
+ </aside>
+ <section>
+  <div id="placeholder">Select a story on the left, create a new one, or click 📁 on any
+   article in the digest to start a story from it.</div>
+  <div id="editor" hidden>
+   <div class="ed-head"><input id="stitle" aria-label="Story title">
+    <button id="sstatus" class="status"></button><button id="sdelete">Delete story</button></div>
+   <p class="ed-meta"><span id="screated"></span> · <span id="saved-at"></span></p>
+
+   <div class="panel" id="docs-panel"><h3>Documentation <small>drop files here</small></h3>
+    <div class="add-row">
+     <input id="link-url" type="url" placeholder="Paste a link (article, paper, dataset…)">
+     <input id="link-title" type="text" placeholder="Title (optional)">
+     <button id="link-add">Add link</button>
+     <label>Add file…<input id="file-in" type="file" multiple hidden></label>
+     <select id="from-saved"></select>
+    </div>
+    <div class="docs-split"><ul id="docs"></ul><div id="preview"></div></div>
+   </div>
+
+   <div class="two">
+    <div class="panel"><h3>Notes</h3>
+     <textarea id="snotes" placeholder="Angle, quotes, questions, sources to contact…"></textarea></div>
+    <div class="panel"><h3>To do <small id="todo-count"></small></h3>
+     <div class="add-row"><input id="todo-in" type="text" placeholder="e.g. Call the first author"
+       style="flex:1"><button id="todo-add">Add</button></div>
+     <ul id="todos"></ul></div>
+   </div>
+  </div>
+ </section>
+</div>"""
 
 SAVED_BODY = """<h2 style="margin-top:8px">Saved for later</h2>
 <p class="note-hint">Click ☆ on any item to keep it here, with a note if you like.
@@ -333,7 +399,7 @@ function render(){const t=($('sq').value||'').toLowerCase();const all=items();
  $('scnt').textContent=all.length+' saved';
  $('slist').innerHTML=list.length?list.map(r=>`<div class="sv" data-id="${esc(r.id)}">
   <div class="row"><h3><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></h3>
-  <button class="rm">Remove</button></div>
+  <span><button class="rm story">📁 Story</button> <button class="rm">Remove</button></span></div>
   <p class="meta"><span class="src">${esc(r.source)}</span>${r.venue?' · '+esc(r.venue):''}
   · ${esc((r.published||'').slice(0,10))}${r.doi?` · <a href="https://doi.org/${esc(r.doi)}">doi:${esc(r.doi)}</a>`:''}
   · saved ${esc((r.saved||'').slice(0,10))}</p>
@@ -342,7 +408,8 @@ function render(){const t=($('sq').value||'').toLowerCase();const all=items();
   <textarea placeholder="Note (angle, people to call, deadline…)">${esc(r.note)}</textarea></div>`).join('')
   :'<p class="note-hint">Nothing saved yet.</p>';
  document.querySelectorAll('.sv').forEach(el=>{const id=el.dataset.id;
-  el.querySelector('.rm').onclick=()=>{if(!confirm('Remove this item from Saved?'))return;
+  el.querySelector('.story').onclick=()=>{const r=BM.get()[id];if(r)storyFromRef({id,...r});};
+  el.querySelector('.rm:not(.story)').onclick=()=>{if(!confirm('Remove this item from Saved?'))return;
    const a=BM.get();delete a[id];BM.set(a);render();bmBadge();};
   el.querySelector('textarea').oninput=e=>{const a=BM.get();if(a[id]){a[id].note=e.target.value;BM.set(a);}};});}
 function dl(name,text,type){const b=new Blob([text],{type});const a=document.createElement('a');
@@ -386,7 +453,7 @@ def _controls(items, periods: bool) -> str:
 <option value="28">Last 4 weeks</option>
 </select>""" if periods else "")
     return f"""<div class="controls"><span class="tabs">
-<button class="on" data-k="all">All</button><button data-k="news">News</button>
+<button data-k="all">All</button><button class="on" data-k="news">News</button>
 <button data-k="paper">Greek research</button><button data-k="social">Bluesky</button></span>
 <input id="q" type="search" placeholder="Filter: word, author, institution…">
 {period}<select id="src"><option value="">All sources</option>
@@ -597,6 +664,13 @@ def build_site(cfg: dict, store, out: Path) -> None:
         cfg, "Archive", "<h2 style='margin-top:8px'>Archive</h2><table><tr><th>Day</th>"
         f"<th>News</th><th>Greek papers</th><th>Bluesky</th></tr>{rows}</table>",
         script=False), "utf-8")
+    static = Path(__file__).parent / "static"
+    for f in static.iterdir():
+        shutil.copy(f, out / f.name)
+    (out / "stories.html").write_text(_page(
+        cfg, "Story manager", STORIES_BODY, script=False,
+        head='<link rel="stylesheet" href="stories.css">',
+        tail='<script src="stories.js"></script>'), "utf-8")
     (out / "saved.html").write_text(_page(cfg, "Saved", SAVED_BODY, script=SAVED_JS), "utf-8")
     (out / "stats.html").write_text(_page(cfg, "Statistics", _stats_body(days[:30]),
                                           script=False), "utf-8")
