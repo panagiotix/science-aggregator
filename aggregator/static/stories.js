@@ -227,7 +227,8 @@ async function renderPreview() {
   }
   if (d.type === 'link') {
     box.innerHTML = `<div class="pv-head"><h4>${esc(d.title || d.url)}</h4><span>${rename} ${openBtn(d.url)}</span></div>
-      <p class="meta">${esc(d.url)}</p>${frameNote}
+      <p class="meta">${d.site ? '<b>' + esc(d.site) + '</b> · ' : ''}${esc(d.url)}</p>
+      ${d.excerpt ? `<p class="summary">${esc(d.excerpt)}</p>` : ''}${frameNote}
       <iframe src="${esc(d.url)}" referrerpolicy="no-referrer"
         sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>`;
     wireRename(d); return;
@@ -407,6 +408,23 @@ async function showStorage() {
   } catch (e) {}
 }
 
+// ---------------------------------------------------------------- bookmarklet
+function setupBookmarklet() {
+  const link = $('bm-link'); if (!link) return;
+  const base = location.href.replace(/[#?].*$/, '').replace(/[^/]*$/, '');
+  const code = "(()=>{const q=s=>{const m=document.querySelector(s);return m?m.content:''};" +
+    "const d={u:location.href,t:q('meta[property=\"og:title\"]')||document.title," +
+    "s:q('meta[property=\"og:site_name\"]')||location.hostname.replace(/^www\\./,'')," +
+    "x:String(getSelection()).trim().slice(0,5000)," +
+    "e:(q('meta[name=\"description\"]')||q('meta[property=\"og:description\"]')).slice(0,400)};" +
+    "const w=window.open(" + JSON.stringify(base + 'clip.html#') + "+encodeURIComponent(JSON.stringify(d))," +
+    "'sdclip','width=560,height=700');if(!w)alert('Please allow pop-ups for this site to add it to a story.');})()";
+  link.href = 'javascript:' + code;
+  link.onclick = e => { e.preventDefault();
+    alert('Drag this button to your bookmarks bar, then click it while reading any article.'); };
+  if (!Object.keys(all()).length) $('bm-help').open = true;   // show it to new users
+}
+
 // ---------------------------------------------------------------- wiring
 function init() {
   initGeneralNotes();
@@ -444,7 +462,7 @@ function init() {
   const fromHash = decodeURIComponent(location.hash.slice(1));
   if (fromHash && all()[fromHash]) { filter = all()[fromHash].status === 'done' ? 'done' : 'ongoing'; setFilterButtons(); select(fromHash); }
   else { setFilterButtons(); renderList(); renderStory(); }
-  showStorage();
+  showStorage(); setupBookmarklet();
   window.addEventListener('hashchange', () => { const id = location.hash.slice(1); if (all()[id] && id !== current) select(id); });
   // Another tab (e.g. 📁 on the main page) may add stories: refresh the list.
   window.addEventListener('storage', e => { if (e.key === 'stories') { renderList(); } });

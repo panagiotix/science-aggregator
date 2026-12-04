@@ -333,9 +333,42 @@ metadata and links only; read the full stories at their sources.</footer>
                           (f'<script>{script}</script>' if script else '')}{tail}</body></html>"""
 
 
+CLIP_BODY = """<div id="clip">
+<h2 style="margin-top:4px">📁 Add to a story</h2>
+<label class="lbl">Title<input id="c-title" type="text"></label>
+<p class="meta"><span id="c-site" class="src"></span> · <a id="c-url" target="_blank" rel="noopener noreferrer"></a></p>
+<div id="c-sel-box" hidden><label class="chk"><input id="c-sel-on" type="checkbox" checked>
+ Also add the text you selected, as a quote:</label><blockquote id="c-sel"></blockquote></div>
+<label class="lbl">Story<select id="c-story"></select></label>
+<div id="c-new-box" hidden><label class="lbl">Title of the new story<input id="c-new" type="text"></label></div>
+<label class="chk"><input id="c-save" type="checkbox"> Also add to ★ Saved</label>
+<p class="actions"><button id="c-add" class="btn-main">Add</button>
+ <button id="c-cancel" class="btn">Cancel</button></p>
+</div>"""
+
+CLIP_CSS = """<style>header,footer{display:none}main{max-width:560px;padding:14px 20px}
+.lbl{display:block;font-size:13px;color:var(--muted);margin:12px 0 0}
+.lbl input,.lbl select{display:block;width:100%;margin-top:4px;padding:8px 10px;font:inherit;
+ font-size:15px;color:var(--ink);border:1px solid var(--line);border-radius:6px;background:#fff}
+#c-url{word-break:break-all;color:var(--muted)}.chk{display:block;margin:12px 0 0;font-size:14px}
+blockquote{margin:6px 0 0;padding:8px 12px;border-left:3px solid var(--accent);background:#fff;
+ font-size:14px;max-height:160px;overflow:auto;white-space:pre-wrap}
+.actions{margin-top:18px;display:flex;gap:8px}.btn-main{flex:1;padding:10px;border:0;border-radius:6px;
+ background:var(--ink);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.done-box{text-align:center;padding:40px 10px}.done-box .big{font-size:20px;font-family:Georgia,serif}
+.done-box .btn{cursor:pointer;font:inherit;margin:0 4px}</style>"""
+
 STORIES_BODY = """<h2 style="margin-top:8px">Story manager</h2>
 <details class="gn" open><summary>📝 General notes</summary>
 <textarea id="gnotes" placeholder="Ideas, contacts, pitches for the editor… (saved automatically)"></textarea>
+</details>
+<details class="gn" id="bm-help"><summary>➕ Add pages from any website to a story</summary>
+<p>Drag this button to your browser's <b>bookmarks bar</b> (show it with Ctrl+Shift+B):
+ <a id="bm-link" class="bm-link" href="#" title="Drag me to the bookmarks bar">＋ Story</a></p>
+<p class="hint">Then, on any article, click “＋ Story” in the bookmarks bar: a small window lets
+you pick the story (or create one). If you select text on the page first, it is added as a
+quote. Pop-ups must be allowed for this site. It does not work on Chrome's built-in PDF viewer
+or on browser pages (settings, new tab).</p>
 </details>
 <div class="sm">
  <aside class="side">
@@ -678,6 +711,9 @@ def build_site(cfg: dict, store, out: Path) -> None:
         cfg, "Story manager", STORIES_BODY, script=False,
         head='<link rel="stylesheet" href="stories.css">',
         tail='<script src="stories.js"></script>'), "utf-8")
+    (out / "clip.html").write_text(_page(
+        cfg, "Add to a story", CLIP_BODY, script=False, head=CLIP_CSS,
+        tail='<script src="clip.js"></script>'), "utf-8")
     (out / "saved.html").write_text(_page(cfg, "Saved", SAVED_BODY, script=SAVED_JS), "utf-8")
     (out / "stats.html").write_text(_page(cfg, "Statistics", _stats_body(days[:30]),
                                           script=False), "utf-8")

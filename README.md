@@ -157,6 +157,19 @@ The **📁 Stories** page is a small newsroom notebook:
   **Backup** downloads one file with all stories, files, general notes and saved items;
   **Restore** loads it on another device without overwriting what is already there.
 
+### Adding pages from any website (“＋ Story” bookmark)
+
+On the Stories page, open “➕ Add pages from any website to a story” and drag the
+**＋ Story** button to your bookmarks bar (Ctrl+Shift+B shows the bar). Then, while reading
+any article, click it: a small window opens with the page title and site already filled in.
+Choose a story (or create one) and click **Add**. If you selected text on the page first, it
+is added to the story as a quote, with the link to its source. You can also add the page to
+★ Saved in the same step. Ctrl+Enter adds, Esc cancels.
+
+Allow pop-ups for your digest site if the browser blocks the window. The bookmark does not
+work inside Chrome's built-in PDF viewer or on the browser's own pages. If you move the site
+to a new address, drag the button to the bookmarks bar again.
+
 ## Reading it occasionally
 
 The main page keeps the last 4 weeks and opens on the last 2 weeks. The period menu
