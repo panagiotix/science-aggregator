@@ -143,9 +143,14 @@ The **📁 Stories** page is a small newsroom notebook:
 
 - **General notes** at the top, for anything not tied to one story.
 - **Stories**: click 📁 on any article (or on a saved item) to start a story from it, or
-  “New story” for a blank one. Each story has a title, an **Ongoing / Done** button,
-  **Documentation** (links, items from ★ Saved, and files: PDF, images, text; drag and
-  drop works) with a **preview** beside the list, **Notes**, and a **To do** list.
+  “New story” for a blank one. Each story has a title, an optional **deadline** (overdue
+  and imminent ones are highlighted and listed first), an **Ongoing / Done** button,
+  **Documentation** (links, items from ★ Saved, **text** you write or paste, and files:
+  PDF, images, text; drag and drop works) with a **preview** beside the list, **Notes**,
+  and a **To do** list.
+- Pasted links get their real title automatically: Crossref for DOIs, and the free
+  Microlink preview service for other pages (the link is sent to it; nothing else is).
+  ✎ Rename changes any title.
 - Many news sites refuse to be shown inside another page; for those the preview stays
   blank and “Open in new tab” is the way. PDFs, images and text files always preview.
 - Everything is saved automatically in this browser (files up to 50 MB each).

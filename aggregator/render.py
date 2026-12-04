@@ -351,13 +351,15 @@ STORIES_BODY = """<h2 style="margin-top:8px">Story manager</h2>
   <div id="editor" hidden>
    <div class="ed-head"><input id="stitle" aria-label="Story title">
     <button id="sstatus" class="status"></button><button id="sdelete">Delete story</button></div>
-   <p class="ed-meta"><span id="screated"></span> · <span id="saved-at"></span></p>
+   <div class="ed-meta deadline"><label>⏰ Deadline <input id="sdeadline" type="date"></label>
+    <span id="sdue"></span><span>· <span id="screated"></span> · <span id="saved-at"></span></span></div>
 
    <div class="panel" id="docs-panel"><h3>Documentation <small>drop files here</small></h3>
     <div class="add-row">
      <input id="link-url" type="url" placeholder="Paste a link (article, paper, dataset…)">
      <input id="link-title" type="text" placeholder="Title (optional)">
      <button id="link-add">Add link</button>
+     <button id="text-add">Add text</button>
      <label>Add file…<input id="file-in" type="file" multiple hidden></label>
      <select id="from-saved"></select>
     </div>

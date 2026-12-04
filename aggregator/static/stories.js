@@ -66,7 +66,11 @@ function renderList() {
   const items = Object.values(all())
     .filter(s => filter === 'all' || s.status === filter)
     .filter(s => !q || (s.title + ' ' + s.notes).toLowerCase().includes(q))
-    .sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
+    .sort((a, b) => {
+      if (a.status === 'ongoing' && b.status === 'ongoing' && (a.deadline || b.deadline))
+        return (a.deadline || '9999') .localeCompare(b.deadline || '9999');
+      return (b.updated || '').localeCompare(a.updated || '');
+    });
   const counts = Object.values(all()).reduce((c, s) => (c[s.status] = (c[s.status] || 0) + 1, c), {});
   $('cnt-ongoing').textContent = counts.ongoing || 0;
   $('cnt-done').textContent = counts.done || 0;
@@ -75,12 +79,30 @@ function renderList() {
     const open = (s.todos || []).filter(t => !t.done).length;
     return `<li class="${s.id === current ? 'sel' : ''}" data-id="${esc(s.id)}">
       <b>${esc(s.title || 'Untitled story')}</b>
-      <span class="pill ${esc(s.status)}">${s.status === 'done' ? 'Done' : 'Ongoing'}</span>
-      <small>${(s.docs || []).length} docs · ${open} to do · ${esc(day(s.updated))}</small></li>`;
+      <span class="pill ${esc(s.status)}">${s.status === 'done' ? 'Done' : 'Ongoing'}</span>${dueBadge(s)}
+      <small>${(s.docs || []).length} doc${(s.docs || []).length === 1 ? '' : 's'}${open ? ' · ' + open + ' to do' : ''} · ${esc(day(s.updated))}</small></li>`;
   }).join('') : `<li class="empty">${filter === 'done' ? 'No finished stories yet.' :
       'No stories yet. Click “New story”, or 📁 on any article.'}</li>`;
   $('slist').querySelectorAll('li[data-id]').forEach(li =>
     li.onclick = () => select(li.dataset.id));
+}
+
+// Deadline helpers: "due in 3 days", red when overdue or due within 2 days.
+function daysLeft(d) {
+  if (!d) return null;
+  const t = new Date(); t.setHours(0, 0, 0, 0);
+  return Math.round((new Date(d + 'T00:00:00') - t) / 86400000);
+}
+function dueText(s) {
+  const n = daysLeft(s.deadline); if (n === null) return '';
+  const when = new Date(s.deadline + 'T00:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
+  if (s.status === 'done') return 'deadline ' + when;
+  return n < 0 ? `overdue (${when})` : n === 0 ? 'due today' : n === 1 ? 'due tomorrow' : `due ${when} (${n} days)`;
+}
+function dueBadge(s) {
+  const n = daysLeft(s.deadline); if (n === null) return '';
+  const cls = s.status === 'done' ? '' : n < 0 ? 'late' : n <= 2 ? 'soon' : '';
+  return `<span class="due ${cls}">⏰ ${esc(dueText(s))}</span>`;
 }
 
 function select(id) {
@@ -113,6 +135,8 @@ function renderStory() {
   $('sstatus').className = 'status ' + (done ? 'done' : 'ongoing');
   $('sstatus').title = done ? 'Click to mark as ongoing' : 'Click to mark as done';
   $('screated').textContent = 'Created ' + day(s.created);
+  $('sdeadline').value = s.deadline || '';
+  $('sdue').innerHTML = dueBadge(s);
   renderTodos(); renderDocs(); fillSavedPicker();
 }
 
@@ -143,7 +167,8 @@ function addTodo() {
 }
 
 // ---------------------------------------------------------------- documentation
-const ICON = { article: '📰', link: '🔗', file: '📄' };
+const ICON = { article: '📰', link: '🔗', file: '📄', text: '📝' };
+const domainOf = u => (u || '').replace(/^https?:\/\/(www\.)?/, '').split(/[/?#]/)[0];
 function fmtSize(n) { return n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB'; }
 
 function renderDocs() {
@@ -154,7 +179,8 @@ function renderDocs() {
     <span class="ic">${ICON[d.type] || '🔗'}</span>
     <span class="dt"><b>${esc(d.title || d.url || d.name)}</b>
     <small>${d.type === 'file' ? esc(d.name) + ' · ' + fmtSize(d.size || 0) :
-      esc((d.url || '').replace(/^https?:\/\/(www\.)?/, '').split('/')[0])}</small></span>
+      d.type === 'text' ? esc(((d.text || '').trim().split('\n')[0] || 'empty').slice(0, 60)) :
+      esc(domainOf(d.url))}${d.looking ? ' · looking up title…' : ''}</small></span>
     <button class="x" title="Remove from this story">×</button></li>`).join('') ||
     '<li class="empty">No documents yet. Add a link, a file, or an item you saved.</li>';
   $('docs').querySelectorAll('li[data-id]').forEach(li => {
@@ -175,26 +201,36 @@ async function renderPreview() {
   if (objectUrl) { URL.revokeObjectURL(objectUrl); objectUrl = null; }
   const d = (story().docs || []).find(x => x.id === currentDoc);
   if (!d) { box.innerHTML = '<p class="hint">Select a document to preview it here.</p>'; return; }
+  const rename = `<button class="btn" id="pv-rename" title="Rename">✎ Rename</button>`;
   const openBtn = url => `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a>`;
   const frameNote = '<p class="hint">If the page stays blank or shows an error, the site does not allow previews — use “Open in new tab”.</p>';
 
   if (d.type === 'article') {
     const r = d.ref || {};
-    box.innerHTML = `<div class="pv-head"><h4>${esc(d.title)}</h4>${openBtn(d.url)}</div>
+    box.innerHTML = `<div class="pv-head"><h4>${esc(d.title)}</h4><span>${rename} ${openBtn(d.url)}</span></div>
       <p class="meta"><b>${esc(r.source)}</b>${r.venue ? ' · ' + esc(r.venue) : ''} · ${esc(day(r.published))}
       ${r.doi ? ` · <a href="https://doi.org/${esc(r.doi)}">doi:${esc(r.doi)}</a>` : ''}</p>
       ${r.authors && r.authors.length ? `<p class="small">${esc(r.authors.join(', '))}</p>` : ''}
       ${r.summary ? `<p class="summary">${esc(r.summary)}</p>` : ''}
       ${frameNote}<iframe src="${esc(d.url)}" referrerpolicy="no-referrer"
         sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>`;
+    wireRename(d); return;
+  }
+  if (d.type === 'text') {
+    box.innerHTML = `<div class="pv-head"><input id="tx-title" class="tx-title" value="${esc(d.title)}"
+      placeholder="Title"></div><textarea id="tx-body" class="tx-body"
+      placeholder="Write or paste text: quotes, a press release, interview notes…">${esc(d.text)}</textarea>
+      <p class="hint">Saved automatically.</p>`;
+    $('tx-title').oninput = e => updateDoc(d.id, { title: e.target.value }, true);
+    $('tx-body').oninput = e => updateDoc(d.id, { text: e.target.value }, true);
     return;
   }
   if (d.type === 'link') {
-    box.innerHTML = `<div class="pv-head"><h4>${esc(d.title || d.url)}</h4>${openBtn(d.url)}</div>
+    box.innerHTML = `<div class="pv-head"><h4>${esc(d.title || d.url)}</h4><span>${rename} ${openBtn(d.url)}</span></div>
       <p class="meta">${esc(d.url)}</p>${frameNote}
       <iframe src="${esc(d.url)}" referrerpolicy="no-referrer"
         sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>`;
-    return;
+    wireRename(d); return;
   }
   // uploaded file
   let blob;
@@ -202,7 +238,7 @@ async function renderPreview() {
   if (!blob) { box.innerHTML = '<p class="hint">This file is not in this browser (it may have been added on another device; use Backup/Restore).</p>'; return; }
   objectUrl = URL.createObjectURL(blob);
   const head = `<div class="pv-head"><h4>${esc(d.title || d.name)}</h4>
-    <a class="btn" href="${objectUrl}" download="${esc(d.name)}">Download</a></div>`;
+    <span>${rename} <a class="btn" href="${objectUrl}" download="${esc(d.name)}">Download</a></span></div>`;
   const mime = d.mime || blob.type || '';
   if (!PREVIEW_TYPES.test(mime)) {
     box.innerHTML = head + `<p class="hint">No preview for this kind of file (${esc(mime || 'unknown')}). Download it to open it.</p>`;
@@ -215,16 +251,65 @@ async function renderPreview() {
     box.innerHTML = head + '<pre></pre>';
     box.querySelector('pre').textContent = text.slice(0, 200000);
   }
+  wireRename(d);
 }
 
-function addLink() {
+function updateDoc(id, patch, quiet) {
+  const s = story(); const d = (s.docs || []).find(x => x.id === id); if (!d) return;
+  Object.assign(d, patch); save(s);
+  if (quiet) {   // update only the list entry, keep focus in the editor
+    const li = $('docs').querySelector(`li[data-id="${CSS.escape(id)}"]`);
+    if (li) { li.querySelector('.dt b').textContent = d.title || 'Untitled text';
+      if (d.type === 'text') li.querySelector('.dt small').textContent =
+        ((d.text || '').trim().split('\n')[0] || 'empty').slice(0, 60); }
+  } else renderDocs();
+}
+function wireRename(d) {
+  const b = $('pv-rename'); if (!b) return;
+  b.onclick = () => { const t = prompt('Title for this document:', d.title || '');
+    if (t !== null && t.trim()) updateDoc(d.id, { title: t.trim() }); };
+}
+
+// 1) Find a readable title for a pasted link.
+//    DOIs: Crossref (free, no key). Other pages: Microlink's free preview API.
+async function lookupTitle(url) {
+  const doi = (url.match(/10\.\d{4,9}\/[^\s?#]+/) || [])[0];
+  try {
+    if (doi) {
+      const r = await fetch('https://api.crossref.org/works/' + encodeURIComponent(doi));
+      if (r.ok) { const m = (await r.json()).message || {};
+        const t = (m.title || [])[0]; const j = (m['container-title'] || [])[0];
+        if (t) return t + (j ? ' — ' + j : ''); }
+    }
+    const r = await fetch('https://api.microlink.io/?url=' + encodeURIComponent(url));
+    if (r.ok) { const j = await r.json(); const d = j.data || {};
+      if (d.title) return d.title + (d.publisher ? ' — ' + d.publisher : ''); }
+  } catch (e) {}
+  return null;
+}
+
+async function addLink() {
   let url = $('link-url').value.trim(); if (!url) return;
   if (!/^https?:\/\//i.test(url)) url = 'https://' + url;
   try { new URL(url); } catch (e) { alert('That does not look like a web address.'); return; }
-  const s = story(); const d = { id: uid('d'), type: 'link', url,
-    title: $('link-title').value.trim() || url.replace(/^https?:\/\/(www\.)?/, ''), added: now() };
+  const typed = $('link-title').value.trim();
+  const s = story(); const storyId = s.id;
+  const d = { id: uid('d'), type: 'link', url, title: typed || domainOf(url), added: now(),
+              looking: !typed };
   s.docs.push(d); save(s); currentDoc = d.id;
   $('link-url').value = ''; $('link-title').value = ''; renderDocs(); renderList();
+  if (typed) return;
+  const title = await lookupTitle(url);
+  const s2 = all()[storyId]; const d2 = s2 && s2.docs.find(x => x.id === d.id); if (!d2) return;
+  delete d2.looking; if (title) d2.title = title.slice(0, 200);
+  const a = all(); a[storyId] = s2; ST.set(a);
+  if (current === storyId) renderDocs();
+}
+
+function addText() {
+  const s = story(); const d = { id: uid('d'), type: 'text', title: 'Untitled text', text: '', added: now() };
+  s.docs.push(d); save(s); currentDoc = d.id; renderDocs(); renderList();
+  const t = $('tx-title'); if (t) { t.focus(); t.select(); }
 }
 
 async function addFiles(files) {
@@ -320,6 +405,9 @@ function init() {
   $('todo-add').onclick = addTodo;
   $('todo-in').onkeydown = e => { if (e.key === 'Enter') addTodo(); };
   $('link-add').onclick = addLink;
+  $('text-add').onclick = addText;
+  $('sdeadline').onchange = e => { const s = story(); s.deadline = e.target.value || '';
+    if (!s.deadline) delete s.deadline; save(s); $('sdue').innerHTML = dueBadge(s); renderList(); };
   $('link-url').onkeydown = e => { if (e.key === 'Enter') addLink(); };
   $('file-in').onchange = e => { addFiles([...e.target.files]); e.target.value = ''; };
   $('from-saved').onchange = e => { if (e.target.value) addFromSaved(e.target.value); };
