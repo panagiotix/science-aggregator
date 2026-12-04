@@ -321,7 +321,7 @@ async function addFiles(files) {
     try { await DB.put(d.id, f); } catch (e) { alert('Could not store the file: ' + e); continue; }
     s.docs.push(d); currentDoc = d.id;
   }
-  save(s); renderDocs(); renderList();
+  save(s); renderDocs(); renderList(); showStorage();
 }
 
 function fillSavedPicker() {
@@ -385,6 +385,28 @@ async function restore(file) {
   alert(`Restored ${n} stories, ${f} files and ${b} saved items (existing ones were kept).`);
 }
 
+// ---------------------------------------------------------------- storage meter
+async function showStorage() {
+  const box = $('storage'); if (!box || !navigator.storage || !navigator.storage.estimate) return;
+  try {
+    const { usage = 0, quota = 0 } = await navigator.storage.estimate();
+    const kept = navigator.storage.persisted ? await navigator.storage.persisted() : false;
+    const mb = n => n < 1048576 ? Math.max(1, Math.round(n / 1024)) + ' KB'
+      : n < 1073741824 ? (n / 1048576).toFixed(1) + ' MB' : (n / 1073741824).toFixed(1) + ' GB';
+    box.innerHTML = `💾 Using <b>${mb(usage)}</b>${quota ? ' of ' + mb(quota) + ' available' : ''}<br>` +
+      (kept ? '<span class="kept">✓ Protected: the browser will not delete it to free space.</span>'
+            : '⚠ Not protected yet: the browser could delete it if the disk fills up. ' +
+              '<button id="protect" class="linkbtn">Protect</button>');
+    const b = $('protect');
+    if (b) b.onclick = async () => {
+      const ok = await navigator.storage.persist();
+      if (!ok) alert('The browser did not allow it yet. Chrome decides based on how often you use the site; ' +
+                     'in Firefox, accept the permission request. Keep making backups meanwhile.');
+      showStorage();
+    };
+  } catch (e) {}
+}
+
 // ---------------------------------------------------------------- wiring
 function init() {
   initGeneralNotes();
@@ -422,6 +444,7 @@ function init() {
   const fromHash = decodeURIComponent(location.hash.slice(1));
   if (fromHash && all()[fromHash]) { filter = all()[fromHash].status === 'done' ? 'done' : 'ongoing'; setFilterButtons(); select(fromHash); }
   else { setFilterButtons(); renderList(); renderStory(); }
+  showStorage();
   window.addEventListener('hashchange', () => { const id = location.hash.slice(1); if (all()[id] && id !== current) select(id); });
   // Another tab (e.g. 📁 on the main page) may add stories: refresh the list.
   window.addEventListener('storage', e => { if (e.key === 'stories') { renderList(); } });

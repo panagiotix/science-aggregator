@@ -245,8 +245,12 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:30px}
 """
 
 BM_JS = """
+// Ask the browser to keep this site's data even when the disk gets full (asked once,
+// at the first save, so Firefox's permission prompt appears only when it makes sense).
+function keepData(){try{if(!navigator.storage||!navigator.storage.persist)return;
+ navigator.storage.persisted().then(p=>{if(!p)navigator.storage.persist();});}catch(e){}}
 const BM={k:'bookmarks',get(){try{return JSON.parse(localStorage.getItem(this.k)||'{}')}
- catch(e){return {}}},set(o){try{localStorage.setItem(this.k,JSON.stringify(o));return true}
+ catch(e){return {}}},set(o){try{localStorage.setItem(this.k,JSON.stringify(o));keepData();return true}
  catch(e){alert('Could not save: this browser blocks local storage.');return false}},
  count(){return Object.keys(this.get()).length}};
 function bmBadge(){const n=BM.count();document.querySelectorAll('nav a.saved b')
@@ -263,7 +267,7 @@ bmBadge();
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');
  if(a&&a.host&&a.host!==location.host){a.target='_blank';a.rel='noopener noreferrer';}},true);
 const ST={k:'stories',get(){try{return JSON.parse(localStorage.getItem(this.k)||'{}')}catch(e){return {}}},
- set(o){try{localStorage.setItem(this.k,JSON.stringify(o));return true}
+ set(o){try{localStorage.setItem(this.k,JSON.stringify(o));keepData();return true}
  catch(e){alert('Could not save the story: browser storage is full or blocked.');return false}}};
 function uid(p){return p+Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
 function storyFromRef(r){const all=ST.get();const now=new Date().toISOString();
@@ -344,6 +348,7 @@ STORIES_BODY = """<h2 style="margin-top:8px">Story manager</h2>
   <div class="side-foot"><button id="backup" title="Download all stories, files, notes and saved items">Backup</button>
    <label title="Load a backup file">Restore<input id="restore" type="file" accept=".json" hidden></label></div>
   <p class="hint">Stored in this browser only. Use Backup/Restore to move to another device.</p>
+  <div id="storage" class="hint"></div>
  </aside>
  <section>
   <div id="placeholder">Select a story on the left, create a new one, or click 📁 on any
