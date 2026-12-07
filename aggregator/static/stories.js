@@ -140,30 +140,39 @@ function renderStory() {
   renderTodos(); renderDocs(); fillSavedPicker();
 }
 
+function todoOrder(a, b) {   // open tasks first, nearest deadline first; done tasks last
+  if (!!a.done !== !!b.done) return a.done ? 1 : -1;
+  return (a.due || '9999').localeCompare(b.due || '9999');
+}
 function renderTodos() {
-  const s = story(); const todos = s.todos || [];
+  const s = story(); const todos = (s.todos || []).slice().sort(todoOrder);
   $('todos').innerHTML = todos.map(t => `<li data-id="${esc(t.id)}" class="${t.done ? 'done' : ''}">
-    <label><input type="checkbox" ${t.done ? 'checked' : ''}> <span>${esc(t.text)}</span></label>
-    <button class="x" title="Delete">×</button></li>`).join('') ||
+    <label><input type="checkbox" class="td-chk" ${t.done ? 'checked' : ''}> <span>${esc(t.text)}</span></label>
+    <button class="x" title="Delete">×</button>
+    <span class="td-right">${t.due && !t.done ? dueBadge({ deadline: t.due, status: 'ongoing' }) : ''}
+    <input type="date" class="td-due" value="${esc(t.due || '')}" title="Deadline (optional)"></span></li>`).join('') ||
     '<li class="empty">Nothing to do yet.</li>';
   const left = todos.filter(t => !t.done).length;
   $('todo-count').textContent = todos.length ? `${left} of ${todos.length} left` : '';
   $('todos').querySelectorAll('li[data-id]').forEach(li => {
     const id = li.dataset.id;
-    li.querySelector('input').onchange = e => {
-      const s = story(); const t = s.todos.find(x => x.id === id); t.done = e.target.checked;
-      save(s); renderTodos(); renderList();
-    };
+    const upd = fn => { const s = story(); const t = s.todos.find(x => x.id === id); fn(t, s);
+      save(s); renderTodos(); renderList(); agendaBadge(); };
+    li.querySelector('.td-chk').onchange = e => upd(t => { t.done = e.target.checked;
+      if (t.done) t.doneAt = now(); else delete t.doneAt; });
+    li.querySelector('.td-due').onchange = e => upd(t => { if (e.target.value) t.due = e.target.value; else delete t.due; });
     li.querySelector('.x').onclick = () => {
-      const s = story(); s.todos = s.todos.filter(x => x.id !== id); save(s); renderTodos(); renderList();
+      const s = story(); s.todos = s.todos.filter(x => x.id !== id); save(s); renderTodos(); renderList(); agendaBadge();
     };
   });
 }
 
 function addTodo() {
   const text = $('todo-in').value.trim(); if (!text) return;
-  const s = story(); (s.todos = s.todos || []).push({ id: uid('t'), text, done: false });
-  save(s); $('todo-in').value = ''; renderTodos(); renderList();
+  const t = { id: uid('t'), text, done: false };
+  if ($('todo-due').value) t.due = $('todo-due').value;
+  const s = story(); (s.todos = s.todos || []).push(t);
+  save(s); $('todo-in').value = ''; $('todo-due').value = ''; renderTodos(); renderList(); agendaBadge();
 }
 
 // ---------------------------------------------------------------- documentation
@@ -435,7 +444,7 @@ function init() {
   $('stitle').oninput = e => { const s = story(); s.title = e.target.value; save(s); renderList(); };
   $('snotes').oninput = e => { const s = story(); s.notes = e.target.value; save(s); };
   $('sstatus').onclick = () => { const s = story(); s.status = s.status === 'done' ? 'ongoing' : 'done';
-    save(s); renderStory(); renderList(); };
+    save(s); renderStory(); renderList(); agendaBadge(); };
   $('sdelete').onclick = async () => {
     const s = story(); if (!confirm(`Delete the story “${s.title}”, its notes, to-dos and uploaded files? This cannot be undone.`)) return;
     for (const d of s.docs || []) if (d.type === 'file') { try { await DB.del(d.id); } catch (e) {} }
@@ -447,7 +456,7 @@ function init() {
   $('link-add').onclick = addLink;
   $('text-add').onclick = addText;
   $('sdeadline').onchange = e => { const s = story(); s.deadline = e.target.value || '';
-    if (!s.deadline) delete s.deadline; save(s); $('sdue').innerHTML = dueBadge(s); renderList(); };
+    if (!s.deadline) delete s.deadline; save(s); $('sdue').innerHTML = dueBadge(s); renderList(); agendaBadge(); };
   $('link-url').onkeydown = e => { if (e.key === 'Enter') addLink(); };
   $('file-in').onchange = e => { addFiles([...e.target.files]); e.target.value = ''; };
   $('from-saved').onchange = e => { if (e.target.value) addFromSaved(e.target.value); };

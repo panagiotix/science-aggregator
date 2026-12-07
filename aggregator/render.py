@@ -226,6 +226,8 @@ cursor:pointer;opacity:.45;padding:2px}.st:hover{opacity:1}.card .newmark{margin
 .bm{position:absolute;top:8px;right:8px;border:0;background:none;font-size:22px;line-height:1;
 cursor:pointer;color:#b9b4a8;padding:2px}.bm:hover{color:var(--warn)}
 .bm.on{color:#e0a100}
+nav a.agenda b{background:var(--hot);color:#fff;border-radius:9px;padding:0 6px;font-size:12px;
+margin-left:4px}
 nav a.saved b{background:#e0a100;color:#fff;border-radius:9px;padding:0 6px;font-size:12px;
 margin-left:4px}
 .saved-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 18px}
@@ -288,6 +290,14 @@ function storyFromRef(r){const all=ST.get();const now=new Date().toISOString();
   updated:now,notes:'',todos:[],articleId:r.id,docs:[{id:uid('d'),type:'article',title:r.title,
   url:r.url,ref:r,added:now}]};all[s.id]=s;if(!ST.set(all))return;}
  window.open((document.body.dataset.root||'')+'stories.html#'+s.id,'_blank');}
+// Agenda: dates are compared in local time (YYYY-MM-DD strings).
+const localDay=(d=new Date())=>new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10);
+const daysUntil=iso=>Math.round((new Date(iso+'T00:00:00')-new Date(localDay()+'T00:00:00'))/86400000);
+function agendaBadge(){let n=0;for(const s of Object.values(ST.get())){if(s.status==='done')continue;
+ if(s.deadline&&daysUntil(s.deadline)<=0)n++;for(const t of s.todos||[])if(!t.done&&t.due&&daysUntil(t.due)<=0)n++;}
+ document.querySelectorAll('nav a.agenda b').forEach(b=>{b.textContent=n;b.style.display=n?'':'none';
+  b.title=n+' due today or overdue';});}
+agendaBadge();window.addEventListener('storage',e=>{if(e.key==='stories')agendaBadge();});
 document.querySelectorAll('.card .st').forEach(btn=>{btn.onclick=e=>{e.preventDefault();
  storyFromRef(JSON.parse(btn.closest('.card').dataset.ref));};});
 """
@@ -341,6 +351,7 @@ def _page(cfg, title, body, depth=0, script=True, latest="", head="", tail="") -
 <nav><a href="{up}index.html">Latest</a><a href="{up}archive.html">Archive</a>
 <a href="{up}saved.html" class="saved">★ Saved<b style="display:none"></b></a>
 <a href="{up}stories.html">📁 Stories</a>
+<a href="{up}agenda.html" class="agenda">📅 Agenda<b style="display:none"></b></a>
 <a href="{up}stats.html">Statistics</a><a href="{up}feed.xml">RSS</a>
 <a href="#" id="refresh" class="refresh" title="Collect the latest items now">⟳ Update now</a></nav></header>
 <main>{body}</main>
@@ -350,6 +361,15 @@ metadata and links only; read the full stories at their sources.</footer>
                           (f'<script>{script}</script>' if script else '')}{tail}
 <script src="{up}refresh.js"></script></body></html>"""
 
+
+AGENDA_BODY = """<h2 style="margin-top:8px">📅 Agenda</h2>
+<p id="ag-summary" class="ag-summary"></p>
+<div class="ag-add"><b>Add a task</b>
+ <input id="ag-text" type="text" placeholder="What needs doing?">
+ <select id="ag-story"></select><input id="ag-due" type="date"><button id="ag-addbtn">Add</button></div>
+<div id="agenda"></div>
+<p class="hint">Tasks and deadlines come from your ongoing stories in the 📁 Stories tab
+(stored in this browser). Tick a task here to mark it done.</p>"""
 
 CLIP_BODY = """<div id="clip">
 <h2 style="margin-top:4px">📁 Add to a story</h2>
@@ -427,7 +447,8 @@ or on browser pages (settings, new tab).</p>
      <textarea id="snotes" placeholder="Angle, quotes, questions, sources to contact…"></textarea></div>
     <div class="panel"><h3>To do <small id="todo-count"></small></h3>
      <div class="add-row"><input id="todo-in" type="text" placeholder="e.g. Call the first author"
-       style="flex:1"><button id="todo-add">Add</button></div>
+       style="flex:1"><input id="todo-due" type="date" title="Deadline (optional)">
+       <button id="todo-add">Add</button></div>
      <ul id="todos"></ul></div>
    </div>
   </div>
@@ -729,6 +750,10 @@ def build_site(cfg: dict, store, out: Path) -> None:
         cfg, "Story manager", STORIES_BODY, script=False,
         head='<link rel="stylesheet" href="stories.css">',
         tail='<script src="stories.js"></script>'), "utf-8")
+    (out / "agenda.html").write_text(_page(
+        cfg, "Agenda", AGENDA_BODY, script=False,
+        head='<link rel="stylesheet" href="stories.css">',
+        tail='<script src="agenda.js"></script>'), "utf-8")
     (out / "clip.html").write_text(_page(
         cfg, "Add to a story", CLIP_BODY, script=False, head=CLIP_CSS,
         tail='<script src="clip.js"></script>'), "utf-8")

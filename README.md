@@ -173,6 +173,16 @@ The **📁 Stories** page is a small newsroom notebook:
   **Backup** downloads one file with all stories, files, general notes and saved items;
   **Restore** loads it on another device without overwriting what is already there.
 
+### Agenda
+
+Each to-do can have an optional deadline (date field next to “Add”, or under the task
+later). The **📅 Agenda** tab gathers every dated to-do and story deadline from all ongoing
+stories, grouped as Overdue, Today, Tomorrow, Next 7 days and Later, each with a note such
+as “due in 3 days”. Tick tasks off there, or add a task (to an existing or a new story)
+straight from the Agenda. Tasks finished today are listed under “Done today”, and tasks
+without a deadline are in a folded section at the bottom. The red number next to
+📅 Agenda, on every page, counts what is due today or overdue.
+
 ### Adding pages from any website (“📁 Story” bookmark)
 
 On the Stories page, open “➕ Add pages from any website to a story” and drag the
