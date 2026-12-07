@@ -240,6 +240,18 @@ border-radius:6px;padding:6px 8px;font:inherit;font-size:14px;resize:vertical}
 .sv .row{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
 .sv .rm{border:0;background:none;color:var(--muted);cursor:pointer;font:inherit;font-size:13px}
 .sv .rm:hover{color:var(--hot)}.note-hint{color:var(--muted);font-size:13px}
+nav a.refresh{float:right;margin-right:0;font-weight:600;color:var(--accent)}
+nav a.refresh.spin{color:var(--muted)}
+.rf-dlg{max-width:560px;width:calc(100% - 32px);border:1px solid var(--line);border-radius:10px;
+padding:18px 22px;font:inherit;color:var(--ink);background:#fff;position:relative}
+.rf-dlg::backdrop{background:rgba(0,0,0,.35)}.rf-dlg h3{font-family:Georgia,serif;margin:0 0 10px}
+.rf-dlg ol{padding-left:20px;font-size:14px}.rf-dlg li{margin:4px 0}
+.rf-dlg input{width:70%;padding:7px 9px;border:1px solid var(--line);border-radius:6px;font:inherit}
+.rf-main{display:inline-block;background:var(--ink);color:#fff!important;border:0;border-radius:6px;
+padding:8px 14px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.rf-x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--muted)}
+.rf-status{font-size:17px}.rf-warn{background:#fbe6e3;color:var(--hot);padding:8px 10px;border-radius:6px}
+.rf-dlg summary{cursor:pointer;margin:8px 0}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:30px}
 @media (max-width:600px){header h1{font-size:22px}.grid{grid-template-columns:1fr}}
 """
@@ -323,18 +335,20 @@ def _page(cfg, title, body, depth=0, script=True, latest="", head="", tail="") -
 <link rel="icon" type="image/png" sizes="16x16" href="{up}favicon-16.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{up}icon-192.png">
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png">{head}</head>
-<body data-latest="{escape(latest)}" data-root="{up}">
+<body data-latest="{escape(latest)}" data-root="{up}" data-repo="{escape(site.get('repo', ''))}">
 <header><h1>{escape(site.get('title', 'Science Digest'))}</h1>
 <p class="sub">{escape(site.get('subtitle', ''))}</p>
 <nav><a href="{up}index.html">Latest</a><a href="{up}archive.html">Archive</a>
 <a href="{up}saved.html" class="saved">★ Saved<b style="display:none"></b></a>
 <a href="{up}stories.html">📁 Stories</a>
-<a href="{up}stats.html">Statistics</a><a href="{up}feed.xml">RSS</a></nav></header>
+<a href="{up}stats.html">Statistics</a><a href="{up}feed.xml">RSS</a>
+<a href="#" id="refresh" class="refresh" title="Collect the latest items now">⟳ Update now</a></nav></header>
 <main>{body}</main>
 <footer>Updated automatically every day · data in <code>data/</code> ·
 metadata and links only; read the full stories at their sources.</footer>
 <script>{BM_JS}</script>{f'<script>{JS}</script>' if script is True else
-                          (f'<script>{script}</script>' if script else '')}{tail}</body></html>"""
+                          (f'<script>{script}</script>' if script else '')}{tail}
+<script src="{up}refresh.js"></script></body></html>"""
 
 
 CLIP_BODY = """<div id="clip">

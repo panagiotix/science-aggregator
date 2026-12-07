@@ -126,6 +126,22 @@ indicator, not a measurement.
 Circulation is re-checked for three days after a story appears, since sharing grows
 over time. Link counts only cover the *same* URL; shares via other addresses are missed.
 
+## Updating by hand (⟳ Update now)
+
+The **⟳ Update now** link at the top right of every page starts a new collection without
+waiting for the next morning. It is safe to run several times a day: only new items are added.
+
+- **Without setup** it opens the workflow page on GitHub: click **Run workflow** there.
+- **One-click mode (optional):** in the window that opens, follow “one-click updates” to
+  create a *fine-grained personal access token* limited to this repository with only
+  **Actions: Read and write**, and paste it. The button then starts the run itself, shows
+  its progress and reloads the page when the new digest is published (2–5 minutes). The
+  token is stored only in that browser; set it up on each device. When it expires, the
+  button tells you and falls back to the GitHub page.
+
+The repository is detected from the GitHub Pages address. If you use a custom domain, add
+`repo = "your-username/science-aggregator"` under `[site]` in `config.toml`.
+
 ## Saving items for later
 
 Links to other sites always open in a new tab. Click ☆ on any item to save it; the **★ Saved** page lists everything you saved, with a
