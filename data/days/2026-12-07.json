@@ -1,0 +1,1837 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "id": "01f0855500a42dbd",
+   "kind": "news",
+   "title": "20 Years Ago, NASA Announced Strong Evidence of Water on Mars",
+   "url": "https://nautil.us/20-years-ago-nasa-announced-strong-evidence-of-water-on-mars-1287391/",
+   "source": "Nautilus",
+   "source_url": "https://nautil.us/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T15:00:00+00:00",
+   "summary": "Mars research was changed forever The post 20 Years Ago, NASA Announced Strong Evidence of Water on Mars appeared first on Nautilus .",
+   "authors": [
+    "David Nield"
+   ],
+   "tags": [
+    "Astronomy"
+   ],
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Global_Surveyor_Header.jpeg?w=564",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:09:53+00:00",
+    "buzz": 8.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "01f0855500a42dbd",
+   "also": []
+  },
+  {
+   "id": "b7473cc11677606c",
+   "kind": "news",
+   "title": "Startup Generates Electricity From Deep Sea Volcano for the First Time",
+   "url": "https://futurism.com/science-energy/startup-generates-elecricity-deep-sea-volcano",
+   "source": "Futurism",
+   "source_url": "https://futurism.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T19:50:00+00:00",
+   "summary": "\"The plant made more power than it took to run itself on the seafloor, which no one had done before.\" The post Startup Generates Electricity From Deep Sea Volcano for the First Time appeared first on Futurism .",
+   "authors": [
+    "Joe Wilkins"
+   ],
+   "tags": [
+    "Science & Energy",
+    "Energy",
+    "Geothermal",
+    "Renewable Energy"
+   ],
+   "image": "https://futurism.com/wp-content/uploads/2026/12/electricity-underwater-volcanoes.jpg?quality=85&w=2048",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:09:54+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "b7473cc11677606c",
+   "also": []
+  },
+  {
+   "id": "56480f9aac699d77",
+   "kind": "news",
+   "title": "City Manager Prompts ChatGPT “Reword This Without Sound[ing] Like We Broke the Law” While Doing the Funniest Possible Thing",
+   "url": "https://futurism.com/artificial-intelligence/city-manager-chatgpt-ordinance-draft-ai-chatbot",
+   "source": "Futurism",
+   "source_url": "https://futurism.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T18:49:00+00:00",
+   "summary": "You can't make this stuff up. The post City Manager Prompts ChatGPT “Reword This Without Sound[ing] Like We Broke the Law” While Doing the Funniest Possible Thing appeared first on Futurism .",
+   "authors": [
+    "Joe Wilkins"
+   ],
+   "tags": [
+    "Artificial Intelligence",
+    "Ethics"
+   ],
+   "image": "https://futurism.com/wp-content/uploads/2026/12/city-manager-chatgpt-prompts-law-data-center.jpg?quality=85&w=2048",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:09:55+00:00",
+    "buzz": 8.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "56480f9aac699d77",
+   "also": []
+  },
+  {
+   "id": "043c90222a016226",
+   "kind": "news",
+   "title": "China Declares War on AI Slop, Deletes a Year’s Worth of Microdramas",
+   "url": "https://futurism.com/artificial-intelligence/china-removes-ai-microdramas",
+   "source": "Futurism",
+   "source_url": "https://futurism.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T17:50:00+00:00",
+   "summary": "This is what it looks like when a government regulates AI decisively. The post China Declares War on AI Slop, Deletes a Year’s Worth of Microdramas appeared first on Futurism .",
+   "authors": [
+    "Frank Landymore"
+   ],
+   "tags": [
+    "Artificial Intelligence"
+   ],
+   "image": "https://futurism.com/wp-content/uploads/2026/12/china-brainrot-ai-microdramas.jpg?quality=85&w=2048",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 5,
+    "bsky_likes": 200,
+    "bsky_reposts": 36,
+    "checked": "2026-12-07T08:09:56+00:00",
+    "buzz": 44.3
+   },
+   "first_seen": "2026-12-07",
+   "story": "043c90222a016226",
+   "also": []
+  },
+  {
+   "id": "d43ac6572326b775",
+   "kind": "news",
+   "title": "China Launches First Commercial Space Station",
+   "url": "https://futurism.com/space/china-commericla-cargo-space-station-azspace",
+   "source": "Futurism",
+   "source_url": "https://futurism.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T16:49:00+00:00",
+   "summary": "\"We start with cargo, but in the end, we want to build a commercial space station and later send astronauts to it.\" The post China Launches First Commercial Space Station appeared first on Futurism .",
+   "authors": [
+    "Joe Wilkins"
+   ],
+   "tags": [
+    "Space",
+    "Off-World"
+   ],
+   "image": "https://futurism.com/wp-content/uploads/2026/12/cina-launches-first-commercial-space-station.jpg?quality=85&w=2048",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 2,
+    "bsky_likes": 5,
+    "bsky_reposts": 3,
+    "checked": "2026-12-07T08:09:57+00:00",
+    "buzz": 22.2
+   },
+   "first_seen": "2026-12-07",
+   "story": "d43ac6572326b775",
+   "also": []
+  },
+  {
+   "id": "13c6699ac7008d10",
+   "kind": "news",
+   "title": "NASA Contractor Steals Chunk of Moon Rover, Caught Selling It on Facebook Marketplace",
+   "url": "https://futurism.com/space/nasa-contractor-moon-rover-facebook-marketplace",
+   "source": "Futurism",
+   "source_url": "https://futurism.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T15:50:00+00:00",
+   "summary": "Not exactly the heist of the century. The post NASA Contractor Steals Chunk of Moon Rover, Caught Selling It on Facebook Marketplace appeared first on Futurism .",
+   "authors": [
+    "Joe Wilkins"
+   ],
+   "tags": [
+    "Space",
+    "Astronomy",
+    "Moon",
+    "NASA"
+   ],
+   "image": "https://futurism.com/wp-content/uploads/2026/12/nasa-contractor-moon-rover-facebook-marketplace.jpg?quality=85&w=2048",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 1,
+    "bsky_likes": 2,
+    "bsky_reposts": 1,
+    "checked": "2026-12-07T08:09:57+00:00",
+    "buzz": 14.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "13c6699ac7008d10",
+   "also": []
+  },
+  {
+   "id": "1a257c25e10678c2",
+   "kind": "news",
+   "title": "China’s Next-Gen Electric Airplanes Have Washington DC Trembling",
+   "url": "https://futurism.com/advanced-transport/china-electric-airplanes-aviation-washington",
+   "source": "Futurism",
+   "source_url": "https://futurism.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T14:51:00+00:00",
+   "summary": "\"If the West doesn't wake up soon, it will lose yet another major industry.\" The post China’s Next-Gen Electric Airplanes Have Washington DC Trembling appeared first on Futurism .",
+   "authors": [
+    "Joe Wilkins"
+   ],
+   "tags": [
+    "Advanced Transport",
+    "Electric Vehicles"
+   ],
+   "image": "https://futurism.com/wp-content/uploads/2026/12/cina-electric-airplanes-dc-trembling.jpg?quality=85&w=2048",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 9,
+    "bsky_likes": 10,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:09:58+00:00",
+    "buzz": 37.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "1a257c25e10678c2",
+   "also": []
+  },
+  {
+   "id": "48b44038bf92026f",
+   "kind": "news",
+   "title": "Chinese Boss Says AI Will Replace Over 40 Percent of All Jobs",
+   "url": "https://futurism.com/future-society/china-boss-ai-executive-replace-all-jobs",
+   "source": "Futurism",
+   "source_url": "https://futurism.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T13:50:00+00:00",
+   "summary": "\"I think, right now, 40 percent would be a very conservative estimate.\" The post Chinese Boss Says AI Will Replace Over 40 Percent of All Jobs appeared first on Futurism .",
+   "authors": [
+    "Joe Wilkins"
+   ],
+   "tags": [
+    "Future Society",
+    "Artificial Intelligence",
+    "Ethics"
+   ],
+   "image": "https://futurism.com/wp-content/uploads/2026/12/chinese-boss-ai-replace-jobs.jpg?quality=85&w=2048",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:09:59+00:00",
+    "buzz": 8.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "48b44038bf92026f",
+   "also": []
+  },
+  {
+   "id": "20916a98e1a00262",
+   "kind": "news",
+   "title": "New health tracker is woven directly onto the skin",
+   "url": "https://www.popsci.com/technology/health-tracker-woven-directly-to-skin/",
+   "source": "Popular Science",
+   "source_url": "https://www.popsci.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T18:00:00+00:00",
+   "summary": "The nanofibers really stick with you. The post New health tracker is woven directly onto the skin appeared first on Popular Science .",
+   "authors": [
+    "Mack DeGeurin"
+   ],
+   "tags": [
+    "Technology",
+    "AI",
+    "Biology",
+    "Engineering",
+    "Science"
+   ],
+   "image": "https://www.popsci.com/wp-content/uploads/2026/12/hand-ink.png?quality=85",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:00+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "20916a98e1a00262",
+   "also": []
+  },
+  {
+   "id": "e56ec1c4e0801f7a",
+   "kind": "news",
+   "title": "This sssecretive patient rescued and released in Northern California",
+   "url": "https://www.popsci.com/environment/snake-rescued-released-lake-tahoe/",
+   "source": "Popular Science",
+   "source_url": "https://www.popsci.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T16:13:00+00:00",
+   "summary": "Northern rubber boas’ tails look like their heads. The post This sssecretive patient rescued and released in Northern California appeared first on Popular Science .",
+   "authors": [
+    "Margherita Bassi"
+   ],
+   "tags": [
+    "Environment",
+    "Animals",
+    "Biology",
+    "Science",
+    "Wildlife"
+   ],
+   "image": "https://www.popsci.com/wp-content/uploads/2026/12/california-boa-snake-lead.png?quality=85",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:01+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "e56ec1c4e0801f7a",
+   "also": []
+  },
+  {
+   "id": "6810eae42395fd16",
+   "kind": "news",
+   "title": "An Underwater Cave Promised Adventure and Glory. No One Expected It to Become a Tomb.",
+   "url": "https://www.popularmechanics.com/culture/a74612771/true-stories-fatal-cave-diving-disasters-rescues/",
+   "source": "Popular Mechanics",
+   "source_url": "https://www.popularmechanics.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T16:40:04+00:00",
+   "summary": "Two divers embarked on a journey through an uncharted spring in Florida—but only one made it out alive.",
+   "authors": [],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:02+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "6810eae42395fd16",
+   "also": []
+  },
+  {
+   "id": "5dc8204417674c99",
+   "kind": "news",
+   "title": "The Most Innovative New Outdoor Gear, According to Our Editors",
+   "url": "https://www.popularmechanics.com/adventure/outdoor-gear/a74334487/best-outdoor-gear-2027/",
+   "source": "Popular Mechanics",
+   "source_url": "https://www.popularmechanics.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T14:01:00+00:00",
+   "summary": "From tents and smokeless fire pits to pocket knives and multitools, these clever products are more than just iterative updates.",
+   "authors": [],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:03+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "5dc8204417674c99",
+   "also": []
+  },
+  {
+   "id": "bdc4e4954302f0ad",
+   "kind": "news",
+   "title": "Can 'Blade Runner' Teach Us What It Means To Be Conscious?",
+   "url": "https://www.inverse.com/entertainment/blade-runner-philisophy-of-mind",
+   "source": "Inverse",
+   "source_url": "https://www.inverse.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T19:00:25+00:00",
+   "summary": "According to a philosopher, it's more than just wearing Deckard's cool jacket.",
+   "authors": [
+    "Mark Hill"
+   ],
+   "tags": [
+    "Amazon",
+    "TV Shows",
+    "Science Fiction",
+    "Science",
+    "Entertainment",
+    "Feature",
+    "freelance",
+    "reel science"
+   ],
+   "image": "https://imgix.bustle.com/uploads/image/2026/12/3/b94954af/bladerunner2099.jpg?w=1200&fit=max",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:05+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "bdc4e4954302f0ad",
+   "also": []
+  },
+  {
+   "id": "e4f6e4deba4adc60",
+   "kind": "news",
+   "title": "What's Happening to Callie? 'Yellowjackets' Season 4 Finally Brings Back a Forgotten Plot Element",
+   "url": "https://www.inverse.com/entertainment/yellowjackets-callie-psychic-shauna-baby",
+   "source": "Inverse",
+   "source_url": "https://www.inverse.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T15:00:24+00:00",
+   "summary": "The young daughter of Shauna and Jeff may have inherited her mother's lingering trauma.",
+   "authors": [
+    "Dais Johnston"
+   ],
+   "tags": [
+    "Spoilers",
+    "TV Shows",
+    "Science Fiction",
+    "Showtime",
+    "Entertainment",
+    "Yellowjackets",
+    "homepage",
+    "hp-latest"
+   ],
+   "image": "https://imgix.bustle.com/uploads/image/2026/12/3/4b4a1987/yellowjackets_403_ds_0401_0084_rt.jpg?w=1200&fit=max",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:06+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "e4f6e4deba4adc60",
+   "also": []
+  },
+  {
+   "id": "0341077b9217e5d1",
+   "kind": "news",
+   "title": "35 Years Ago, The Boldest Star Trek Movie Broke Gene Roddenberry's Rules — For The Better",
+   "url": "https://www.inverse.com/entertainment/star-trek-vi-the-undiscovered-country-35-year-anniversary",
+   "source": "Inverse",
+   "source_url": "https://www.inverse.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-06T13:30:24+00:00",
+   "summary": "The darkest Star Trek film is also, perhaps, the most human. Here's why 'Star Trek VI' endures, and feels even braver today than it did in 1991.",
+   "authors": [
+    "Ryan Britt"
+   ],
+   "tags": [
+    "Movies",
+    "Science Fiction",
+    "Star Trek",
+    "Entertainment",
+    "movie-tv-anniversary",
+    "inverse recommends movies",
+    "homepage",
+    "hp-latest"
+   ],
+   "image": "https://imgix.bustle.com/uploads/shutterstock/2026/12/4/a7541fef/shutterstock-15962435c.jpg?w=1200&fit=max",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:07+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "0341077b9217e5d1",
+   "also": []
+  },
+  {
+   "id": "3ae132f03dcf25d1",
+   "kind": "news",
+   "title": "Renoncer à marcher pour nager",
+   "url": "https://dailyscience.be/07/12/2026/39844/",
+   "source": "Daily Science (Belgique)",
+   "source_url": "https://dailyscience.be/",
+   "lang": "fr",
+   "section": "",
+   "published": "2026-12-07T06:00:16+00:00",
+   "summary": "Il y a environ 50 millions d’années, les ancêtres des baleines, des marsouins et des lamantins ont opéré un changement radical de mode de vie : ils ont quitté la terre ferme pour retourner dans l’eau. Mais comment cette transition vers le milieu aquatique a-t-elle transformé leur colonne vertébrale ? C’est la question au cœur d’une vaste étude menée par Amandine Gillet, chercheuse belge en…",
+   "authors": [
+    "Laetitia Theunis"
+   ],
+   "tags": [
+    "Archeologie",
+    "Environnement",
+    "Institutions",
+    "Vivant"
+   ],
+   "image": "",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:08+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "3ae132f03dcf25d1",
+   "also": []
+  },
+  {
+   "id": "13e2179a5e569b65",
+   "kind": "news",
+   "title": "L’Europe à la conquête de son indépendance spatiale",
+   "url": "https://www.sciencesetavenir.fr/espace/bientot-des-astronautes-europeens-sans-dependre-de-la-nasa_196277?xtor=RSS-9",
+   "source": "Sciences et Avenir",
+   "source_url": "https://www.sciencesetavenir.fr/",
+   "lang": "fr",
+   "section": "",
+   "published": "2026-12-06T09:00:00+00:00",
+   "summary": "Longtemps dépendante des États-Unis pour ses missions spatiales, l’Union européenne veut désormais voler de ses propres ailes. Les récentes décisions de la NASA accélèrent cette quête d'autonomie, avec en ligne de mire, les premiers vols habités européens.",
+   "authors": [
+    "Franck Daninos"
+   ],
+   "tags": [
+    "Espace"
+   ],
+   "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff08144a644-ar-1790843-tf-70236037-1-notext-jpg.jpg",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:09+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "13e2179a5e569b65",
+   "also": []
+  },
+  {
+   "id": "6d6b92ab3714a6f8",
+   "kind": "news",
+   "title": "Une étoile géante cannibale dévorant sa compagne",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-sciences/une-etoile-geante-cannibale-devorant-sa-compagne-3740813",
+   "source": "France Culture – Le Journal des sciences",
+   "source_url": "https://www.radiofrance.fr/franceculture/podcasts/le-journal-des-sciences",
+   "lang": "fr",
+   "section": "Podcast",
+   "published": "2026-12-07T05:54:00+00:00",
+   "summary": "durée : 00:05:18 - Avec sciences - par : Alexandre Morales - Des astronomes ont observé dans la galaxie d'Andromède une étoile géante rouge en train d'engloutir son étoile compagne, plus petite. - invités : Yaël Nazé Astrophysicienne, maître de recherche au Fonds de la recherche scientifique (FNRS) Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur Radio France",
+   "authors": [
+    "podcast@radiofrance.com (Radio France)",
+    "Alexandre Morales"
+   ],
+   "tags": [
+    "Science"
+   ],
+   "image": "",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:10+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-07",
+   "story": "6d6b92ab3714a6f8",
+   "also": []
+  },
+  {
+   "id": "fb5925dd0bf81d4d",
+   "kind": "paper",
+   "title": "Managing change across sectors: the role of employee motivation, entrepreneurial leadership and Industry 4.0 capabilities",
+   "url": "https://doi.org/10.1108/sl-07-2026-0365",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-07",
+   "summary": "Purpose This study investigates how employee motivation, entrepreneurial leadership and Industry 4.0 capabilities jointly influence the effectiveness of organizational change while assessing sectoral moderations. Design/methodology/approach To address its objectives, this paper empirically examines six hypotheses with a sample of 635 manufacturing and service firms. Hierarchical regression analysis was performed to examine the structural relationships. The sample was further divided into two sub samples based on firm sector and results of the analyses are discussed. Findings The findings…",
+   "authors": [
+    "Sofia Madentzoglou",
+    "Dimitrios Kafetzopoulos",
+    "Katerina D. Gotzamani"
+   ],
+   "tags": [
+    "Organizational Change and Leadership",
+    "Business, Management and Accounting"
+   ],
+   "image": "",
+   "dois": [
+    "10.1108/sl-07-2026-0365"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:13+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Strategy and Leadership",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7242516800",
+    "n_authors": 3,
+    "greek_authors": [
+     "Sofia Madentzoglou",
+     "Dimitrios Kafetzopoulos",
+     "Katerina D. Gotzamani"
+    ],
+    "greek_institutions": [
+     "University of Macedonia"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "b66db8aba8928147",
+   "kind": "paper",
+   "title": "Age and Non-Invasive Ventilation Failure After Cardiac Surgery: Is Chronological Age the Key Factor?",
+   "url": "https://doi.org/10.1007/s42399-026-02906-7",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-05",
+   "summary": "",
+   "authors": [
+    "Rafail Ioannidis",
+    "Antonia Koutoulianou",
+    "Efstathios Orfanidis",
+    "Ioannis Liapis",
+    "Eleni Liouta",
+    "Theodora Zarogianni",
+    "Neoklitsa Manouskou",
+    "Constantinos Papadopoulos"
+   ],
+   "tags": [
+    "Respiratory Support and Mechanisms",
+    "Medicine"
+   ],
+   "image": "",
+   "dois": [
+    "10.1007/s42399-026-02906-7"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:14+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "SN Comprehensive Clinical Medicine",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7243052927",
+    "n_authors": 8,
+    "greek_authors": [
+     "Rafail Ioannidis",
+     "Antonia Koutoulianou",
+     "Efstathios Orfanidis",
+     "Ioannis Liapis",
+     "Eleni Liouta",
+     "Theodora Zarogianni",
+     "Neoklitsa Manouskou",
+     "Constantinos Papadopoulos"
+    ],
+    "greek_institutions": [
+     "General Hospital of Drama",
+     "G. Papanikolaou General Hospital",
+     "AHEPA University Hospital"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "927429352cee27dc",
+   "kind": "paper",
+   "title": "Perlite Test Methods and Related Standards, 7th Edition",
+   "url": "https://doi.org/10.5281/zenodo.24866269",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-05",
+   "summary": "The full document is available to members of the Perlite Institute. For more information visit https://www.perlite.org/ Description This publication presents the 7th Revised Edition of the Perlite Test Methods Manual—a comprehensive and thoroughly updated guide to standardized procedures for the characterization and evaluation of perlite and perlite based products. Superseding the Sixth Edition (2023), this new edition incorporates substantial updates to improve clarity, usability, and alignment with current industry practices: • Outdated procedures have been modernized or replaced, enhancing…",
+   "authors": [
+    "Panagiotis Angelopoulos"
+   ],
+   "tags": [
+    "Recycling and utilization of industrial and municipal waste in materials production",
+    "Engineering"
+   ],
+   "image": "",
+   "dois": [
+    "10.5281/zenodo.24866269"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:15+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7243641399",
+    "n_authors": 1,
+    "greek_authors": [
+     "Panagiotis Angelopoulos"
+    ],
+    "greek_institutions": [
+     "National Technical University of Athens"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.5281/zenodo.24866269",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "240541c6d3320266",
+   "kind": "paper",
+   "title": "Development and validation of a green stability indicating RP HPLC method for quantification of methylparaben and clobazam in clobazam oral suspension using a quality by design approach",
+   "url": "https://doi.org/10.1007/s44371-026-01140-3",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-05",
+   "summary": "A simple, reliable, and eco friendly RP HPLC UV stability indicating method was developed and validated in accordance with International Council for Harmonisation guidelines for the simultaneous estimation of clobazam and methyl paraben in Clobazam oral suspension. Robustness was evaluated using a QbD based three level, two factor factorial design. Separation was achieved on an Inertsustain AQ C18 column using gradient elution with water acetonitrile and acetonitrile at a flow rate of 0.7 mL/min and 40 °C. Detection was performed at 235 nm with a 20 min run time. The method showed excellent…",
+   "authors": [
+    "Govardhan Rao Thalluri",
+    "Ramakrishna Myneni",
+    "Nithin Kumar Pallepati",
+    "Navaneeswar ReddyKalluru",
+    "Pranitha Sambu",
+    "Nagajyothi Bhavanam"
+   ],
+   "tags": [
+    "Analytical Methods in Pharmaceuticals",
+    "Chemistry"
+   ],
+   "image": "",
+   "dois": [
+    "10.1007/s44371-026-01140-3"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:15+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Discover Chemistry.",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7243665134",
+    "n_authors": 6,
+    "greek_authors": [
+     "Navaneeswar ReddyKalluru"
+    ],
+    "greek_institutions": [
+     "Olympic Athletic Center of Athens \"Spiros Louis\""
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1007/s44371-026-01140-3",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "79946e258528878d",
+   "kind": "paper",
+   "title": "Welfare of gilthead seabream during pre-on-growing: a modified Delphi study toward analyzing key challenges, solutions, and achieving expert consensus",
+   "url": "https://doi.org/10.1007/s10499-026-02768-9",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-05",
+   "summary": "",
+   "authors": [
+    "Αθανάσιος Σαμαράς",
+    "Angeliki Mitropoulou",
+    "Michail Pavlidis"
+   ],
+   "tags": [
+    "Animal Behavior and Welfare Studies",
+    "Agricultural and Biological Sciences"
+   ],
+   "image": "",
+   "dois": [
+    "10.1007/s10499-026-02768-9"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:17+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Aquaculture International",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7243795513",
+    "n_authors": 3,
+    "greek_authors": [
+     "Αθανάσιος Σαμαράς",
+     "Michail Pavlidis"
+    ],
+    "greek_institutions": [
+     "University of Crete"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "364c74d6d8099564",
+   "kind": "paper",
+   "title": "Non-representability of cohomological consistency at every width greater than one",
+   "url": "https://doi.org/10.5281/zenodo.24869604",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-05",
+   "summary": "For each fixed width k ≥ 2, we prove that no binary relational structure of any cardinality maps homomorphically to precisely those finite simple graphs with which the clique on k + 1 vertices is cohomologically k-consistent over the integers. This answers the morphism part of Ó Conghaile's Question 15 negatively at each such width and rules out the proposed joint coKleisli description of consistency and equivalence. For every integer L ≥ k, we construct an accepted graph whose induced subgraphs on at most L vertices are k-colourable, whereas the clique on k vertices is rejected. An oriented…",
+   "authors": [
+    "Asterios Gkantzounis"
+   ],
+   "tags": [
+    "Advanced Graph Theory Research",
+    "Computer Science"
+   ],
+   "image": "",
+   "dois": [
+    "10.5281/zenodo.24869604"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:18+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "type": "preprint",
+    "openalex_id": "https://openalex.org/W7244095582",
+    "n_authors": 1,
+    "greek_authors": [
+     "Asterios Gkantzounis"
+    ],
+    "greek_institutions": [
+     "Technical University of Crete"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.5281/zenodo.24869604",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "23c48c511b21ee2a",
+   "kind": "paper",
+   "title": "Machine learning–based estimation of the thermal resistance of the pipe-external medium in underground high-voltage cable duct banks with controlled backfill",
+   "url": "https://doi.org/10.1016/j.epsr.2026.114631",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-05",
+   "summary": "Accurate thermal assessment is essential for determining the ampacity of underground high-voltage cable systems. Within the IEC 60,287 circuit thermal model, the pipe-external thermal resistance, T 4 ″ ′ , cannot be determined analytically for non-standard installation configurations and is therefore typically evaluated through repeated Finite Element Method (FEM) simulations. To overcome the mathematical complexity and computational effort associated with FEM simulations, this work proposes and compares fifteen machine learning algorithms for estimating T 4 ″ ′ , while preserving the…",
+   "authors": [
+    "Ricardo A. de Araujo",
+    "Jesus E. Guevara Asorza",
+    "Bruno B. R. Ponce",
+    "José Pissolato Filho",
+    "Theofilos A. Papadopoulos"
+   ],
+   "tags": [
+    "Thermal Analysis in Power Transmission",
+    "Engineering"
+   ],
+   "image": "",
+   "dois": [
+    "10.1016/j.epsr.2026.114631"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:20+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Electric Power Systems Research",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7244342480",
+    "n_authors": 5,
+    "greek_authors": [
+     "Theofilos A. Papadopoulos"
+    ],
+    "greek_institutions": [
+     "Aristotle University of Thessaloniki"
+    ],
+    "greek_first": false,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1016/j.epsr.2026.114631",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "3f989cbc3c44da39",
+   "kind": "paper",
+   "title": "Shipment weight, transport mode and unit-value screens for trade-based money laundering: evidence from EU exports",
+   "url": "https://doi.org/10.1080/00036846.2026.2774394",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-05",
+   "summary": "Unit-value screens compare a declared price per kilogram with a benchmark and flag large deviations as possible trade-based money laundering (TBML). Benchmarks used by customs and banks condition on product, origin and time, but not on transport mode or shipment weight. Using monthly extra-EU exports for 2010–2025, we compare sea exports with air, road and rail exports of the same six-digit product from the same Member State to the same destination and month. On 11.26 million such cells, covering 33% of export value, a mode-blind benchmark flags 1.17% of sea and 2.30% of non-sea observations,…",
+   "authors": [
+    "Konstantinos Likas"
+   ],
+   "tags": [
+    "Crime, Illicit Activities, and Governance",
+    "Social Sciences"
+   ],
+   "image": "",
+   "dois": [
+    "10.1080/00036846.2026.2774394"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:21+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Applied Economics",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7244419024",
+    "n_authors": 1,
+    "greek_authors": [
+     "Konstantinos Likas"
+    ],
+    "greek_institutions": [
+     "University of Piraeus"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "a9341b5d0e709646",
+   "kind": "paper",
+   "title": "Benefits and challenges of open science practices for doctoral students: The case of Registered Reports",
+   "url": "https://doi.org/10.56433/d1v4r895",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-05",
+   "summary": "Open Science emphasises transparency, accessibility, and collaboration in research. Among its practices, Registered Reports stand out by subjecting a study’s rationale and methods to peer review before data are collected. Writing as doctoral supervisors, working mainly in the social sciences and psychology, we reflect on what this format offers doctoral students and what it demands of them. We argue that Registered Reports can make doctoral research more rigorous, transparent, and publishable, but only where institutions and supervisors provide the training and support the format requires.",
+   "authors": [
+    "Alexia Barrable",
+    "Anna Κ. Touloumakos",
+    "Μαριέττα Παπαδάτου-Παστού"
+   ],
+   "tags": [
+    "Academic Publishing and Open Access",
+    "Social Sciences"
+   ],
+   "image": "",
+   "dois": [
+    "10.56433/d1v4r895"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:22+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Journal of Perspectives in Applied Academic Practice",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7244531581",
+    "n_authors": 3,
+    "greek_authors": [
+     "Anna Κ. Touloumakos",
+     "Μαριέττα Παπαδάτου-Παστού"
+    ],
+    "greek_institutions": [
+     "Panteion University",
+     "National and Kapodistrian University of Athens"
+    ],
+    "greek_first": false,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.56433/d1v4r895",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "d9b29dd0ad93e8e9",
+   "kind": "paper",
+   "title": "Emulsion-Assisted Phase Transfer of Colloidal Nanomaterials: A Versatile and Reversible Strategy",
+   "url": "https://doi.org/10.1021/acsnanoscienceau.6c00183",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-05",
+   "summary": "We report a versatile emulsion-assisted method for transferring colloidal nanomaterials between aqueous and nonpolar organic phases. This method applies to nanomaterials ranging from below 10 nm to several hundred nanometers in size and with diverse morphologies, including nanoparticles and nanorods. After transfer, the nanomaterials generally retain their morphology and remain visibly dispersed in the receiving solvent, while selected systems preserve their characteristic photoluminescence or magnetic response. FTIR spectroscopy and thermogravimetric analysis reveal that the original surface…",
+   "authors": [
+    "Zhongxiang Wang",
+    "Joyce He",
+    "Yongsheng Gao",
+    "Xueyong Zhang",
+    "Antonios G. Kanaras",
+    "Yadong Yin"
+   ],
+   "tags": [
+    "Surfactants and Colloidal Systems",
+    "Chemistry"
+   ],
+   "image": "",
+   "dois": [
+    "10.1021/acsnanoscienceau.6c00183"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:23+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "ACS Nanoscience Au",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7244708843",
+    "n_authors": 6,
+    "greek_authors": [
+     "Antonios G. Kanaras"
+    ],
+    "greek_institutions": [
+     "National and Kapodistrian University of Athens"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1021/acsnanoscienceau.6c00183",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "d75369b44a4cbd6d",
+   "kind": "paper",
+   "title": "Incidental Finding of a Mesenteric Foregut Cyst in an Adult: A Case Report",
+   "url": "https://doi.org/10.7759/cureus.120723",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-05",
+   "summary": "Mesenteric cysts are rare intra-abdominal lesions with heterogeneous origins. Foregut cysts are congenital developmental lesions, and their occurrence in the small bowel mesentery is uncommon. In our case, a 54-year-old man underwent computed tomography for investigation of altered bowel habits, which revealed a large biloculated cystic lesion in the right iliac fossa. The lesion was completely excised through an elective midline laparotomy. Histological examination of the excised 11x8x7 cm cyst revealed a single-layered to pseudostratified epithelial lining with brush border and mucinous…",
+   "authors": [
+    "Lampros Fountoulis",
+    "Theodoroleas Sotirios",
+    "Ntzialas Dimitrios",
+    "Adreas Zevlas",
+    "Nikolaos Tepelenis",
+    "Apostolos Krikelis",
+    "Iosifina Skourti",
+    "Nikolaos Korkanas"
+   ],
+   "tags": [
+    "Gastrointestinal disorders and treatments",
+    "Medicine"
+   ],
+   "image": "",
+   "dois": [
+    "10.7759/cureus.120723"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:24+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Cureus",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7244896154",
+    "n_authors": 8,
+    "greek_authors": [
+     "Ntzialas Dimitrios",
+     "Nikolaos Tepelenis"
+    ],
+    "greek_institutions": [
+     "General Hospital of Athens G. Genimatas"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://www.cureus.com/articles/548295-incidental-finding-of-a-mesenteric-foregut-cyst-in-an-adult-a-case-report.pdf",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "f8127d576b8ee44e",
+   "kind": "paper",
+   "title": "THE HOW GRAVITATIONAL – FORCES KEEP THE REGULAR POLYGON - SPACES IN EQUILIBRIUM–STATE & THE WHY AND WHEN THESE SERVES THEM - OR - SET THEM FREE",
+   "url": "https://doi.org/10.5281/zenodo.24825940",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-04",
+   "summary": "The Method a). Document Article 133-GRPOIY, is The NEW Method of Constructing All Polygons which is Based on the Construction of a Quadrilateral Inscribed in a Circle , where The - Power of Two External Poles with respect to the circle is Minimized by a Single Unique Internal Pole within the Circle . On the Quadrilateral-Circle Exist 2-Right angled Triangles which are related to Three Triangles & Three Circles {1=Apothems , 2=Constant–Differences-Squares 3=Constant-Sum-Squares}, where this Mechanism of these Triangles-Circles is Drawn Step by Step with . In Mechanism and onto Any…",
+   "authors": [
+    "Markos Georgallides"
+   ],
+   "tags": [
+    "Mathematics and Applications",
+    "Mathematics"
+   ],
+   "image": "",
+   "dois": [
+    "10.5281/zenodo.24825940"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:24+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "GPH-International Journal of Mathematics",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7242574292",
+    "n_authors": 1,
+    "greek_authors": [
+     "Markos Georgallides"
+    ],
+    "greek_institutions": [
+     "National Technical University of Athens"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://gphjournal.org/index.php/m/article/download/2746/2181",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "52ed702a22acb51e",
+   "kind": "paper",
+   "title": "Process intensification and industrial scale-up of bioactive multilayer films: establishing engineering frameworks for functional food packaging",
+   "url": "https://doi.org/10.1016/j.ces.2026.125843",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-04",
+   "summary": "",
+   "authors": [
+    "Iro Giotopoulou",
+    "Athanasios D. Porfyris",
+    "Konstantinos Safakas",
+    "Renia Fotiadou",
+    "Argyris Papageorgiou",
+    "Ioanna Thanassoulia",
+    "Ioannis Lambropoulos",
+    "Haralambos Stamatis",
+    "et al."
+   ],
+   "tags": [
+    "Nanocomposite Films for Food Packaging",
+    "Materials Science"
+   ],
+   "image": "",
+   "dois": [
+    "10.1016/j.ces.2026.125843"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:25+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Chemical Engineering Science",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7242578303",
+    "n_authors": 11,
+    "greek_authors": [
+     "Iro Giotopoulou",
+     "Athanasios D. Porfyris",
+     "Konstantinos Safakas",
+     "Renia Fotiadou",
+     "Haralambos Stamatis",
+     "Athanasios K. Ladavos",
+     "Stamatina Vouyiouka",
+     "N.‐M. Barkoula"
+    ],
+    "greek_institutions": [
+     "University of Ioannina",
+     "National Technical University of Athens",
+     "University of Patras"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "28738482ac0c7d3b",
+   "kind": "paper",
+   "title": "Digitalization in Shipping: Technologies, Impacts, and Operational Case Studies",
+   "url": "https://doi.org/10.5617/issrj.14026",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-04",
+   "summary": "This study explores the transformative role of digitalization in the global shipping industry, with particular emphasis on the Greek maritime sector. Given that maritime transport handles over 80% of global trade volume (United Nations Conference on Trade and Development [UNCTAD], 2023), digital transformation is vital for the resilience and sustainability of global supply chains. The study addresses one overarching research question: What are the key benefits, challenges, and frontiers of digitalization in shipping, focusing in particular on the Greek shipping sector? Specifically, it…",
+   "authors": [
+    "Konstantinos Dimoulis"
+   ],
+   "tags": [
+    "Transport and Logistics Innovations",
+    "Engineering"
+   ],
+   "image": "",
+   "dois": [
+    "10.5617/issrj.14026"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:26+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Information Systems Student Research Journal",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7242594397",
+    "n_authors": 1,
+    "greek_authors": [
+     "Konstantinos Dimoulis"
+    ],
+    "greek_institutions": [
+     "University of Piraeus"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.5617/issrj.14026",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "20af5d7e0d75c6c4",
+   "kind": "paper",
+   "title": "Barriers to Mental Health Service Access Among Migrant Workers in Thailand: A Scoping Review (2010-2025).",
+   "url": "https://doi.org/10.1177/10105395261510794",
+   "source": "Europe PMC",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-05",
+   "summary": "Thailand hosts one of Southeast Asia's largest migrant worker populations, yet mental health service utilization among this group remains critically low. This scoping review followed the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) extension for Scoping Reviews (PRISMA-ScR) framework to map evidence (2010-2025) on barriers to mental health service access among migrant workers in Thailand, to compare barrier profiles between registered and undocumented migrants, and to propose a research priority matrix for the Thai policy context. A structured search across…",
+   "authors": [
+    "Ruangrit S"
+   ],
+   "tags": [
+    "Thailand",
+    "Mental health",
+    "Health Policy",
+    "Health Care Access"
+   ],
+   "image": "",
+   "dois": [
+    "10.1177/10105395261510794"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-07T08:10:28+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Asia-Pacific journal of public health",
+    "type": "article",
+    "pmid": "43143611",
+    "n_authors": 1,
+    "greek_authors": [
+     "Ruangrit S"
+    ],
+    "greek_institutions": [
+     "School of Psychology, Mediterranean College"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "Europe PMC"
+    ]
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "29cbafb4771679f4",
+   "kind": "social",
+   "title": "Good morning!",
+   "url": "https://bsky.app/profile/rogerhighfield.bsky.social/post/3n42sf54rp22g",
+   "source": "Roger Highfield",
+   "source_url": "https://bsky.app/profile/rogerhighfield.bsky.social",
+   "lang": "en",
+   "section": "@rogerhighfield.bsky.social",
+   "published": "2026-12-07T07:22:21+00:00",
+   "summary": "Good morning!",
+   "authors": [
+    "@rogerhighfield.bsky.social"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "",
+   "linked_title": "",
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "buzz": 7.0
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "6a56f0771f7c9a4c",
+   "kind": "social",
+   "title": "The super El Niño is peaking — forecasts for 2027 are ominous www.nature.com/articles/d41... The heat pouring out of the Pacific Ocean is…",
+   "url": "https://bsky.app/profile/rogerhighfield.bsky.social/post/3n3zr7rv4bk2d",
+   "source": "Roger Highfield",
+   "source_url": "https://bsky.app/profile/rogerhighfield.bsky.social",
+   "lang": "en",
+   "section": "@rogerhighfield.bsky.social",
+   "published": "2026-12-06T21:28:48+00:00",
+   "summary": "The super El Niño is peaking — forecasts for 2027 are ominous www.nature.com/articles/d41... The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
+   "authors": [
+    "@rogerhighfield.bsky.social"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "https://www.nature.com/articles/d41586-026-03976-2",
+   "linked_title": "The super El Niño is peaking — forecasts for 2027 are ominous",
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "buzz": 8.4
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "62b26610c2723a86",
+   "kind": "social",
+   "title": "As I wrote recently, the phase III trial of one of the first AI-designed drugs won't conclude until 2029. Medicine can't be rushed.…",
+   "url": "https://bsky.app/profile/jjaron.bsky.social/post/3n42tu4hvgk2i",
+   "source": "Jacob Aron",
+   "source_url": "https://bsky.app/profile/jjaron.bsky.social",
+   "lang": "en",
+   "section": "@jjaron.bsky.social",
+   "published": "2026-12-07T07:48:38+00:00",
+   "summary": "As I wrote recently, the phase III trial of one of the first AI-designed drugs won't conclude until 2029. Medicine can't be rushed. www.newscientist.com/article/2600...",
+   "authors": [
+    "@jjaron.bsky.social"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "https://www.newscientist.com/article/2600704-ai-solved-the-hardest-problem-in-maths-is-there-anything-it-cant-do/",
+   "linked_title": "",
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "buzz": 4.8
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "2c62b5e8f40d9cee",
+   "kind": "social",
+   "title": "New Scientist has an exciting new redesign! www.newscientist.com",
+   "url": "https://bsky.app/profile/jjaron.bsky.social/post/3n42r2mhals2i",
+   "source": "Jacob Aron",
+   "source_url": "https://bsky.app/profile/jjaron.bsky.social",
+   "lang": "en",
+   "section": "@jjaron.bsky.social",
+   "published": "2026-12-07T06:58:35+00:00",
+   "summary": "New Scientist has an exciting new redesign! www.newscientist.com",
+   "authors": [
+    "@jjaron.bsky.social"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "https://www.newscientist.com/",
+   "linked_title": "New Scientist | Science news, articles, and features",
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "buzz": 9.0
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "8d6f321b32cad1a4",
+   "kind": "social",
+   "title": "My column last week examined this claim www.newscientist.com/article/2602...",
+   "url": "https://bsky.app/profile/jjaron.bsky.social/post/3n42qynmits2i",
+   "source": "Jacob Aron",
+   "source_url": "https://bsky.app/profile/jjaron.bsky.social",
+   "lang": "en",
+   "section": "@jjaron.bsky.social",
+   "published": "2026-12-07T06:57:29+00:00",
+   "summary": "My column last week examined this claim www.newscientist.com/article/2602...",
+   "authors": [
+    "@jjaron.bsky.social"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "https://www.newscientist.com/article/2602440-what-is-recursive-self-improvement-and-is-ai-already-doing-it/",
+   "linked_title": "",
+   "metrics": {
+    "likes": 2,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "buzz": 8.4
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "a554854fa73157e3",
+   "kind": "social",
+   "title": "Now, here's an interesting question - what is \"cryptography\" and what is the exact line that distinguishes it from \"maths\"?…",
+   "url": "https://bsky.app/profile/jjaron.bsky.social/post/3n3zue4xeyk2i",
+   "source": "Jacob Aron",
+   "source_url": "https://bsky.app/profile/jjaron.bsky.social",
+   "lang": "en",
+   "section": "@jjaron.bsky.social",
+   "published": "2026-12-06T22:24:55+00:00",
+   "summary": "Now, here's an interesting question - what is \"cryptography\" and what is the exact line that distinguishes it from \"maths\"? www.reuters.com/world/us-nsa...",
+   "authors": [
+    "@jjaron.bsky.social"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "linked_title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+   "metrics": {
+    "likes": 5,
+    "reposts": 3,
+    "replies": 3,
+    "quotes": 2,
+    "buzz": 10.8
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "e3a0f9d68e6b26b7",
+   "kind": "social",
+   "title": "The Telegraph seemingly ignoring that this will mean EVERYONE has to provide photo ID, not just under 16s…",
+   "url": "https://bsky.app/profile/jjaron.bsky.social/post/3n3zqj6q5js2i",
+   "source": "Jacob Aron",
+   "source_url": "https://bsky.app/profile/jjaron.bsky.social",
+   "lang": "en",
+   "section": "@jjaron.bsky.social",
+   "published": "2026-12-06T21:16:10+00:00",
+   "summary": "The Telegraph seemingly ignoring that this will mean EVERYONE has to provide photo ID, not just under 16s www.telegraph.co.uk/news/2026/12...",
+   "authors": [
+    "@jjaron.bsky.social"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "https://www.telegraph.co.uk/news/2026/12/06/instagram-tiktok-snapchat-facebook-x-children/?WT.mc_id=tmgoff_reddit_tiktok-snapchat-facebook-x-children%2F",
+   "linked_title": "",
+   "metrics": {
+    "likes": 6,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "buzz": 10.4
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "70840f34d9338f7c",
+   "kind": "social",
+   "title": "These two things are not related",
+   "url": "https://bsky.app/profile/jjaron.bsky.social/post/3n3zfrsyecs2o",
+   "source": "Jacob Aron",
+   "source_url": "https://bsky.app/profile/jjaron.bsky.social",
+   "lang": "en",
+   "section": "@jjaron.bsky.social",
+   "published": "2026-12-06T18:04:09+00:00",
+   "summary": "These two things are not related",
+   "authors": [
+    "@jjaron.bsky.social"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "",
+   "linked_title": "",
+   "metrics": {
+    "likes": 0,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "buzz": 4.8
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "569f33ccab9fdb12",
+   "kind": "social",
+   "title": "What I don't understand is these people never imagine a world in which *everyone* has this, which just causes the entire thing to break down",
+   "url": "https://bsky.app/profile/jjaron.bsky.social/post/3n3zeqdjdqk2o",
+   "source": "Jacob Aron",
+   "source_url": "https://bsky.app/profile/jjaron.bsky.social",
+   "lang": "en",
+   "section": "@jjaron.bsky.social",
+   "published": "2026-12-06T17:45:25+00:00",
+   "summary": "What I don't understand is these people never imagine a world in which *everyone* has this, which just causes the entire thing to break down",
+   "authors": [
+    "@jjaron.bsky.social"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "",
+   "linked_title": "",
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "buzz": 7.0
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "94e5ac3e4e07d724",
+   "kind": "social",
+   "title": "Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical…",
+   "url": "https://bsky.app/profile/andrewgregory.com/post/3n42qzkmrwc23",
+   "source": "Andrew Gregory",
+   "source_url": "https://bsky.app/profile/andrewgregory.com",
+   "lang": "en",
+   "section": "@andrewgregory.com",
+   "published": "2026-12-07T06:57:59+00:00",
+   "summary": "Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian analysis reveals more than 100,000 patients are being left in overflow areas every month.",
+   "authors": [
+    "@andrewgregory.com"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis?CMP=Share_iOSApp_Other",
+   "linked_title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+   "metrics": {
+    "likes": 1,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "buzz": 6.0
+   },
+   "first_seen": "2026-12-07"
+  }
+ ],
+ "errors": [
+  "Codon: no RSS/Atom feed found (the site may not offer one); if you know its feed address, add it as 'feed'",
+  "Mosaic: no RSS/Atom feed found (the site may not offer one); if you know its feed address, add it as 'feed'",
+  "Les Défis du CEA (revue): no RSS/Atom feed found (the site may not offer one); if you know its feed address, add it as 'feed'",
+  "CEA – Actualités: no RSS/Atom feed found (the site may not offer one); if you know its feed address, add it as 'feed'"
+ ],
+ "run": {
+  "last_run": "2026-12-07T08:09:52+00:00",
+  "new_items": 43,
+  "bluesky_search": true
+ }
+}
