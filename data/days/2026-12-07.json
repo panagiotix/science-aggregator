@@ -1925,18 +1925,24 @@
    "dois": [],
    "metrics": {
     "researcher_shares": 0,
-    "outlets": 1,
+    "outlets": 2,
     "hn_points": 0,
     "hn_comments": 0,
     "bsky_posts": 1,
     "bsky_likes": 0,
     "bsky_reposts": 0,
     "checked": "2026-12-07T15:18:00+00:00",
-    "buzz": 8.0
+    "buzz": 30.7
    },
    "first_seen": "2026-12-07",
    "story": "2da5db60c160c526",
-   "also": []
+   "also": [
+    {
+     "source": "Nautilus",
+     "title": "Physicist “Squeeze” Largest Object Yet Into a Quantum State",
+     "url": "https://nautil.us/physicist-squeeze-largest-object-yet-into-a-quantum-state-1287475/"
+    }
+   ]
   },
   {
    "id": "27c003f99b7958bb",

@@ -773,18 +773,39 @@
    "dois": [],
    "metrics": {
     "researcher_shares": 0,
-    "outlets": 1,
+    "outlets": 5,
     "hn_points": 0,
     "hn_comments": 0,
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
     "checked": "2026-12-08T15:31:17+00:00",
-    "buzz": 0.0
+    "buzz": 85.4
    },
    "first_seen": "2026-12-08",
-   "story": "6bd846252df063ea",
-   "also": []
+   "story": "c94b8a4da8491bb1",
+   "also": [
+    {
+     "source": "Nautilus",
+     "title": "The First Images from the Nancy Grace Roman Space Telescope Have Arrived, and They’re Incredible",
+     "url": "https://nautil.us/the-first-images-from-the-nancy-grace-roman-space-telescope-have-arrived-and-theyre-incredible-1287464/"
+    },
+    {
+     "source": "Futurism",
+     "title": "NASA Releases Releases Stunning First-Ever Images From Nancy Grace Roman Space Telescope",
+     "url": "https://futurism.com/space/nasa-releases-stunning-first-ever-images-nancy-grace-roman-space-telescope"
+    },
+    {
+     "source": "Science Times",
+     "title": "NASA Reveals First Images From Nancy Grace Roman Space Telescope, Offering New Views of the Universe",
+     "url": "https://www.sciencetimes.com/articles/63018/20261208/nasa-reveals-first-images-nancy-grace-roman-space-telescope-offering-new-views-universe.htm"
+    },
+    {
+     "source": "Science News",
+     "title": "See the first images from NASA’s Roman space telescope",
+     "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope"
+    }
+   ]
   },
   {
    "id": "661523a1192182ac",
@@ -1005,18 +1026,39 @@
    "dois": [],
    "metrics": {
     "researcher_shares": 0,
-    "outlets": 1,
+    "outlets": 5,
     "hn_points": 0,
     "hn_comments": 0,
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
     "checked": "2026-12-08T15:31:23+00:00",
-    "buzz": 0.0
+    "buzz": 85.4
    },
    "first_seen": "2026-12-08",
    "story": "c94b8a4da8491bb1",
-   "also": []
+   "also": [
+    {
+     "source": "Nautilus",
+     "title": "The First Images from the Nancy Grace Roman Space Telescope Have Arrived, and They’re Incredible",
+     "url": "https://nautil.us/the-first-images-from-the-nancy-grace-roman-space-telescope-have-arrived-and-theyre-incredible-1287464/"
+    },
+    {
+     "source": "Futurism",
+     "title": "NASA Releases Releases Stunning First-Ever Images From Nancy Grace Roman Space Telescope",
+     "url": "https://futurism.com/space/nasa-releases-stunning-first-ever-images-nancy-grace-roman-space-telescope"
+    },
+    {
+     "source": "Popular Science",
+     "title": "Innovation of the Year 2026: The Nancy Grace Roman Space Telescope",
+     "url": "https://www.popsci.com/science/innovation-of-the-year-2026-nancy-grace-roman-space-telescope/"
+    },
+    {
+     "source": "Science Times",
+     "title": "NASA Reveals First Images From Nancy Grace Roman Space Telescope, Offering New Views of the Universe",
+     "url": "https://www.sciencetimes.com/articles/63018/20261208/nasa-reveals-first-images-nancy-grace-roman-space-telescope-offering-new-views-universe.htm"
+    }
+   ]
   },
   {
    "id": "52dce2b727fda434",
