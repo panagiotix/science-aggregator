@@ -23,13 +23,14 @@
    "metrics": {
     "researcher_shares": 0,
     "outlets": 1,
-    "hn_points": 0,
+    "hn_points": 3,
     "hn_comments": 0,
-    "bsky_posts": 0,
-    "bsky_likes": 0,
+    "bsky_posts": 3,
+    "bsky_likes": 2,
     "bsky_reposts": 0,
-    "checked": "2026-12-09T17:57:19+00:00",
-    "buzz": 0.0
+    "checked": "2026-12-10T19:42:56+00:00",
+    "buzz": 24.8,
+    "hn_url": "https://news.ycombinator.com/item?id=50831016"
    },
    "first_seen": "2026-12-09",
    "story": "0776283014fad136",
@@ -62,7 +63,7 @@
     "bsky_posts": 2,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-09T17:57:19+00:00",
+    "checked": "2026-12-10T19:42:56+00:00",
     "buzz": 12.7
    },
    "first_seen": "2026-12-09",
@@ -93,11 +94,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 0,
+    "bsky_posts": 1,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-09T17:57:20+00:00",
-    "buzz": 0.0
+    "checked": "2026-12-10T19:42:57+00:00",
+    "buzz": 8.0
    },
    "first_seen": "2026-12-09",
    "story": "f80171e19b405e97",
