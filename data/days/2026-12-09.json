@@ -2636,7 +2636,7 @@
    ],
    "metrics": {
     "researcher_shares": 0,
-    "outlets": 1,
+    "outlets": 2,
     "hn_points": 2,
     "hn_comments": 0,
     "hn_url": "https://news.ycombinator.com/item?id=50820171",
@@ -2644,11 +2644,17 @@
     "bsky_likes": 6,
     "bsky_reposts": 7,
     "checked": "2026-12-09T17:58:15+00:00",
-    "buzz": 43.3
+    "buzz": 74.0
    },
    "first_seen": "2026-12-09",
    "story": "74fadc0bd241aeaf",
-   "also": [],
+   "also": [
+    {
+     "source": "Futurism",
+     "title": "Data Centers Are So Bad for the Environment You Can See Their Pollution From Orbit",
+     "url": "https://futurism.com/science-energy/data-centers-air-pollution-satellite-orbit-mit"
+    }
+   ],
    "doi_info": {
     "doi": "10.1073/pnas.2629795123",
     "title": "Quantifying AI data center nitrogen oxide (NO x ) emissions from space",
