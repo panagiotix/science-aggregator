@@ -28,7 +28,7 @@
     "bsky_posts": 2,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:35+00:00",
+    "checked": "2026-12-14T20:53:11+00:00",
     "buzz": 12.7
    },
    "first_seen": "2026-12-12",
@@ -64,7 +64,7 @@
     "bsky_posts": 2,
     "bsky_likes": 1,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:36+00:00",
+    "checked": "2026-12-14T20:53:12+00:00",
     "buzz": 15.7
    },
    "first_seen": "2026-12-12",
@@ -95,11 +95,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 2,
-    "bsky_likes": 0,
+    "bsky_posts": 3,
+    "bsky_likes": 3,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:37+00:00",
-    "buzz": 12.7
+    "checked": "2026-12-14T20:53:13+00:00",
+    "buzz": 22.0
    },
    "first_seen": "2026-12-12",
    "story": "6be1139674e86748",
@@ -132,7 +132,7 @@
     "bsky_posts": 3,
     "bsky_likes": 2,
     "bsky_reposts": 2,
-    "checked": "2026-12-13T19:05:38+00:00",
+    "checked": "2026-12-14T20:53:14+00:00",
     "buzz": 23.0
    },
    "first_seen": "2026-12-12",
@@ -166,11 +166,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 1,
+    "bsky_posts": 3,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:39+00:00",
-    "buzz": 8.0
+    "checked": "2026-12-14T20:53:15+00:00",
+    "buzz": 16.0
    },
    "first_seen": "2026-12-12",
    "story": "bbe9a5d1b3c94f86",
@@ -203,11 +203,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 3,
+    "bsky_posts": 5,
     "bsky_likes": 5,
-    "bsky_reposts": 4,
-    "checked": "2026-12-13T19:05:40+00:00",
-    "buzz": 26.0
+    "bsky_reposts": 6,
+    "checked": "2026-12-14T20:53:15+00:00",
+    "buzz": 31.4
    },
    "first_seen": "2026-12-12",
    "story": "c337e972fcb28394",
@@ -245,7 +245,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:41+00:00",
+    "checked": "2026-12-14T20:53:16+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -280,11 +280,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 29,
-    "bsky_likes": 93,
-    "bsky_reposts": 37,
-    "checked": "2026-12-13T19:05:41+00:00",
-    "buzz": 60.4
+    "bsky_posts": 45,
+    "bsky_likes": 224,
+    "bsky_reposts": 65,
+    "checked": "2026-12-14T20:53:17+00:00",
+    "buzz": 68.7
    },
    "first_seen": "2026-12-12",
    "story": "8cef2183894aad23",
@@ -316,11 +316,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 5,
-    "bsky_likes": 10,
-    "bsky_reposts": 2,
-    "checked": "2026-12-13T19:05:42+00:00",
-    "buzz": 31.8
+    "bsky_posts": 6,
+    "bsky_likes": 14,
+    "bsky_reposts": 3,
+    "checked": "2026-12-14T20:53:18+00:00",
+    "buzz": 35.0
    },
    "first_seen": "2026-12-12",
    "story": "123d79ac74b782a9",
@@ -353,11 +353,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 3,
+    "bsky_posts": 4,
     "bsky_likes": 8,
     "bsky_reposts": 4,
-    "checked": "2026-12-13T19:05:43+00:00",
-    "buzz": 27.1
+    "checked": "2026-12-14T20:53:19+00:00",
+    "buzz": 29.7
    },
    "first_seen": "2026-12-12",
    "story": "56fc7819c4866ad6",
@@ -390,7 +390,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:44+00:00",
+    "checked": "2026-12-14T20:53:20+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -423,11 +423,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 9,
-    "bsky_likes": 48,
-    "bsky_reposts": 22,
-    "checked": "2026-12-13T19:05:45+00:00",
-    "buzz": 45.0
+    "bsky_posts": 10,
+    "bsky_likes": 52,
+    "bsky_reposts": 25,
+    "checked": "2026-12-14T20:53:21+00:00",
+    "buzz": 46.5
    },
    "first_seen": "2026-12-12",
    "story": "52248e61e65b7503",
@@ -459,11 +459,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 1,
-    "bsky_likes": 0,
+    "bsky_posts": 2,
+    "bsky_likes": 4,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:46+00:00",
-    "buzz": 8.0
+    "checked": "2026-12-14T20:53:22+00:00",
+    "buzz": 19.6
    },
    "first_seen": "2026-12-12",
    "story": "38d7151f90b3d1aa",
@@ -499,11 +499,11 @@
     "outlets": 2,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 18,
-    "bsky_likes": 26,
-    "bsky_reposts": 10,
-    "checked": "2026-12-13T19:05:47+00:00",
-    "buzz": 74.4
+    "bsky_posts": 20,
+    "bsky_likes": 27,
+    "bsky_reposts": 12,
+    "checked": "2026-12-14T20:53:23+00:00",
+    "buzz": 75.4
    },
    "first_seen": "2026-12-12",
    "story": "74fadc0bd241aeaf",
@@ -547,11 +547,11 @@
     "outlets": 1,
     "hn_points": 6,
     "hn_comments": 2,
-    "bsky_posts": 50,
-    "bsky_likes": 1030,
-    "bsky_reposts": 220,
-    "checked": "2026-12-13T19:05:48+00:00",
-    "buzz": 82.6,
+    "bsky_posts": 55,
+    "bsky_likes": 1053,
+    "bsky_reposts": 223,
+    "checked": "2026-12-14T20:53:24+00:00",
+    "buzz": 83.8,
     "hn_url": "https://news.ycombinator.com/item?id=50868988"
    },
    "first_seen": "2026-12-12",
@@ -590,7 +590,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:49+00:00",
+    "checked": "2026-12-14T20:53:25+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -628,7 +628,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:49+00:00",
+    "checked": "2026-12-14T20:53:25+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -663,7 +663,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:50+00:00",
+    "checked": "2026-12-14T20:53:27+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -700,7 +700,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:51+00:00",
+    "checked": "2026-12-14T20:53:28+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -730,7 +730,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:52+00:00",
+    "checked": "2026-12-14T20:53:28+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -760,7 +760,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:53+00:00",
+    "checked": "2026-12-14T20:53:29+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -790,7 +790,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:54+00:00",
+    "checked": "2026-12-14T20:53:30+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -820,7 +820,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:55+00:00",
+    "checked": "2026-12-14T20:53:31+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -850,7 +850,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:56+00:00",
+    "checked": "2026-12-14T20:53:32+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -891,7 +891,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:56+00:00",
+    "checked": "2026-12-14T20:53:33+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -927,7 +927,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:57+00:00",
+    "checked": "2026-12-14T20:53:34+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -967,7 +967,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:58+00:00",
+    "checked": "2026-12-14T20:53:34+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -1008,7 +1008,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:05:59+00:00",
+    "checked": "2026-12-14T20:53:35+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -1043,7 +1043,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:06:00+00:00",
+    "checked": "2026-12-14T20:53:36+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -1079,7 +1079,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:06:01+00:00",
+    "checked": "2026-12-14T20:53:37+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
@@ -1114,7 +1114,7 @@
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-13T19:06:01+00:00",
+    "checked": "2026-12-14T20:53:38+00:00",
     "buzz": 0.0
    },
    "first_seen": "2026-12-12",
