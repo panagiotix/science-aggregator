@@ -28,7 +28,7 @@
     "bsky_posts": 1,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-17T11:01:53+00:00",
+    "checked": "2026-12-18T10:37:03+00:00",
     "buzz": 8.0
    },
    "first_seen": "2026-12-17",
@@ -59,11 +59,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 2,
-    "bsky_likes": 0,
-    "bsky_reposts": 0,
-    "checked": "2026-12-17T11:01:56+00:00",
-    "buzz": 12.7
+    "bsky_posts": 3,
+    "bsky_likes": 11,
+    "bsky_reposts": 6,
+    "checked": "2026-12-18T10:37:04+00:00",
+    "buzz": 28.5
    },
    "first_seen": "2026-12-17",
    "story": "e997eaf5dd40fb5a",
@@ -96,7 +96,7 @@
     "bsky_posts": 1,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-17T11:01:58+00:00",
+    "checked": "2026-12-18T10:37:05+00:00",
     "buzz": 8.0
    },
    "first_seen": "2026-12-17",
@@ -130,7 +130,7 @@
     "bsky_posts": 1,
     "bsky_likes": 0,
     "bsky_reposts": 0,
-    "checked": "2026-12-17T11:01:59+00:00",
+    "checked": "2026-12-18T10:37:06+00:00",
     "buzz": 8.0
    },
    "first_seen": "2026-12-17",
@@ -162,10 +162,10 @@
     "hn_points": 0,
     "hn_comments": 0,
     "bsky_posts": 1,
-    "bsky_likes": 20,
+    "bsky_likes": 21,
     "bsky_reposts": 5,
-    "checked": "2026-12-17T11:02:01+00:00",
-    "buzz": 22.1
+    "checked": "2026-12-18T10:37:07+00:00",
+    "buzz": 22.3
    },
    "first_seen": "2026-12-17",
    "story": "96fabbc5387ec145",
@@ -199,7 +199,7 @@
     "bsky_posts": 5,
     "bsky_likes": 0,
     "bsky_reposts": 1,
-    "checked": "2026-12-17T11:02:06+00:00",
+    "checked": "2026-12-18T10:37:08+00:00",
     "buzz": 23.7
    },
    "first_seen": "2026-12-17",
@@ -232,11 +232,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 2,
-    "bsky_likes": 1,
-    "bsky_reposts": 0,
-    "checked": "2026-12-17T11:02:07+00:00",
-    "buzz": 15.7
+    "bsky_posts": 4,
+    "bsky_likes": 2,
+    "bsky_reposts": 1,
+    "checked": "2026-12-18T10:37:09+00:00",
+    "buzz": 24.6
    },
    "first_seen": "2026-12-17",
    "story": "8273b26fe2c91000",
@@ -269,11 +269,11 @@
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
-    "bsky_posts": 2,
-    "bsky_likes": 0,
-    "bsky_reposts": 0,
-    "checked": "2026-12-17T11:02:08+00:00",
-    "buzz": 12.7
+    "bsky_posts": 5,
+    "bsky_likes": 11,
+    "bsky_reposts": 5,
+    "checked": "2026-12-18T10:37:10+00:00",
+    "buzz": 32.9
    },
    "first_seen": "2026-12-17",
    "story": "05ac779a089217ce",
@@ -308,7 +308,7 @@
     "bsky_posts": 3,
     "bsky_likes": 4,
     "bsky_reposts": 1,
-    "checked": "2026-12-17T11:02:09+00:00",
+    "checked": "2026-12-18T10:37:11+00:00",
     "buzz": 23.8
    },
    "first_seen": "2026-12-17",
