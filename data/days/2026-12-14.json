@@ -1758,7 +1758,7 @@
    "image": "",
    "dois": [],
    "metrics": {
-    "researcher_shares": 0,
+    "researcher_shares": 1,
     "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
@@ -1766,7 +1766,7 @@
     "bsky_likes": 0,
     "bsky_reposts": 0,
     "checked": "2026-12-14T20:52:10+00:00",
-    "buzz": 0.0
+    "buzz": 6.0
    },
    "first_seen": "2026-12-14",
    "story": "f0110b1ea5f15e01",
