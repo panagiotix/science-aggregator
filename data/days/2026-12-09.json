@@ -125,24 +125,18 @@
    "dois": [],
    "metrics": {
     "researcher_shares": 0,
-    "outlets": 2,
+    "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
     "bsky_posts": 1,
     "bsky_likes": 1,
     "bsky_reposts": 0,
     "checked": "2026-12-09T17:57:21+00:00",
-    "buzz": 30.7
+    "buzz": 11.0
    },
    "first_seen": "2026-12-09",
-   "story": "2da5db60c160c526",
-   "also": [
-    {
-     "source": "MIT News",
-     "title": "Physicists “squeeze” the largest object yet into a quantum state",
-     "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
-    }
-   ]
+   "story": "fb43fffd4a658c86",
+   "also": []
   },
   {
    "id": "ec0f0c232d60c2f8",
