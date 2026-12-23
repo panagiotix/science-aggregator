@@ -263,17 +263,17 @@
    "dois": [],
    "metrics": {
     "researcher_shares": 0,
-    "outlets": 5,
+    "outlets": 4,
     "hn_points": 0,
     "hn_comments": 0,
     "bsky_posts": 2,
     "bsky_likes": 0,
     "bsky_reposts": 0,
     "checked": "2026-12-09T17:57:24+00:00",
-    "buzz": 85.4
+    "buzz": 70.4
    },
    "first_seen": "2026-12-09",
-   "story": "c94b8a4da8491bb1",
+   "story": "e50f263188973213",
    "also": [
     {
      "source": "Futurism",
@@ -289,11 +289,6 @@
      "source": "Science Times",
      "title": "NASA Reveals First Images From Nancy Grace Roman Space Telescope, Offering New Views of the Universe",
      "url": "https://www.sciencetimes.com/articles/63018/20261208/nasa-reveals-first-images-nancy-grace-roman-space-telescope-offering-new-views-universe.htm"
-    },
-    {
-     "source": "Science News",
-     "title": "See the first images from NASA’s Roman space telescope",
-     "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope"
     }
    ]
   },
@@ -713,17 +708,17 @@
    "dois": [],
    "metrics": {
     "researcher_shares": 0,
-    "outlets": 5,
+    "outlets": 4,
     "hn_points": 0,
     "hn_comments": 0,
     "bsky_posts": 3,
     "bsky_likes": 2,
     "bsky_reposts": 0,
     "checked": "2026-12-09T17:57:34+00:00",
-    "buzz": 85.4
+    "buzz": 70.4
    },
    "first_seen": "2026-12-09",
-   "story": "c94b8a4da8491bb1",
+   "story": "e50f263188973213",
    "also": [
     {
      "source": "Nautilus",
@@ -739,11 +734,6 @@
      "source": "Science Times",
      "title": "NASA Reveals First Images From Nancy Grace Roman Space Telescope, Offering New Views of the Universe",
      "url": "https://www.sciencetimes.com/articles/63018/20261208/nasa-reveals-first-images-nancy-grace-roman-space-telescope-offering-new-views-universe.htm"
-    },
-    {
-     "source": "Science News",
-     "title": "See the first images from NASA’s Roman space telescope",
-     "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope"
     }
    ]
   },
@@ -893,17 +883,17 @@
    "dois": [],
    "metrics": {
     "researcher_shares": 0,
-    "outlets": 5,
+    "outlets": 4,
     "hn_points": 0,
     "hn_comments": 0,
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
     "checked": "2026-12-09T17:57:37+00:00",
-    "buzz": 85.4
+    "buzz": 70.4
    },
    "first_seen": "2026-12-09",
-   "story": "c94b8a4da8491bb1",
+   "story": "e50f263188973213",
    "also": [
     {
      "source": "Nautilus",
@@ -919,11 +909,6 @@
      "source": "Science Times",
      "title": "NASA Reveals First Images From Nancy Grace Roman Space Telescope, Offering New Views of the Universe",
      "url": "https://www.sciencetimes.com/articles/63018/20261208/nasa-reveals-first-images-nancy-grace-roman-space-telescope-offering-new-views-universe.htm"
-    },
-    {
-     "source": "Science News",
-     "title": "See the first images from NASA’s Roman space telescope",
-     "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope"
     }
    ]
   },
@@ -1677,17 +1662,17 @@
    "dois": [],
    "metrics": {
     "researcher_shares": 0,
-    "outlets": 5,
+    "outlets": 4,
     "hn_points": 0,
     "hn_comments": 0,
     "bsky_posts": 0,
     "bsky_likes": 0,
     "bsky_reposts": 0,
     "checked": "2026-12-09T17:57:53+00:00",
-    "buzz": 85.4
+    "buzz": 70.4
    },
    "first_seen": "2026-12-09",
-   "story": "c94b8a4da8491bb1",
+   "story": "e50f263188973213",
    "also": [
     {
      "source": "Nautilus",
@@ -1703,11 +1688,6 @@
      "source": "Popular Science",
      "title": "Innovation of the Year 2026: The Nancy Grace Roman Space Telescope",
      "url": "https://www.popsci.com/science/innovation-of-the-year-2026-nancy-grace-roman-space-telescope/"
-    },
-    {
-     "source": "Science News",
-     "title": "See the first images from NASA’s Roman space telescope",
-     "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope"
     }
    ]
   },
