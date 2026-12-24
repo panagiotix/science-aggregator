@@ -496,24 +496,18 @@
    ],
    "metrics": {
     "researcher_shares": 0,
-    "outlets": 2,
+    "outlets": 1,
     "hn_points": 0,
     "hn_comments": 0,
     "bsky_posts": 20,
     "bsky_likes": 27,
     "bsky_reposts": 12,
     "checked": "2026-12-14T20:53:23+00:00",
-    "buzz": 75.4
+    "buzz": 51.1
    },
    "first_seen": "2026-12-12",
-   "story": "74fadc0bd241aeaf",
-   "also": [
-    {
-     "source": "MIT News",
-     "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-     "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
-    }
-   ],
+   "story": "7145385bdbf941e9",
+   "also": [],
    "doi_info": {
     "doi": "10.1073/pnas.2629795123",
     "title": "Quantifying AI data center nitrogen oxide (NO x ) emissions from space",
