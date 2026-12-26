@@ -1,0 +1,2502 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "id": "958f4c57caa5f225",
+   "kind": "news",
+   "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
+   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912/",
+   "source": "Nautilus",
+   "source_url": "https://nautil.us/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T17:00:00+00:00",
+   "summary": "Needless to say, moving a 6,000 metric ton structure isn’t quick or easy The post Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn appeared first on Nautilus .",
+   "authors": [
+    "David Nield"
+   ],
+   "tags": [
+    "Astronomy"
+   ],
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-dome.jpg?w=564",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 131,
+    "hn_comments": 62,
+    "hn_url": "https://news.ycombinator.com/item?id=51051998",
+    "bsky_posts": 10,
+    "bsky_likes": 1,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:58:50+00:00",
+    "buzz": 45.9
+   },
+   "first_seen": "2026-12-26",
+   "story": "958f4c57caa5f225",
+   "also": []
+  },
+  {
+   "id": "2dfa34b8e27c0687",
+   "kind": "news",
+   "title": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera",
+   "url": "https://nautil.us/the-ultra-rare-all-white-giant-panda-has-finally-been-captured-on-camera-1287922/",
+   "source": "Nautilus",
+   "source_url": "https://nautil.us/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T15:00:00+00:00",
+   "summary": "A success story for conservationists The post The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera appeared first on Nautilus .",
+   "authors": [
+    "David Nield"
+   ],
+   "tags": [
+    "Zoology"
+   ],
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/white_panda_header.jpeg?w=564",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 2,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:58:51+00:00",
+    "buzz": 12.7
+   },
+   "first_seen": "2026-12-26",
+   "story": "2dfa34b8e27c0687",
+   "also": []
+  },
+  {
+   "id": "ad6d62f0da8b5503",
+   "kind": "news",
+   "title": "Watch the Drift of the Sun’s Arc Over a Full Year",
+   "url": "https://nautil.us/watch-the-drift-of-the-suns-arc-over-a-full-year-1287917/",
+   "source": "Nautilus",
+   "source_url": "https://nautil.us/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T13:00:00+00:00",
+   "summary": "The flow of the seasons The post Watch the Drift of the Sun’s Arc Over a Full Year appeared first on Nautilus .",
+   "authors": [
+    "David Nield"
+   ],
+   "tags": [
+    "Arts"
+   ],
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/sun_arc_header.jpeg?w=564",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 2,
+    "bsky_likes": 1,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:58:52+00:00",
+    "buzz": 15.7
+   },
+   "first_seen": "2026-12-26",
+   "story": "ad6d62f0da8b5503",
+   "also": []
+  },
+  {
+   "id": "f29b287b736b3110",
+   "kind": "news",
+   "title": "Kalshi’s Response to a Bloomberg Investigation Has Blown Up in Its Face Spectacularly",
+   "url": "https://futurism.com/future-society/kalshi-response-bloomberg-investigation",
+   "source": "Futurism",
+   "source_url": "https://futurism.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T13:01:00+00:00",
+   "summary": "Losing big in the PR sweepstakes. The post Kalshi’s Response to a Bloomberg Investigation Has Blown Up in Its Face Spectacularly appeared first on Futurism .",
+   "authors": [
+    "Frank Landymore"
+   ],
+   "tags": [
+    "Future Society",
+    "Finance"
+   ],
+   "image": "https://futurism.com/wp-content/uploads/2026/12/kalshi-bloomberg-blown-up.jpg?quality=85&w=2048",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 4,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:58:53+00:00",
+    "buzz": 18.6
+   },
+   "first_seen": "2026-12-26",
+   "story": "f29b287b736b3110",
+   "also": []
+  },
+  {
+   "id": "314db74213f11882",
+   "kind": "news",
+   "title": "Netflix Quietly Scrubs Widely Mocked AI Scene From Its New David Fincher Film",
+   "url": "https://futurism.com/future-society/netflix-cleans-mocked-ai-scence-david-fincher",
+   "source": "Futurism",
+   "source_url": "https://futurism.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T12:01:00+00:00",
+   "summary": "The further misadventures of \"The Further Mis-Adventures of Cliff Booth.\" The post Netflix Quietly Scrubs Widely Mocked AI Scene From Its New David Fincher Film appeared first on Futurism .",
+   "authors": [
+    "Frank Landymore"
+   ],
+   "tags": [
+    "Future Society",
+    "Art",
+    "Artificial Intelligence"
+   ],
+   "image": "https://futurism.com/wp-content/uploads/2026/12/netflix-quietly-scrubs-ai-scene-david-fincher.jpg?quality=85&w=2048",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 3,
+    "bsky_likes": 2,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:58:53+00:00",
+    "buzz": 20.8
+   },
+   "first_seen": "2026-12-26",
+   "story": "314db74213f11882",
+   "also": []
+  },
+  {
+   "id": "3964e38f60e9f494",
+   "kind": "news",
+   "title": "The 5 best parenting product innovations of 2026",
+   "url": "https://www.popsci.com/gear/best-parenting-product-innovations-2026/",
+   "source": "Popular Science",
+   "source_url": "https://www.popsci.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T19:43:18+00:00",
+   "summary": "From life-saving designs to tweaked everyday conveniences. The post The 5 best parenting product innovations of 2026 appeared first on Popular Science .",
+   "authors": [
+    "Rachel Feltman"
+   ],
+   "tags": [
+    "Gear"
+   ],
+   "image": "https://www.popsci.com/wp-content/uploads/2026/12/best-parenting-products-2026.jpg?quality=85",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:58:55+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "3964e38f60e9f494",
+   "also": []
+  },
+  {
+   "id": "009fd285d0cd687b",
+   "kind": "news",
+   "title": "Shadow’s new bald eagle mate finally gets a name",
+   "url": "https://www.popsci.com/environment/cleo-shadow-new-bald-eagle-mate/",
+   "source": "Popular Science",
+   "source_url": "https://www.popsci.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T18:13:46+00:00",
+   "summary": "After being called \"Big Beautiful Visitor\" and \"Mystery Female,\" Shadow's new friend has a name. Say hello to Cleo. The post Shadow’s new bald eagle mate finally gets a name appeared first on Popular Science .",
+   "authors": [
+    "Popular Science Team"
+   ],
+   "tags": [
+    "Environment",
+    "Animals",
+    "Birds",
+    "Wildlife"
+   ],
+   "image": "https://www.popsci.com/wp-content/uploads/2026/12/shadow-cleo-bald-eagle.png?quality=85",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:58:55+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "009fd285d0cd687b",
+   "also": []
+  },
+  {
+   "id": "39d2f4c2d0fd44fe",
+   "kind": "news",
+   "title": "December 25 is the second rarest birthday",
+   "url": "https://www.popsci.com/science/second-rarest-birthday-december-25-christmas/",
+   "source": "Popular Science",
+   "source_url": "https://www.popsci.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T14:10:00+00:00",
+   "summary": "There are roughly 40 percent fewer births on Christmas than on an average day. The post December 25 is the second rarest birthday appeared first on Popular Science .",
+   "authors": [
+    "Laura Baisas"
+   ],
+   "tags": [
+    "Science",
+    "Biology",
+    "Health"
+   ],
+   "image": "https://www.popsci.com/wp-content/uploads/2026/12/dec-25-birthday-lead.png?quality=85",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:58:57+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "39d2f4c2d0fd44fe",
+   "also": []
+  },
+  {
+   "id": "23da53f535b8e2a7",
+   "kind": "news",
+   "title": "5 incredible engineering feats of 2026",
+   "url": "https://www.popsci.com/technology/incredible-engineering-feats-of-2026/",
+   "source": "Popular Science",
+   "source_url": "https://www.popsci.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T13:00:00+00:00",
+   "summary": "From a roller coaster to a bioengineering innovation. The post 5 incredible engineering feats of 2026 appeared first on Popular Science .",
+   "authors": [
+    "Andrew Rosenblum"
+   ],
+   "tags": [
+    "Technology",
+    "Engineering"
+   ],
+   "image": "https://www.popsci.com/wp-content/uploads/2026/12/engineering-innovations-2026.jpg?quality=85",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:58:57+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "23da53f535b8e2a7",
+   "also": []
+  },
+  {
+   "id": "1a6024dbab1a9475",
+   "kind": "news",
+   "title": "How Giant Dinosaurs Kept Their Eggs Warm While Nesting in Cold Climates",
+   "url": "https://www.sciencetimes.com/articles/63101/20261225/how-giant-dinosaurs-kept-their-eggs-warm-while-nesting-cold-climates.htm",
+   "source": "Science Times",
+   "source_url": "https://www.sciencetimes.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T17:02:23+00:00",
+   "summary": "Patagonian eggshells reveal how giant dinosaurs may have incubated eggs in cold climates using buried nests warmed by decaying organic matter.",
+   "authors": [
+    "Glanze Patrick"
+   ],
+   "tags": [
+    "ENVIRONMENT & CLIMATE"
+   ],
+   "image": "https://d.sciencetimes.com/en/full/1728700/baby-dinosaurs.jpg",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:58:59+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "1a6024dbab1a9475",
+   "also": []
+  },
+  {
+   "id": "0ca0fc7ffde7e123",
+   "kind": "news",
+   "title": "Why Artificial Intelligence Still Struggles to Understand Some Southeast Asian Languages",
+   "url": "https://www.sciencetimes.com/articles/63100/20261225/why-artificial-intelligence-still-struggles-understand-some-southeast-asian-languages.htm",
+   "source": "Science Times",
+   "source_url": "https://www.sciencetimes.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T16:04:53+00:00",
+   "summary": "Multilingual AI has improved, but performance remains uneven across Southeast Asian languages. Learn what the DeepSEA benchmark reveals about language gaps and model development.",
+   "authors": [
+    "Glanze Patrick"
+   ],
+   "tags": [
+    "TECH & INNOVATION"
+   ],
+   "image": "https://d.sciencetimes.com/en/full/1728699/typewriter-artificial-intelligence-text-paper.jpg",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:00+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "0ca0fc7ffde7e123",
+   "also": []
+  },
+  {
+   "id": "8c7182a64f11929c",
+   "kind": "news",
+   "title": "Why a Strong El Niño Does Not Guarantee a Wet or Dry Winter in Every Region",
+   "url": "https://www.sciencetimes.com/articles/63099/20261225/why-strong-el-nino-does-not-guarantee-wet-dry-winter-every-region.htm",
+   "source": "Science Times",
+   "source_url": "https://www.sciencetimes.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T15:04:21+00:00",
+   "summary": "A strong El Niño can shift winter rainfall patterns, but regional differences and daily storms matter. Learn how seasonal forecasts handle the uncertainty.",
+   "authors": [
+    "Glanze Patrick"
+   ],
+   "tags": [
+    "ENVIRONMENT & CLIMATE"
+   ],
+   "image": "https://d.sciencetimes.com/en/full/1728698/heavy-rain-water.jpg",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:01+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "8c7182a64f11929c",
+   "also": []
+  },
+  {
+   "id": "4c086375ae5b4d83",
+   "kind": "news",
+   "title": "Why Can Blood Pressure Readings Differ at Home and at the Doctor's Office",
+   "url": "https://www.sciencetimes.com/articles/63098/20261225/why-can-blood-pressure-readings-differ-home-doctors-office.htm",
+   "source": "Science Times",
+   "source_url": "https://www.sciencetimes.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T14:05:27+00:00",
+   "summary": "Home and office blood pressure readings can differ. Learn about white-coat effect, masked hypertension, and home monitoring to understand your numbers clearly.",
+   "authors": [
+    "Glanze Patrick"
+   ],
+   "tags": [
+    "MEDICINE & HEALTH"
+   ],
+   "image": "https://d.sciencetimes.com/en/full/1728697/blood-pressure-monitor.jpg",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:02+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "4c086375ae5b4d83",
+   "also": []
+  },
+  {
+   "id": "1f77aa0dd5db6f9d",
+   "kind": "news",
+   "title": "How NASA's Roman Space Telescope Will Distinguish Rogue Planets From Those Orbiting Distant Stars",
+   "url": "https://www.sciencetimes.com/articles/63097/20261225/how-nasas-roman-space-telescope-will-distinguish-rogue-planets-those-orbiting-distant-stars.htm",
+   "source": "Science Times",
+   "source_url": "https://www.sciencetimes.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T13:03:22+00:00",
+   "summary": "NASA's Roman Space Telescope will use gravitational microlensing to search the Milky Way for rogue planets and distant worlds, expanding its exoplanet catalogs.",
+   "authors": [
+    "Glanze Patrick"
+   ],
+   "tags": [
+    "SPACE"
+   ],
+   "image": "https://d.sciencetimes.com/en/full/1728696/exoplanets.jpg",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:03+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "1f77aa0dd5db6f9d",
+   "also": []
+  },
+  {
+   "id": "7670c0587dea3631",
+   "kind": "news",
+   "title": "'Werwulf' Ending Explained: Does The Man Break The Curse?",
+   "url": "https://www.inverse.com/entertainment/werwulf-ending-explained-does-the-man-break-the-curse",
+   "source": "Inverse",
+   "source_url": "https://www.inverse.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T19:00:25+00:00",
+   "summary": "Aaron Taylor-Johnson breaks down the tragedy and mystery of Robert Eggers’ most brutal film.",
+   "authors": [
+    "Lyvie Scott"
+   ],
+   "tags": [
+    "Movies",
+    "Spoilers",
+    "Horror",
+    "History",
+    "Entertainment",
+    "Inverse Interview",
+    "homepage",
+    "hp-latest"
+   ],
+   "image": "https://imgix.bustle.com/uploads/image/2026/12/22/c680a1e2/4251_d050_01567_r.jpg?w=1200&fit=max",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:04+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "7670c0587dea3631",
+   "also": []
+  },
+  {
+   "id": "9ec3912bcb434b27",
+   "kind": "news",
+   "title": "'Yellowjackets' Just Revived A Secret Abandoned Episode",
+   "url": "https://www.inverse.com/entertainment/yellowjackets-season-4-episode-6-spoilers",
+   "source": "Inverse",
+   "source_url": "https://www.inverse.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T15:00:25+00:00",
+   "summary": "By flashing back to the past, Showtime's mystery box series is recycling an old technique.",
+   "authors": [
+    "Dais Johnston"
+   ],
+   "tags": [
+    "Spoilers",
+    "TV Shows",
+    "Showtime",
+    "Entertainment",
+    "Yellowjackets",
+    "homepage",
+    "hp-latest"
+   ],
+   "image": "https://imgix.bustle.com/uploads/image/2026/12/23/f29cbdea/yellowjackets-finale.jpg?w=1200&fit=max",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:05+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "9ec3912bcb434b27",
+   "also": []
+  },
+  {
+   "id": "bdb762c9dc5e9172",
+   "kind": "news",
+   "title": "20 Years Later, One Of The Best Dystopian Movies Ever Has Long Surpassed Its Source Material",
+   "url": "https://www.inverse.com/entertainment/children-of-men-20-year-anniversary",
+   "source": "Inverse",
+   "source_url": "https://www.inverse.com/",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25T13:30:25+00:00",
+   "summary": "Alfonso Cuarón’s 'Children of Men' is technically not a “good” adaptation. That’s what makes it a classic.",
+   "authors": [
+    "Robert Daniels"
+   ],
+   "tags": [
+    "Movies",
+    "Science Fiction",
+    "Entertainment",
+    "freelance",
+    "movie-tv-anniversary",
+    "inverse recommends movies",
+    "homepage",
+    "hp-latest"
+   ],
+   "image": "https://imgix.bustle.com/uploads/shutterstock/2026/12/18/588093d0/shutterstock-5884239g.jpg?w=1200&fit=max",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:06+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "bdb762c9dc5e9172",
+   "also": []
+  },
+  {
+   "id": "c071b8386439f163",
+   "kind": "news",
+   "title": "À partir de combien d’habitants les ressources de la Terre deviennent-elles insuffisantes ?",
+   "url": "https://www.sciencesetavenir.fr/nature-environnement/a-partir-de-combien-d-habitants-les-ressources-de-la-terre-deviennent-elles-insuffisantes_196303?xtor=RSS-15",
+   "source": "Sciences et Avenir",
+   "source_url": "https://www.sciencesetavenir.fr/",
+   "lang": "fr",
+   "section": "",
+   "published": "2026-12-26T09:00:00+00:00",
+   "summary": "Combien d’humains la Terre peut-elle accueillir durablement ? La réponse dépend autant des ressources disponibles que de nos modes de consommation.",
+   "authors": [
+    "Thaïs de Bastard"
+   ],
+   "tags": [
+    "Nature & environnement"
+   ],
+   "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff082a17f70-ar-1790861-tf-70236187-1-notext-jpg.jpg",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:06+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "c071b8386439f163",
+   "also": []
+  },
+  {
+   "id": "848823eb850fbc63",
+   "kind": "news",
+   "title": "Le cerveau s’éteint-il lorsqu’on ne pense à rien ?",
+   "url": "https://www.sciencesetavenir.fr/fondamental/le-cerveau-s-eteint-il-lorsqu-on-ne-pense-a-rien_197108?xtor=RSS-10",
+   "source": "Sciences et Avenir",
+   "source_url": "https://www.sciencesetavenir.fr/",
+   "lang": "fr",
+   "section": "",
+   "published": "2026-12-25T13:00:00+00:00",
+   "summary": "L’analyse de l’activité cérébrale montre que différents profils peuvent conduire à une même impression de vide mental.",
+   "authors": [
+    "Nicolas Gutierrez C."
+   ],
+   "tags": [
+    "Fondamental"
+   ],
+   "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/23/cover-r4x3w1200-6b2be20137d76-afp-20260128-rff201623s-v1-highres-maninlotuspositionsitsbeforeendlessspace.jpg",
+   "dois": [],
+   "metrics": {
+    "researcher_shares": 0,
+    "outlets": 1,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:07+00:00",
+    "buzz": 0.0
+   },
+   "first_seen": "2026-12-26",
+   "story": "848823eb850fbc63",
+   "also": []
+  },
+  {
+   "id": "088ce4a1b5a35f23",
+   "kind": "paper",
+   "title": "Atrial fibrillation in type 2 diabetes: An underrecognized endpoint in cardiovascular outcome trials",
+   "url": "https://doi.org/10.4330/wjc.127272",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-26",
+   "summary": "Type 2 diabetes mellitus (T2DM) and atrial fibrillation (AF) are increasingly prevalent conditions that frequently coexist. T2DM is an independent risk factor for incident AF and the combination carries a disproportionate burden of stroke, heart failure, and cardiovascular and all-cause mortality. Despite this, AF has not been a primary concern in the cardiovascular outcome trials (CVOTs) that define the modern evidence base for glucose-lowering therapy. In none of the twenty-seven trials reviewed was AF prespecified; it was captured as an adverse event or an exploratory signal. Across the…",
+   "authors": [
+    "Stylianos Fiflis",
+    "Georgios Aletras",
+    "Maria Bachlitzanaki",
+    "Emmanouil G Foukarakis"
+   ],
+   "tags": [
+    "Atrial Fibrillation Management and Outcomes",
+    "Medicine"
+   ],
+   "image": "",
+   "dois": [
+    "10.4330/wjc.127272"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:09+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "World Journal of Cardiology",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7238894470",
+    "n_authors": 4,
+    "greek_authors": [
+     "Georgios Aletras",
+     "Maria Bachlitzanaki",
+     "Emmanouil G Foukarakis"
+    ],
+    "greek_institutions": [
+     "The General Hospital of Heraklion \"Venizeleio-Pananio\""
+    ],
+    "greek_first": false,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=127272&filepath=8E31D0401EB18CD6271A9142AB7E05E3FDCB757607EDBB5A02FC3371D62B6CF3CFA368B9854492AF",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "2e509a16844692a5",
+   "kind": "paper",
+   "title": "Board gender diversity, risk culture, bank performance and risk-taking: evidence from European banks",
+   "url": "https://doi.org/10.1016/j.intfin.2026.102433",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "",
+   "authors": [
+    "Maria Psillaki",
+    "Christina Mavrakana",
+    "Maryam Hasannasab",
+    "Dimitris Margaritis"
+   ],
+   "tags": [
+    "Gender Diversity and Inequality",
+    "Social Sciences"
+   ],
+   "image": "",
+   "dois": [
+    "10.1016/j.intfin.2026.102433"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:09+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Journal of International Financial Markets Institutions and Money",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W4393192491",
+    "n_authors": 4,
+    "greek_authors": [
+     "Maria Psillaki",
+     "Christina Mavrakana"
+    ],
+    "greek_institutions": [
+     "University of Piraeus"
+    ],
+    "greek_first": true,
+    "greek_last": false,
+    "greek_corresponding": true,
+    "cited_by": 4,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.2139/ssrn.4767508",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "78e4753dbac1e4c6",
+   "kind": "paper",
+   "title": "Slow light-matter interactions in MXene-integrated photonic crystals in the telecommunications spectrum",
+   "url": "https://doi.org/10.1088/2631-7990/aed349",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "Two-dimensional (2D) MXenes exhibit exceptionally strong and ultrafast optical nonlinearities, yet their applicability in telecommunication photonics remains constrained by their intrinsically short light–matter interaction lengths. Here we demonstrate the first three-dimensional (3D) photonic crystals (PhCs) infiltrated with Mo 2 Ti 2 C 3 T x MXene nanosheets, enabling enhanced nonlinear optical interactions through selective reduction of the light group velocity within the telecommunication band. Highly ordered woodpile photonic crystals were fabricated by two-photon lithography and…",
+   "authors": [
+    "Michalis Stavrou",
+    "Nikolaos Matthaiakakis",
+    "Elmina Kambouraki",
+    "Benjamin Chacon",
+    "Justinas Čeponkus",
+    "Mangirdas Malinauskas",
+    "Saulius Juodkazis",
+    "Panagiotis A. Loukakos",
+    "et al."
+   ],
+   "tags": [
+    "Photonic Crystals and Applications",
+    "Physics and Astronomy"
+   ],
+   "image": "",
+   "dois": [
+    "10.1088/2631-7990/aed349"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:10+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "International Journal of Extreme Manufacturing",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7162038719",
+    "n_authors": 12,
+    "greek_authors": [
+     "Michalis Stavrou",
+     "Nikolaos Matthaiakakis",
+     "Elmina Kambouraki",
+     "Panagiotis A. Loukakos",
+     "David Gray",
+     "Odysseas Tsilipakos",
+     "Maria Farsari"
+    ],
+    "greek_institutions": [
+     "Foundation for Research and Technology Hellas",
+     "National Hellenic Research Foundation",
+     "FORTH Institute of Electronic Structure and Laser"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1088/2631-7990/aed349",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "e7ba3e89eb9cdb7d",
+   "kind": "paper",
+   "title": "The origin of the apparent ultraluminous X-ray source deficit in NGC 3256",
+   "url": "https://doi.org/10.1051/0004-6361/202662487",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "Context. Ultraluminous X-ray (ULX) sources are bright, off-nuclear X-ray point sources, mostly associated with high-mass X-ray binaries (HMXBs), with a compact object accreting from a donor star at super-Eddington luminosities. Although their HMXB nature implies a connection to star formation processes, previous works have found that luminous infrared galaxies (LIRGs) appear to have a deficit of ULXs compared to their very high star formation rates (SFRs). Aims. Here, we analyze three Chandra observations of NGC 3256, a merging LIRG with SFR ∼ 50–60 M ⊙ yr −1. Based on local scaling…",
+   "authors": [
+    "N. Torres-Albà",
+    "P. G. Boorman",
+    "A. S. Evans",
+    "Jaya Nagarajan-Swenson",
+    "S. Linden",
+    "George C. Privon",
+    "L. Abalo",
+    "Lee Armus",
+    "et al."
+   ],
+   "tags": [
+    "Astrophysical Phenomena and Observations",
+    "Physics and Astronomy"
+   ],
+   "image": "",
+   "dois": [
+    "10.1051/0004-6361/202662487"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:11+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Astronomy and Astrophysics",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7237050048",
+    "n_authors": 26,
+    "greek_authors": [
+     "V. Charmandaris",
+     "T. Díaz-Santos",
+     "Cristina Maria Lofaro"
+    ],
+    "greek_institutions": [
+     "University of Crete",
+     "FORTH Institute of Astrophysics",
+     "Foundation for Research and Technology Hellas"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://www.aanda.org/10.1051/0004-6361/202662487/pdf",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "da50c6689b2ebc8d",
+   "kind": "paper",
+   "title": "Normative data for the Tower of Pella (TOP) test measuring cognitive planning in adult population between 20 and 79 years old",
+   "url": "https://doi.org/10.1080/23279095.2026.2783624",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "BACKGROUND: Tower type tests are widely used neuropsychological instruments for assessing complex executive functions, including planning, cognitive flexibility, inhibition, set-shifting, and impulsivity-abilities that are frequently impaired in individuals with frontal lobe dysfunction. AIMS: The present study aimed to develop the Tower of Pella test (TOP) as a subtest of a new Greek battery measuring cognitive control (the HEllas BAttery of Cognitive Control-HEBACC), and establish normative data for it. METHODS: The sample comprised 265 healthy adults (28.5% male, 71.5% female), aged 20-79…",
+   "authors": [
+    "Marianna S. Tsatali",
+    "Despina Eleftheriadou",
+    "Nikoleta Palla",
+    "Despina Moraitou"
+   ],
+   "tags": [
+    "Neuropsychological Assessment of Executive Functions",
+    "Psychology"
+   ],
+   "image": "",
+   "dois": [
+    "10.1080/23279095.2026.2783624"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:12+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Applied Neuropsychology: Adult",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254439196",
+    "n_authors": 4,
+    "greek_authors": [
+     "Marianna S. Tsatali",
+     "Despina Eleftheriadou",
+     "Nikoleta Palla",
+     "Despina Moraitou"
+    ],
+    "greek_institutions": [
+     "Aristotle University of Thessaloniki",
+     "Greek Association of Alzheimer's Disease and Related Disorders"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "OpenAlex",
+     "Europe PMC"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "2be926b2a176542f",
+   "kind": "paper",
+   "title": "Nature-Based Solutions in Residual Pit Lake Flooding: Geotechnical Perspective",
+   "url": "https://doi.org/10.66829/iset.2026.004",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "The gravitational flooding of large residual open-pit mines to create pit lakes represents an irreversible post-mining land-use commitment with poorly understood long-term geotechnical consequences. At the SA lignite mine in the Most Basin, Czech Republic, one of Central Europe's largest residual pits designated for Nature-Based Solutions (NBS), passive flooding is projected to extend over approximately 250 years. The geological complexity of the site, the fixed final pit geometry resulting from ecological and legislative constraints, and the absence of a predefined lake function make…",
+   "authors": [
+    "Jan Burda",
+    "Radka Duzekova",
+    "Ioannis E. Zevgolis",
+    "Petr Valvoda"
+   ],
+   "tags": [
+    "Geotechnical Engineering and Analysis",
+    "Engineering"
+   ],
+   "image": "",
+   "dois": [
+    "10.66829/iset.2026.004"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:13+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "iSET Journal",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254465509",
+    "n_authors": 4,
+    "greek_authors": [
+     "Ioannis E. Zevgolis"
+    ],
+    "greek_institutions": [
+     "National Technical University of Athens"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "http://isetjournal.org/doi/10.66829/iset.2026.004.pdf",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "7a353e25fc8b95e4",
+   "kind": "paper",
+   "title": "Harmonizing in vivo models for cancer immunotherapy: community standards, consensus, and methodology",
+   "url": "https://doi.org/10.1136/jitc-2026-016533",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "Cancer immunotherapy has transformed the treatment of multiple malignancies, yet the translation of promising preclinical findings into clinical benefit remains inconsistent. One important contributor to this gap is the lack of consistency in the selection, implementation, and reporting of in vivo models used to evaluate immunotherapeutic strategies. In this review, members of the IMMUNO-model EU COST Action, an interdisciplinary network of academic, clinical, and industry experts, present a community-derived roadmap and consensus recommendations aimed at improving the translational value of…",
+   "authors": [
+    "Doreen Lau",
+    "Andreia Peixoto",
+    "Eleni K. Douni",
+    "Nikolas Dietis",
+    "Güneş Esendağlı",
+    "Renata Stripecke",
+    "Natalia Maria Marek-Trzonkowska",
+    "Nilgün Yakuboğulları",
+    "et al."
+   ],
+   "tags": [
+    "Animal testing and alternatives",
+    "Veterinary"
+   ],
+   "image": "",
+   "dois": [
+    "10.1136/jitc-2026-016533"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:14+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Journal for ImmunoTherapy of Cancer",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254490841",
+    "n_authors": 30,
+    "greek_authors": [
+     "Eleni K. Douni"
+    ],
+    "greek_institutions": [
+     "Agricultural University of Athens",
+     "Alexander Fleming Biomedical Sciences Research Center"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1136/jitc-2026-016533",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "a80e1c59b8f819cc",
+   "kind": "paper",
+   "title": "Adherence of German and Swiss Procedure-Specific Consent Forms (PSCFs) to the International Federation of Gynecology and Obstetrics (FIGO) Guidance on Surgical Consent: A Comparative Analysis",
+   "url": "https://doi.org/10.3390/jcm0004576627",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "Background: The International Federation of Gynecology and Obstetrics (FIGO) published guidance on surgical informed consent. This analysis assessed the availability and adherence of German-language procedure-specific consent forms (PSCFs) from selected German and Swiss providers to FIGO recommendations. Methods: Standardized PSCFs from Thieme, Perimed, and the Swiss Society of Gynecology and Obstetrics (SGGG) were evaluated against the 13 procedures covered by the FIGO recommendations. Available forms were assessed independently by two authors for predefined FIGO-derived consent criteria,…",
+   "authors": [
+    "Meletios P. Nigdelis",
+    "Mariz Kasoha",
+    "Barbara Knoche",
+    "Αντώνιος Κυριάκου",
+    "Anthi Vasilopoulou",
+    "Julia Sarah Maria Zimmermann",
+    "Benjamin Valipour",
+    "Barbaros Erdogan",
+    "et al."
+   ],
+   "tags": [
+    "Ethics and bioethics in healthcare",
+    "Medicine"
+   ],
+   "image": "",
+   "dois": [
+    "10.3390/jcm0004576627"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:15+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Journal of Clinical Medicine",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254532257",
+    "n_authors": 12,
+    "greek_authors": [
+     "Αντώνιος Κυριάκου",
+     "Anthi Vasilopoulou",
+     "Angelos Daniilidis"
+    ],
+    "greek_institutions": [
+     "Aristotle University of Thessaloniki"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.3390/jcm0004576627",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "541aa73344446295",
+   "kind": "paper",
+   "title": "System Design Architecture and Preliminary Evaluation of an Intelligent Digital Agriculture Ecosystem for Insect Pest Monitoring",
+   "url": "https://doi.org/10.33462/jotaf.2062785",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "Crop protection is one of the most critical challenges in modern agriculture. Insect pest infestations can cause severe damage to crops, reducing both yield and quality. The impact of these infestations is often unpredictable as pest populations are influenced by different environmental factors such as temperature, humidity and seasonal patterns. Traditionally, farmers relied on manual monitoring and routine pesticide applications to manage pest outbreaks. However, these methods are time-consuming, costly and environmentally harmful. The lack of timely and accurate information can lead to…",
+   "authors": [
+    "Aristotelis C. Tagarakis",
+    "Georgios Kondos",
+    "Eleni Valli",
+    "Paraskevi Agrafioti",
+    "Christos G. Athanassiou",
+    "Dionysis D. Bochtis"
+   ],
+   "tags": [
+    "Smart Agriculture and AI",
+    "Agricultural and Biological Sciences"
+   ],
+   "image": "",
+   "dois": [
+    "10.33462/jotaf.2062785"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:15+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Tekirdağ Ziraat Fakültesi Dergisi",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254540115",
+    "n_authors": 6,
+    "greek_authors": [
+     "Aristotelis C. Tagarakis",
+     "Georgios Kondos",
+     "Eleni Valli",
+     "Paraskevi Agrafioti",
+     "Christos G. Athanassiou",
+     "Dionysis D. Bochtis"
+    ],
+    "greek_institutions": [
+     "Centre for Research and Technology Hellas",
+     "University of Thessaly"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "bba65b9db564dc23",
+   "kind": "paper",
+   "title": "Everyday Digital-Assistant Use, AI-Assisted Homework, and Ethical Acceptability among Greek Lower-Secondary Students",
+   "url": "https://doi.org/10.59652/37bnys47",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "The growing availability of artificial intelligence (AI) challenges schools to distinguish legitimate homework assistance from the substitution of students’ intellectual work. This study examined associations among everyday digital assistant use, ethical acceptance of AI in school assignments, and perceived replacement of traditional teaching, as well as gender differences in reported AI-assisted schoolwork among Greek lower-secondary students. An exploratory cross-sectional questionnaire survey was conducted in Greek public Gymnasia, using ordinal measures analysed using Spearman’s rank…",
+   "authors": [
+    "Dimitrios Moukas",
+    "Konstantinos Τ. Kotsis"
+   ],
+   "tags": [
+    "Artificial Intelligence in Education",
+    "Social Sciences"
+   ],
+   "image": "",
+   "dois": [
+    "10.59652/37bnys47"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:16+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "EIKI Journal of Effective Teaching Methods",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254584306",
+    "n_authors": 2,
+    "greek_authors": [
+     "Dimitrios Moukas",
+     "Konstantinos Τ. Kotsis"
+    ],
+    "greek_institutions": [
+     "University of Ioannina"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://journals.eikipub.com/index.php/jetm/article/download/959/pdf",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "a7ddf1500655230b",
+   "kind": "paper",
+   "title": "Treatment of Ciprofloxacin-Contaminated Aquaculture Wastewater: Removal, Transformation Products, and Ecotoxicity Assessment",
+   "url": "https://doi.org/10.3390/app0004719705",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "The extensive administration of antibiotics such as ciprofloxacin (CIP) in aquaculture poses considerable environmental risks, underscoring the necessity for effective remediation strategies. The present study investigates the degradation of CIP in real aquaculture wastewater using solar-simulated light coupled with free chlorine (SSL/chlorine). More specifically, the degradation kinetics, transformation products (TPs), and reactive species contribution were studied. The ecotoxicological impact was assessed by employing the marine bacterium Aliivibrio fischeri and the freshwater microalga…",
+   "authors": [
+    "Anna Bilida",
+    "Evgenia Rentzou",
+    "Μαρία Αντωνοπούλου"
+   ],
+   "tags": [
+    "Advanced oxidation water treatment",
+    "Environmental Science"
+   ],
+   "image": "",
+   "dois": [
+    "10.3390/app0004719705"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:17+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Applied Sciences",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254616976",
+    "n_authors": 3,
+    "greek_authors": [
+     "Anna Bilida",
+     "Evgenia Rentzou",
+     "Μαρία Αντωνοπούλου"
+    ],
+    "greek_institutions": [
+     "University of Patras"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://www.mdpi.com/2076-3417/17/1/155/pdf",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "c770cba23a1fa938",
+   "kind": "paper",
+   "title": "Physical activity and obesity before breast cancer diagnosis and breast cancer survival and recurrence in the Breast Cancer Now Generations Study",
+   "url": "https://doi.org/10.1016/j.canep.2026.103306",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "",
+   "authors": [
+    "Martina Brayley",
+    "Michael Emlyn Jones",
+    "Marc James Gunter",
+    "Konstantinos K. Tsilidis",
+    "Montserrat García‐Closas",
+    "Amy Berrington de González"
+   ],
+   "tags": [
+    "Cancer Risks and Factors",
+    "Medicine"
+   ],
+   "image": "",
+   "dois": [
+    "10.1016/j.canep.2026.103306"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:18+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Cancer Epidemiology",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254662396",
+    "n_authors": 6,
+    "greek_authors": [
+     "Konstantinos K. Tsilidis"
+    ],
+    "greek_institutions": [
+     "University of Ioannina"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "ad1b46877acac056",
+   "kind": "paper",
+   "title": "THEORETICAL APPROACHES TO PROTECTING THE MENTAL HEALTH OF THE POPULATION IN CONDITIONS OF ARMED CONFLICT",
+   "url": "https://doi.org/10.65237/2336-3630-2026-12(2)-3",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "The article compares the theoretical approaches underlying the protection of population mental health during armed conflict and defines the limits of their application to Ukraine. It examines the trauma-focused and psychosocial approaches, the ecological model of Miller and Rasmussen, Hobfoll's conservation of resources theory and the five essential principles of early intervention, Bronfenbrenner's ecological theory as interpreted by Betancourt and Khan, Bonanno's concept of resilience, Silove's ADAPT model and the intervention pyramid of the Inter-Agency Standing Committee (IASC). The…",
+   "authors": [
+    "Sergey Busyhin"
+   ],
+   "tags": [
+    "Health and Conflict Studies",
+    "Health Professions"
+   ],
+   "image": "",
+   "dois": [
+    "10.65237/2336-3630-2026-12(2)-3"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:19+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Middle European Scientific Bulletin",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254692068",
+    "n_authors": 1,
+    "greek_authors": [
+     "Sergey Busyhin"
+    ],
+    "greek_institutions": [
+     "National Technical University of Athens"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.65237/2336-3630-2026-12(2)-3",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "fa057d4ab637329d",
+   "kind": "paper",
+   "title": "ARCHIMEDEAN HYDROKINETIC ENERGY SYSTEMS FOR HYDROGEN PRODUCTION IN CEPHALONIA, GREECE",
+   "url": "https://doi.org/10.54647/environmental610455",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "This paper proposes the utilization of Horizontal Axis Archimedean Screw Turbines (HAAST) to harness the steady marine “sea river” current flowing through the karstic underground network connecting Argostoli and Sami on the Greek island of Cephalonia. Experimental flow measurements and hydraulic modeling demonstrate the feasibility of recovering the kinetic energy of this unique hydrodynamic phenomenon for continuous renewable electricity generation. The produced electricity is subsequently employed for green hydrogen production. The proposed Archimedean hydrokinetic system combines low-head…",
+   "authors": [
+    "Alkistis Stergiopoulou",
+    "Vassilios G. Stergiopoulos"
+   ],
+   "tags": [
+    "Wave and Wind Energy Systems",
+    "Engineering"
+   ],
+   "image": "",
+   "dois": [
+    "10.54647/environmental610455"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:20+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "SCIREA Journal of Environment",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254696273",
+    "n_authors": 2,
+    "greek_authors": [
+     "Vassilios G. Stergiopoulos"
+    ],
+    "greek_institutions": [
+     "School of Pedagogical and Technological Education"
+    ],
+    "greek_first": false,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://article.scirea.org/pdf/610455.pdf",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "2effb11e519b22fd",
+   "kind": "paper",
+   "title": "Maralixibat for Refractory Pruritus in Primary Sclerosing Cholangitis",
+   "url": "https://doi.org/10.14740/jmc5442",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-25",
+   "summary": "Primary sclerosing cholangitis is a chronic cholestatic liver disease for which no medical therapy has been shown to alter the natural history. Maralixibat, an ileal bile acid transporter inhibitor approved for selected pediatric cholestatic disorders, is being investigated for cholestatic pruritus in adults. We report a 29-year-old man with primary sclerosing cholangitis–autoimmune hepatitis overlap syndrome and Crohn’s disease who had refractory pruritus despite conventional therapy. Maralixibat was initiated off-label at 190 µg/kg once daily. After an initial transient increase in serum…",
+   "authors": [
+    "Maria Tampaki",
+    "Nikolaos Tsiamperas",
+    "Christodoulos Sapounas",
+    "Georgios A. Kontos",
+    "Spyridon Siakavellas",
+    "Nikolaos Tsoukalas",
+    "Hariklia Kranidioti",
+    "Melanie J. Deutsch",
+    "et al."
+   ],
+   "tags": [
+    "Liver Diseases and Immunity",
+    "Medicine"
+   ],
+   "image": "",
+   "dois": [
+    "10.14740/jmc5442"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:21+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Journal of Medical Cases",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254733111",
+    "n_authors": 9,
+    "greek_authors": [
+     "Maria Tampaki",
+     "Nikolaos Tsiamperas",
+     "Christodoulos Sapounas",
+     "Georgios A. Kontos",
+     "Spyridon Siakavellas",
+     "Nikolaos Tsoukalas",
+     "Hariklia Kranidioti",
+     "Melanie J. Deutsch",
+     "Spilios Manolakopoulos"
+    ],
+    "greek_institutions": [
+     "National and Kapodistrian University of Athens",
+     "Hippocration General Hospital"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.14740/jmc5442",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "6be85ae332405222",
+   "kind": "paper",
+   "title": "14‐3‐3ζ (YWHAZ) as a Molecular Hub and Candidate Biomarker Linking Amyloid‐Tau Pathology and Clinical Progression in Alzheimer's Disease",
+   "url": "https://doi.org/10.1002/cns.71335",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "BACKGROUND: Alzheimer's disease (AD) biomarkers primarily reflect amyloid-β and tau pathology but provide limited information on broader molecular alterations. We aimed to characterize cerebrospinal fluid (CSF) protein signatures associated with AD and evaluate the clinical and biological relevance of 14-3-3ζ, encoded by YWHAZ. METHODS: Targeted CSF proteomic data comprising 48 protein features from the Alzheimer's Disease Neuroimaging Initiative (ADNI) were analyzed across diagnostic and ATN-defined groups using differential abundance, machine learning, and longitudinal analyses.…",
+   "authors": [
+    "Keke Chen",
+    "Tao Jiang",
+    "Shuangjie Qian",
+    "Haijun He",
+    "Yue Su",
+    "Xi Xiong",
+    "Binbing Xu",
+    "Jiaxue Xu",
+    "et al."
+   ],
+   "tags": [
+    "Alzheimer's disease research and treatments",
+    "Neuroscience"
+   ],
+   "image": "",
+   "dois": [
+    "10.1002/cns.71335"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:22+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "CNS Neuroscience & Therapeutics",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254336078",
+    "n_authors": 13,
+    "greek_authors": [
+     "Haijun He"
+    ],
+    "greek_institutions": [
+     "National and Kapodistrian University of Athens"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cns.71335",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "7d185ae864fa1342",
+   "kind": "paper",
+   "title": "NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges",
+   "url": "https://arxiv.org/abs/2612.40393",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "Reconfigurable intelligent surfaces (RISs) can turn the wireless propagation environment into a programmable resource; yet, most RIS prototypes still struggle to follow mobile users. The bottleneck is rarely the metasurface itself, whose tunable elements settle within a few to about a hundred nanoseconds, but the control unit that has to sense the channel, infer a new configuration, and drive hundreds of elements, often by running energy-hungry neural networks on microcontrollers, field-programmable gate arrays, or graphics processors. This article presents NeuroCIM (neuromorphic-controlled…",
+   "authors": [
+    "Aris Karampelas Timotijevic",
+    "Alexandros Pitilakis",
+    "Traianos Yioultsis",
+    "Minas Dasygenis",
+    "Christos G. Tsinos",
+    "Stylianos E. Trevlakis",
+    "Alexandros Katsios",
+    "Alexandros–Apostolos A. Boulogeorgos",
+    "et al."
+   ],
+   "tags": [
+    "Reconfigurable Intelligent Surfaces and NOMA",
+    "Engineering"
+   ],
+   "image": "",
+   "dois": [
+    "10.48550/arxiv.2612.40393"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:23+00:00",
+    "buzz": 8.0
+   },
+   "paper": {
+    "venue": "arXiv",
+    "type": "preprint",
+    "openalex_id": "https://openalex.org/W7254366898",
+    "n_authors": 9,
+    "greek_authors": [
+     "Aris Karampelas Timotijevic",
+     "Alexandros Pitilakis",
+     "Traianos Yioultsis",
+     "Minas Dasygenis",
+     "Christos G. Tsinos",
+     "Stylianos E. Trevlakis",
+     "Alexandros Katsios",
+     "Alexandros–Apostolos A. Boulogeorgos",
+     "Theodoros A. Tsiftsis"
+    ],
+    "greek_institutions": [
+     "University of Thessaly"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://arxiv.org/pdf/2612.40393",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "073094709b808e06",
+   "kind": "paper",
+   "title": "A search for oscillating parity non-conservation",
+   "url": "https://arxiv.org/abs/2612.40679",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "We report on a search for temporal oscillations of atomic parity non-conservation (PNC) using previous measurements in four spin-zero ytterbium isotopes. Such oscillations may arise if a cosmic field modulates the electron--nucleon weak interaction, or if atomic electrons interact with pseudoscalar or pseudovector cosmic fields. No statistically significant signal is observed for frequencies from $5.62\\times10^{-7}$ to $2.5\\times10^{-4}$\\,Hz. We exclude, at the 95\\% confidence level, fractional oscillations of the neutral-current interaction strength with amplitudes above 2.3\\% at low…",
+   "authors": [
+    "D. Antypas",
+    "A. M. Fabricant",
+    "Victor V. Flambaum",
+    "D. Budker"
+   ],
+   "tags": [
+    "Particle physics theoretical and experimental studies",
+    "Physics and Astronomy"
+   ],
+   "image": "",
+   "dois": [
+    "10.48550/arxiv.2612.40679"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 2,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:24+00:00",
+    "buzz": 12.7
+   },
+   "paper": {
+    "venue": "arXiv",
+    "type": "preprint",
+    "openalex_id": "https://openalex.org/W7254367124",
+    "n_authors": 4,
+    "greek_authors": [
+     "D. Antypas"
+    ],
+    "greek_institutions": [
+     "University of Crete"
+    ],
+    "greek_first": true,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://arxiv.org/pdf/2612.40679",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "023d0bdd9c5c5693",
+   "kind": "paper",
+   "title": "Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models",
+   "url": "https://arxiv.org/abs/2612.41252",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "Geospatial foundation models (GFMs) capture different aspects of Earth observation data, yet fusing them is fragile: a poorly chosen strategy can perform worse than a single model. We treat every layer of every frozen GFM as one pool of candidate members and propose Mixture of Earths (MoEarths), a framework in which the downstream task decides which members to fuse and how many, by ranking members with the task's labels and choosing their number on validation. We compare its task-driven instances with fixed fusion and with selection by predefined rules or representation similarity, on…",
+   "authors": [
+    "Georgios Athanasiou",
+    "Carmen Oliver Huidobro",
+    "Christian Lange",
+    "Choukouriyah Arinloye",
+    "Ioannis Papoutsis",
+    "Oscar J Pellicier",
+    "Gustau Camps Valls",
+    "Nikolaos Ioannis Bountos",
+    "et al."
+   ],
+   "tags": [
+    "Remote-Sensing Image Classification",
+    "Computer Science"
+   ],
+   "image": "",
+   "dois": [
+    "10.48550/arxiv.2612.41252"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:25+00:00",
+    "buzz": 8.0
+   },
+   "paper": {
+    "venue": "arXiv",
+    "type": "preprint",
+    "openalex_id": "https://openalex.org/W7254530685",
+    "n_authors": 10,
+    "greek_authors": [
+     "Georgios Athanasiou",
+     "Ioannis Papoutsis"
+    ],
+    "greek_institutions": [
+     "National Technical University of Athens"
+    ],
+    "greek_first": true,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://arxiv.org/pdf/2612.41252",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "6ac55d0fa92aad09",
+   "kind": "paper",
+   "title": "Parseval-Rayleigh theory and Lefschetz properties of F-pure rings",
+   "url": "https://arxiv.org/abs/2612.41352",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "We prove that in characteristic 2, generic Artinian reductions of positive-dimensional standard graded Gorenstein F-pure algebras have the Strong Lefschetz Property for every choice of positive parameter degrees. Contrary to a folklore conjecture, we construct over every field of positive characteristic p a standard graded complete intersection domain whose generic linear Artinian reduction fails to have the Weak Lefschetz Property. Our positive result holds under a hypothesis strictly weaker than F-purity which we call F-wideness. Using the Parseval-Rayleigh identity for the socle volume…",
+   "authors": [
+    "Karim Alexander Adiprasito",
+    "Eric Katz",
+    "Ryoshun Oba",
+    "Stavros Argyrios Papadakis",
+    "Vasiliki Petrotou"
+   ],
+   "tags": [
+    "Commutative Algebra and Its Applications",
+    "Mathematics"
+   ],
+   "image": "",
+   "dois": [
+    "10.48550/arxiv.2612.41352"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 1,
+    "bsky_likes": 1,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:25+00:00",
+    "buzz": 11.0
+   },
+   "paper": {
+    "venue": "arXiv",
+    "type": "preprint",
+    "openalex_id": "https://openalex.org/W7254538519",
+    "n_authors": 5,
+    "greek_authors": [
+     "Stavros Argyrios Papadakis"
+    ],
+    "greek_institutions": [
+     "University of Ioannina"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://arxiv.org/pdf/2612.41352",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "f7dda91d5e0048ab",
+   "kind": "paper",
+   "title": "Zur Komplexität Der Oberflächenchemie Molekularer Systeme",
+   "url": "https://doi.org/10.1002/ange.7730646",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "ZUSAMMENFASSUNG Komplexität ist ein in der Chemie häufig verwendetes Konzept, das insbesondere für emergente Eigenschaften, hochorganisierte Materie, die molekulare Evolution und letztlich für das Verständnis lebender Systeme von Bedeutung ist. Die direkte Untersuchung organischer Spezies und molekülbasierter Nanosysteme an Oberflächen hat in den vergangenen Jahrzehnten enorme Fortschritte gemacht; dabei lieferte die Rastersondenmikroskopie faszinierende Einblicke auf atomarer Ebene. Diese Entwicklung eröffnete den Zugang zu unterschiedlichen Aspekten der Komplexität, darunter molekulare…",
+   "authors": [
+    "Johannes V. Barth",
+    "Sylvain Clair",
+    "Anthoula Chrysa Papageorgiou",
+    "Yi‐Qi Zhang"
+   ],
+   "tags": [
+    "Surface Chemistry and Catalysis",
+    "Chemistry"
+   ],
+   "image": "",
+   "dois": [
+    "10.1002/ange.7730646"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:26+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Angewandte Chemie",
+    "type": "article",
+    "openalex_id": "https://openalex.org/W7254557906",
+    "n_authors": 4,
+    "greek_authors": [
+     "Anthoula Chrysa Papageorgiou"
+    ],
+    "greek_institutions": [
+     "National and Kapodistrian University of Athens"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1002/ange.7730646",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "eab542794341474a",
+   "kind": "paper",
+   "title": "You Can't Be \"Unbiased\" on a Moving Train: The Framing of Consensus in Truth Validation Frameworks on Online Platforms",
+   "url": "https://arxiv.org/abs/2612.40940",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "Fact-checking is increasingly framed by global conservative/reactionary movement(s) as fundamentally opposed to 'freedom of expression', and therefore a form of censorship. Big Tech platforms, like Meta, that already interpret Trust & Safety operations as an 'Expense Centre' have directly sought, not only to dismantle fact-checking mechanisms, but directly charge fact checkers with obstructing free speech. On the other hand, while Community Notes are often celebrated as more participatory and aligned with principles of free expression, closer scrutiny of their design and operation reveals…",
+   "authors": [
+    "Aishik Saha"
+   ],
+   "tags": [
+    "Misinformation and Its Impacts",
+    "Social Sciences"
+   ],
+   "image": "",
+   "dois": [
+    "10.48550/arxiv.2612.40940"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 1,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:27+00:00",
+    "buzz": 8.0
+   },
+   "paper": {
+    "venue": "arXiv",
+    "type": "preprint",
+    "openalex_id": "https://openalex.org/W7254605742",
+    "n_authors": 1,
+    "greek_authors": [
+     "Aishik Saha"
+    ],
+    "greek_institutions": [
+     "National and Kapodistrian University of Athens"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://arxiv.org/pdf/2612.40940",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "8c32e9da5551d693",
+   "kind": "paper",
+   "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
+   "url": "https://arxiv.org/abs/2612.40768",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials. At the center of the framework is the Tropical Inversion Problem (TIP). We first derive necessary conditions for exact solvability and identify several classes for which sufficient conditions can be established. We then show that a number of important problems can be reduced to TIP, including Bellman equations arising in dynamic programming, Tropical Matrix Factorization (TMF), and convex piecewise-linear fitting. After…",
+   "authors": [
+    "Ioannis Kordonis",
+    "Petros A. Maragos"
+   ],
+   "tags": [
+    "Polynomial and algebraic computation",
+    "Computer Science"
+   ],
+   "image": "",
+   "dois": [
+    "10.48550/arxiv.2612.40768"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 2,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:28+00:00",
+    "buzz": 12.7
+   },
+   "paper": {
+    "venue": "arXiv",
+    "type": "preprint",
+    "openalex_id": "https://openalex.org/W7254715589",
+    "n_authors": 2,
+    "greek_authors": [
+     "Ioannis Kordonis",
+     "Petros A. Maragos"
+    ],
+    "greek_institutions": [
+     "National Technical University of Athens",
+     "Athena Research and Innovation Center In Information Communication & Knowledge Technologies"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://arxiv.org/pdf/2612.40768",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "86d2e2df66b448e8",
+   "kind": "paper",
+   "title": "Expressions of Complexity in On‐Surface Chemistry of Molecular Systems",
+   "url": "https://doi.org/10.1002/anie.7730646",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "Complexity is a frequently invoked notion in chemistry with particular relevance for emergent properties, highly organized matter, molecular evolution, and ultimately the understanding of living systems. The direct investigation of organic species and molecule-based nanosystems at surfaces advanced rapidly over the last decades, whereby fascinating atomistic insights were provided by scanning probe microscopy. This development gave access to different aspects of complexity, including molecular diversity, variable intermolecular interactions, intricate self-assemblies or chemical pathways, and…",
+   "authors": [
+    "Johannes V. Barth",
+    "Sylvain Clair",
+    "Anthoula Chrysa Papageorgiou",
+    "Yi‐Qi Zhang"
+   ],
+   "tags": [
+    "Surface Chemistry and Catalysis",
+    "Chemistry"
+   ],
+   "image": "",
+   "dois": [
+    "10.1002/anie.7730646"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:29+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Angewandte Chemie International Edition",
+    "type": "review",
+    "openalex_id": "https://openalex.org/W7254716075",
+    "n_authors": 4,
+    "greek_authors": [
+     "Anthoula Chrysa Papageorgiou"
+    ],
+    "greek_institutions": [
+     "National and Kapodistrian University of Athens"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": true,
+    "cited_by": 0,
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/anie.7730646",
+    "found_in": [
+     "OpenAlex",
+     "Europe PMC"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "8df90f7bbe34036d",
+   "kind": "paper",
+   "title": "A systematic review and meta‐analysis on neuropsychiatric adverse events with leukotriene receptor antagonists in children: An EAACI task force report",
+   "url": "https://doi.org/10.1111/pai.70603",
+   "source": "OpenAlex",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-23",
+   "summary": "Leukotriene receptor antagonists (LTRA), particularly montelukast (MTK), are widely used in children with asthma and allergic rhinitis. Concerns regarding neuropsychiatric adverse events (NPAEs) have emerged, but available evidence remains inconsistent. This study systematically evaluated the association between LTRA use and NPAEs in pediatric patients. Studies evaluating NPAEs in children and adolescents aged 0-19 years treated with LTRA were included. Meta-analyses were performed using hazard ratios from longitudinal studies. Other designs, including pharmacovigilance studies, were…",
+   "authors": [
+    "Katarzyna Moliszewska",
+    "Karolina Dumycz",
+    "Katarzyna Karwowska",
+    "Dominika Ambrożej",
+    "Leonard Benjamin Bacharier",
+    "Paweł Majak",
+    "Guy Hazan",
+    "Amelia Licari",
+    "et al."
+   ],
+   "tags": [
+    "Pharmacovigilance and Adverse Drug Reactions",
+    "Pharmacology, Toxicology and Pharmaceutics"
+   ],
+   "image": "",
+   "dois": [
+    "10.1111/pai.70603"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:30+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Pediatric Allergy and Immunology",
+    "type": "review",
+    "openalex_id": "https://openalex.org/W7254156598",
+    "n_authors": 14,
+    "greek_authors": [
+     "Sophia Tsabouri"
+    ],
+    "greek_institutions": [
+     "University of Ioannina"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "OpenAlex"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "d8f11182cb688118",
+   "kind": "paper",
+   "title": "Age-stratified costs and health status in a selected percutaneous coronary intervention cohort: a single-center observational study.",
+   "url": "https://doi.org/10.1016/j.hjc.2026.12.002",
+   "source": "Europe PMC",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "Background Age-stratified data on costs and health status after percutaneous coronary intervention (PCI) can inform economic evaluation. We describe these outcomes across age strata in patients undergoing uncomplicated PCI for acute or chronic coronary syndromes. Methods In this prospective, single-centre observational cohort, 459 of 675 enrolled patients were analysed in three age strata (35-55, 56-75 and ≥76 years). We assessed hospital costs, estimated reimbursement, clinical outcomes and EQ-5D-5L health status at 12 months, without a baseline measurement. One-year quality-adjusted…",
+   "authors": [
+    "Raptopoulou E",
+    "Chalikias G",
+    "Malkots B",
+    "Koutroulos V",
+    "Thomaidis A",
+    "Lambropoulos K",
+    "Stakos D",
+    "Grigorios T",
+    "et al."
+   ],
+   "tags": [
+    "Age",
+    "Percutaneous coronary intervention",
+    "coronary artery disease",
+    "Health-related Quality Of Life"
+   ],
+   "image": "",
+   "dois": [
+    "10.1016/j.hjc.2026.12.002"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:30+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Hellenic journal of cardiology : HJC = Hellenike kardiologike epitheorese",
+    "type": "article",
+    "pmid": "43240894",
+    "n_authors": 9,
+    "greek_authors": [
+     "Raptopoulou E",
+     "Chalikias G",
+     "Malkots B",
+     "Koutroulos V",
+     "Thomaidis A",
+     "Lambropoulos K",
+     "Stakos D",
+     "Grigorios T",
+     "Tziakas D"
+    ],
+    "greek_institutions": [
+     "Department of Cardiology, University Hospital of Alexandroupolis"
+    ],
+    "greek_first": true,
+    "greek_last": true,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "Europe PMC"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "e46082bf958cacb3",
+   "kind": "paper",
+   "title": "Home screening for the early detection of atrial fibrillation in elderly hypertensive patients with left atrial enlargement: the DEFINE-AF study.",
+   "url": "https://doi.org/10.1016/j.hjc.2026.12.003",
+   "source": "Europe PMC",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "Background Owing to its occasional paroxysmal and asymptomatic course, atrial fibrillation (AF) frequently remains undetected, with stroke sometimes its first manifestation. Screening may facilitate timely identification of undiagnosed AF and appropriate evaluation for anticoagulation in high-risk individuals. DEFINE-AF evaluated a targeted home-based screening strategy combining prolonged monitoring using a handheld ECG device, alongside self-performed pulse palpation, in elderly hypertensive patients with left atrial (LA) enlargement. Methods DEFINE-AF was a multicentre, prospective,…",
+   "authors": [
+    "Chatzis D",
+    "Skiadas I",
+    "Trafalis D",
+    "Menegas D",
+    "Zonios G",
+    "Kolios M",
+    "Zafiriou C",
+    "Davlouros P",
+    "et al."
+   ],
+   "tags": [
+    "Hypertension",
+    "Atrial fibrillation",
+    "Elderly",
+    "Left Atrial Enlargement"
+   ],
+   "image": "",
+   "dois": [
+    "10.1016/j.hjc.2026.12.003"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:31+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Hellenic journal of cardiology : HJC = Hellenike kardiologike epitheorese",
+    "type": "article",
+    "pmid": "43240893",
+    "n_authors": 15,
+    "greek_authors": [
+     "Skiadas I",
+     "Trafalis D",
+     "Menegas D",
+     "Zonios G",
+     "Kolios M",
+     "Zafiriou C",
+     "Davlouros P",
+     "Nikolopoulos P",
+     "Kochiadakis G",
+     "Skoularigis J"
+    ],
+    "greek_institutions": [
+     "MED, CMO R&D Pfizer Inc.",
+     "VMG Medical, IDM Pfizer",
+     "Medical Affairs, Pfizer Hellas",
+     "Private practice, Ioannina",
+     "Physiology Dpt., University of Ioannina",
+     "Private practice, Athens",
+     "Department of Medicine, Division of Cardiology",
+     "Cardiology Department, Attikon University Hospital of Athens"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "Europe PMC"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "4c4491180fe5f558",
+   "kind": "paper",
+   "title": "Antimicrobial resistance in Bacteroides fragilis: International surveillance of invasive clinical isolates, 2024 (ReSuBacfrag 2024).",
+   "url": "https://doi.org/10.1016/j.cmi.2026.12.006",
+   "source": "Europe PMC",
+   "source_url": "",
+   "lang": "en",
+   "section": "",
+   "published": "2026-12-24",
+   "summary": "Objectives Bacteroides fragilis is the most frequently isolated anaerobic bacterium from human clinical samples and the most frequent cause of anaerobic bacteraemia. Despite rising antimicrobial resistance (AMR) reported for this and other anaerobic bacteria, there is a lack of systematic AMR surveillance compared to aerobic bacteria. We aimed to obtain methodologically standardised AMR data on invasive clinical isolates of B. fragilis with wide geographical representation. Methods Clinical microbiology laboratories worldwide were invited to contribute antimicrobial susceptibility data for B.…",
+   "authors": [
+    "Buhl MEJ",
+    "Sunnerhagen T",
+    "Zaragkoulias K",
+    "Join-Lambert O",
+    "Morris T",
+    "Veloo A",
+    "Lienhard R",
+    "Gryndlerová A",
+    "et al."
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [
+    "10.1016/j.cmi.2026.12.006"
+   ],
+   "metrics": {
+    "news_mentions": 0,
+    "hn_points": 0,
+    "hn_comments": 0,
+    "bsky_posts": 0,
+    "bsky_likes": 0,
+    "bsky_reposts": 0,
+    "checked": "2026-12-26T10:59:32+00:00",
+    "buzz": 0.0
+   },
+   "paper": {
+    "venue": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
+    "type": "article",
+    "pmid": "43240891",
+    "n_authors": 27,
+    "greek_authors": [
+     "Kalogeropoulou E"
+    ],
+    "greek_institutions": [
+     "University Hospital \"Atikon\" Clinical Microbiology Laboratory, Athens"
+    ],
+    "greek_first": false,
+    "greek_last": false,
+    "greek_corresponding": false,
+    "cited_by": 0,
+    "open_access": false,
+    "oa_url": "",
+    "found_in": [
+     "Europe PMC"
+    ]
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "c4ed2c07d084884f",
+   "kind": "social",
+   "title": "Good morning!",
+   "url": "https://bsky.app/profile/rogerhighfield.bsky.social/post/3n5kokohfa22i",
+   "source": "Roger Highfield",
+   "source_url": "https://bsky.app/profile/rogerhighfield.bsky.social",
+   "lang": "en",
+   "section": "@rogerhighfield.bsky.social",
+   "published": "2026-12-26T08:21:40+00:00",
+   "summary": "Good morning!",
+   "authors": [
+    "@rogerhighfield.bsky.social"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "",
+   "linked_title": "",
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "buzz": 4.8
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "bb12544a0eb8663f",
+   "kind": "social",
+   "title": "Spending Christmas Day explaining the rationalist cult at the heart of AI to my family (at their request, I should add!)",
+   "url": "https://bsky.app/profile/jjaron.bsky.social/post/3n5ip6rnnrs2k",
+   "source": "Jacob Aron",
+   "source_url": "https://bsky.app/profile/jjaron.bsky.social",
+   "lang": "en",
+   "section": "@jjaron.bsky.social",
+   "published": "2026-12-25T13:27:35+00:00",
+   "summary": "Spending Christmas Day explaining the rationalist cult at the heart of AI to my family (at their request, I should add!)",
+   "authors": [
+    "@jjaron.bsky.social"
+   ],
+   "tags": [],
+   "image": "",
+   "dois": [],
+   "linked_url": "",
+   "linked_title": "",
+   "metrics": {
+    "likes": 41,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "buzz": 16.2
+   },
+   "first_seen": "2026-12-26"
+  }
+ ],
+ "errors": [
+  "Codon: no RSS/Atom feed found (the site may not offer one); if you know its feed address, add it as 'feed'",
+  "Mosaic: no RSS/Atom feed found (the site may not offer one); if you know its feed address, add it as 'feed'",
+  "Les Défis du CEA (revue): no RSS/Atom feed found (the site may not offer one); if you know its feed address, add it as 'feed'",
+  "CEA – Actualités: no RSS/Atom feed found (the site may not offer one); if you know its feed address, add it as 'feed'"
+ ],
+ "run": {
+  "last_run": "2026-12-26T10:58:49+00:00",
+  "new_items": 49,
+  "bluesky_search": true
+ }
+}
